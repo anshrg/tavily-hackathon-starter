@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "refreshed": "Sat Dec 12 02:04 PM",
+  "refreshed": "Sat Dec 12 02:09 PM",
   "by_day": [
     {
       "day": "11/30",
@@ -59,11 +59,11 @@
     {
       "day": "12/12",
       "early": 0,
-      "election_day": 2920,
-      "total": 2931
+      "election_day": 2976,
+      "total": 2987
     }
   ],
-  "total": 12814,
+  "total": 12870,
   "registered": 267997,
   "precincts": 106,
   "today_hourly": [
@@ -97,7 +97,7 @@
     },
     {
       "hour": "2 PM (so far)",
-      "checkins": 47
+      "checkins": 103
     }
   ],
   "source": "https://updates.electionlink.net/widgets/travistx/2026-12-12/EarlyVotingTable.html"

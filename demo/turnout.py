@@ -5,9 +5,11 @@ refreshed by the county through the day). We read three CSVs the widget itself p
   EarlyVotingTable.csv       votes by day (early vote, provisional, election day)
   TurnoutByPrecinctTable.csv registered voters + votes per precinct (summed for the total)
   CheckinsPerHourTable.csv   check-ins per hour, per day
-Every successful fetch is saved to cache/<eid>/turnout.json, so the demo still works offline.
+Each live fetch goes to cache/<eid>/turnout.live.json (git-ignored); the committed turnout.json is the
+offline backup, refreshed only with --save.
 
-Run: uv run python -m demo.turnout     # fetch now and save the snapshot
+Run: uv run python -m demo.turnout          # fetch now
+     uv run python -m demo.turnout --save   # also refresh the committed backup
 """
 
 from __future__ import annotations
@@ -79,7 +81,13 @@ def fetch(date: str) -> dict:
 
 
 def snapshot_path(eid: str):
+    """Committed offline backup. Refresh it on purpose with `python -m demo.turnout --save`."""
     return CACHE_DIR / eid / "turnout.json"
+
+
+def live_path(eid: str):
+    """Latest live fetch. Git-ignored, so running the app never leaves a changed file behind."""
+    return CACHE_DIR / eid / "turnout.live.json"
 
 
 def live_or_cached(eid: str, date: str) -> tuple[dict | None, bool]:
@@ -87,16 +95,20 @@ def live_or_cached(eid: str, date: str) -> tuple[dict | None, bool]:
     try:
         data = fetch(date)
         if data["total"]:
-            p = snapshot_path(eid)
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps(data, indent=2) + "\n")
+            live_path(eid).write_text(json.dumps(data, indent=2) + "\n")
             return data, True
     except Exception:
         pass
-    p = snapshot_path(eid)
-    return (json.loads(p.read_text()), False) if p.exists() else (None, False)
+    for p in (live_path(eid), snapshot_path(eid)):
+        if p.exists():
+            return json.loads(p.read_text()), False
+    return None, False
 
 
 if __name__ == "__main__":
+    import sys
+
     d, live = live_or_cached("2026-12-12-runoff", "2026-12-12")
+    if live and "--save" in sys.argv:
+        snapshot_path("2026-12-12-runoff").write_text(json.dumps(d, indent=2) + "\n")
     print("live" if live else "cached", json.dumps({k: v for k, v in (d or {}).items() if k != "today_hourly"})[:600])

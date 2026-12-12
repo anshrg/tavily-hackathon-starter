@@ -211,18 +211,50 @@ if not elections:
     st.info("No decoded propositions yet. Run `uv run python -m demo.decoder_extras`.")
     st.stop()
 
-top_l, top_r = st.columns([1, 1], vertical_alignment="bottom")
-with top_r:
-    lang = st.segmented_control("Language", list(LANGUAGES), format_func=LANGUAGES.get, default="en",
-                                key="lang", label_visibility="collapsed") or "en"
-with top_l:
-    st.title(t("title", lang))
+FORYOU_T = {
+    "title": {"en": "Decoded, for you", "es": "Descifrado, para usted", "zh": "为您解码", "ar": "مبسّط من أجلك",
+              "vi": "Giải mã cho bạn"},
+    "tagline": {"en": "Tell us a little about you. We'll show your race today, what each proposition costs your home, and what touches the issues you care about. Every claim cited, nothing recommended.",
+                "es": "Cuéntenos un poco sobre usted. Le mostramos su contienda de hoy, cuánto le cuesta cada propuesta a su vivienda y lo que toca los temas que le importan. Todo con fuente, nada recomendado.",
+                "zh": "告诉我们一点您的情况。我们会显示您今天的选举、每项提案对您房屋的费用，以及与您关心的议题相关的内容。每条信息都有出处，不做任何推荐。",
+                "ar": "أخبرنا قليلاً عنك. سنعرض سباقك اليوم، وكم يكلف كل مقترح منزلك، وما يمس القضايا التي تهمك. كل معلومة موثّقة، ولا توصيات.",
+                "vi": "Cho chúng tôi biết đôi chút về bạn. Chúng tôi sẽ hiển thị cuộc bầu của bạn hôm nay, mỗi dự luật tốn bao nhiêu cho nhà bạn, và những gì liên quan vấn đề bạn quan tâm. Mọi thông tin có nguồn, không khuyến nghị."},
+    "about_you": {"en": "About you", "es": "Sobre usted", "zh": "关于您", "ar": "عنك", "vi": "Về bạn"},
+    "never_rec": {"en": "Stays on this page and is never saved. We use it to filter, never to recommend a vote.",
+                  "es": "Se queda en esta página y no se guarda. Solo sirve para filtrar, nunca para recomendar un voto.",
+                  "zh": "仅在本页面使用，不会保存。只用于筛选，绝不用于推荐投票。",
+                  "ar": "تبقى في هذه الصفحة ولا تُحفظ. نستخدمها للتصفية فقط، ولا نوصي بأي تصويت.",
+                  "vi": "Chỉ dùng trên trang này và không được lưu. Chỉ để lọc, không bao giờ để khuyến nghị cách bầu."},
+    "your_race": {"en": "Your race today", "es": "Su contienda de hoy", "zh": "您今天的选举", "ar": "سباقك اليوم",
+                  "vi": "Cuộc bầu của bạn hôm nay"},
+    "pick_district": {"en": "Pick your district or type your address above to see your race. Today's runoffs are in Districts 1, 3 and 5.",
+                      "es": "Elija su distrito o escriba su dirección arriba para ver su contienda. Hoy hay segunda vuelta en los distritos 1, 3 y 5.",
+                      "zh": "请在上方选择选区或输入地址以查看您的选举。今天的决选在第1、3、5区。",
+                      "ar": "اختر دائرتك أو اكتب عنوانك أعلاه لترى سباقك. جولات الإعادة اليوم في الدوائر 1 و3 و5.",
+                      "vi": "Chọn quận hoặc nhập địa chỉ ở trên để xem cuộc bầu của bạn. Vòng hai hôm nay ở Quận 1, 3 và 5."},
+    "props_for_you": {"en": "The Nov 3 propositions, for you", "es": "Las propuestas del 3 de nov., para usted",
+                      "zh": "11月3日的提案与您", "ar": "مقترحات 3 نوفمبر، من أجلك", "vi": "Các dự luật ngày 3/11, dành cho bạn"},
+    "props_for_you_note": {"en": "Already decided in November; here's what they mean for you. Full wording and sources are on Your ballot.",
+                           "es": "Ya se decidieron en noviembre; esto es lo que significan para usted. El texto completo y las fuentes están en Su boleta.",
+                           "zh": "已于11月表决；以下是它们对您的影响。完整措辞和来源见“您的选票”。",
+                           "ar": "حُسمت في نوفمبر؛ إليك ما تعنيه لك. النص الكامل والمصادر في صفحة «ورقة اقتراعك».",
+                           "vi": "Đã được quyết định vào tháng 11; đây là ý nghĩa với bạn. Toàn văn và nguồn ở trang Lá phiếu của bạn."},
+    "no_topic_props": {"en": "None of the propositions touch the topics you picked.",
+                       "es": "Ninguna propuesta toca los temas que eligió.", "zh": "没有提案涉及您选择的话题。",
+                       "ar": "لا يتعلق أي مقترح بالمواضيع التي اخترتها.", "vi": "Không dự luật nào liên quan chủ đề bạn chọn."},
+}
+for k, v in FORYOU_T.items():
+    T[k] = v
+
+
+from i18n import lang as _current_lang
+
+lang = _current_lang()
+st.title(t("title", lang))
 st.markdown(t("tagline", lang))
-st.caption(f":material/translate: {LANG_NOTE.get(lang, LANG_NOTE['en'])} "
-           + " · ".join(f"[{label}]({url})" for label, url in LANG_SOURCES))
-if lang == "ar":  # right-to-left for Arabic
-    st.html("<style>[data-testid='stMainBlockContainer'] [data-testid='stMarkdownContainer'],"
-            "[data-testid='stMainBlockContainer'] h1,[data-testid='stMainBlockContainer'] h3{direction:rtl;text-align:right;}</style>")
+if lang != "en":
+    st.caption(f":material/translate: {LANG_NOTE.get(lang, LANG_NOTE['en'])} "
+               + " · ".join(f"[{label}]({url})" for label, url in LANG_SOURCES))
 
 prop_eids = [e for e in elections if any((CACHE_DIR / e / "extras").glob("prop-*.json"))]
 runoff_eids = [e for e in elections if any((CACHE_DIR / e / "extras").glob("race-*.json"))]
@@ -266,6 +298,7 @@ PERS_T = {
 for k, v in PERS_T.items():
     T[k] = v
 
+
 PER_100K = re.compile(r"\$100,000.*?…\s*\$([\d.,]+)")
 
 
@@ -277,35 +310,32 @@ def per_100k(p) -> tuple[float, object] | None:
     return None
 
 
-pc1, pc2 = st.columns([1, 4], vertical_alignment="center")
-personal = pc1.toggle(t("personalize", lang), key="personal", help="Your district, your home, your topics. Never a recommendation.")
-mine: list[str] = []
+personal = True
 only_mine = False
-my_district: int | None = None
-home_value: int | None = None
-if personal:
-    with pc2:
-        d1, d2, d3 = st.columns([1, 2, 2])
-        dchoice = d1.selectbox(t("district", lang), [None] + list(range(1, 11)),
-                               format_func=lambda d: t("not_sure", lang) if d is None else f"District {d}", key="my_d")
-        addr = d2.text_input(t("address", lang), key="my_addr", placeholder="301 W 2nd St, Austin, TX")
-        my_district = dchoice
-        if addr.strip():
-            try:
-                from geo import council_district
-                found, msg = council_district(addr)
-                d2.caption(msg)
-                my_district = found or my_district
-            except ImportError:
-                pass
-        tenure = d3.segmented_control(t("own_rent", lang), ["own", "rent"], format_func=lambda k: t(k, lang),
-                                      key="tenure")
-        if tenure == "own":
-            home_value = d3.number_input(t("value", lang), min_value=50_000, max_value=5_000_000, value=450_000,
-                                         step=25_000, key="home_value")
-        mine = st.pills(t("care", lang), list(TOPICS), selection_mode="multi",
-                        format_func=lambda k: topic_label(k, lang), key="topics") or []
-        only_mine = st.checkbox(t("only_mine", lang), key="only_mine", disabled=not mine)
+with st.container(border=True):
+    st.markdown(f"**:material/person: {t('about_you', lang)}**")
+    d1, d2, d3 = st.columns([1, 2, 2])
+    dchoice = d1.selectbox(t("district", lang), [None] + list(range(1, 11)),
+                           format_func=lambda d: t("not_sure", lang) if d is None else f"District {d}", key="my_d")
+    addr = d2.text_input(t("address", lang), key="my_addr", placeholder="301 W 2nd St, Austin, TX")
+    my_district: int | None = dchoice
+    if addr.strip():
+        try:
+            from geo import council_district
+            found, msg = council_district(addr)
+            d2.caption(msg)
+            my_district = found or my_district
+        except ImportError:
+            pass
+    tenure = d3.segmented_control(t("own_rent", lang), ["own", "rent"], format_func=lambda k: t(k, lang),
+                                  key="tenure")
+    home_value: int | None = None
+    if tenure == "own":
+        home_value = d3.number_input(t("value", lang), min_value=50_000, max_value=5_000_000, value=450_000,
+                                     step=25_000, key="home_value")
+    mine: list[str] = st.pills(t("care", lang), list(TOPICS), selection_mode="multi",
+                               format_func=lambda k: topic_label(k, lang), key="topics") or []
+    st.caption(t("never_rec", lang))
 
 # ---------- today's runoff ----------
 
@@ -457,16 +487,15 @@ def turnout_panel(reid: str, date: str) -> None:
 
 def render_runoff(reid: str) -> None:
     rel = load_election(reid)
+    st.subheader(t("your_race", lang), icon=":material/how_to_vote:")
+    if not my_district:
+        st.info(t("pick_district", lang), icon=":material/home_pin:")
+        return
+    races = [r for r in rel.races if r.id == f"council-d{my_district}"]
+    if not races:
+        st.info(t("no_race", lang, d=my_district), icon=":material/info:")
+        return
     st.success(t("polls_today", lang), icon=":material/how_to_vote:")
-    st.markdown(f":material/groups: **{t('turnout', lang)}** "
-                "[Austin Chronicle](https://www.austinchronicle.com/news/2024-12-20/mike-siegel-prevails-over-gary-bledsoe-in-low-turnout-runoff/)")
-    st.page_link("app_pages/ballot.py", label=t("which", lang), icon=":material/home_pin:")
-    turnout_panel(reid, rel.date)
-    races = rel.races
-    if my_district:
-        races = [r for r in races if r.id == f"council-d{my_district}"]
-        if not races:
-            st.info(t("no_race", lang, d=my_district), icon=":material/info:")
     for race in races:
         rx = load_race_extras(reid, race.id)
         cands = [c for cid in race.candidate_ids if (c := load_candidate(reid, cid))]
@@ -487,8 +516,8 @@ def render_runoff(reid: str) -> None:
                                 or f":gray-badge[{t('not_found', lang)}]")
                     quote_popover(c.background, f"{c.id}-bg")
             issues = list(ISSUES)
-            if mine:
-                issues = [i for i in issues if i in mine] + ([] if only_mine else [i for i in issues if i not in mine])
+            if any(i in mine for i in issues):
+                issues = [i for i in issues if i in mine]
             for issue in issues:
                 star = f" :green-badge[:material/favorite: {t('you_care', lang)}]" if issue in mine else ""
                 st.markdown(f":orange-badge[{topic_label(issue, lang)}]{star}")
@@ -557,44 +586,14 @@ def render_runoff(reid: str) -> None:
                     st.caption(f"[{u}]({u})")
 
 
-if personal and (my_district or mine or home_value or st.session_state.get("tenure") == "rent"):
-    with st.container(border=True):
-        st.markdown(f"**:material/person: {t('for_you', lang)}**")
-        if my_district and runoff_eids:
-            rel = load_election(runoff_eids[-1])
-            race = next((r for r in rel.races if r.id == f"council-d{my_district}"), None)
-            if race:
-                st.markdown(f":material/how_to_vote: {t('race_today', lang)}: **{race.office}**: "
-                            + " vs. ".join(race.candidate_names))
-            else:
-                st.markdown(f":material/info: {t('no_race', lang, d=my_district)}")
-        if mine and eid:
-            hits = []
-            for pid in election.proposition_ids:
-                x = load_extras(eid, pid)
-                pr = load_proposition(eid, pid)
-                if x and pr and any(tn.topic in mine for tn in x.topics):
-                    hits.append(f"[{pr.title.split(':')[0]}](#decoded-{pid})")
-            if hits:
-                st.markdown(f":material/favorite: {t('topic_props', lang)}: " + " · ".join(hits))
-        if home_value and eid:
-            rows = []
-            for pid in election.proposition_ids:
-                pr = load_proposition(eid, pid)
-                if pr and (f := per_100k(pr)):
-                    rows.append(f"{pr.title.split(':')[0]}: **${f[0] * home_value / 100_000:,.2f}** {t('per_year', lang)}")
-            if rows:
-                st.markdown(f":material/payments: {t('your_cost', lang)} (${home_value:,}): " + " · ".join(rows))
-                st.caption(t("cost_note", lang))
-        elif st.session_state.get("tenure") == "rent":
-            st.caption(t("renter_note", lang))
+for reid in runoff_eids[-1:]:
+    turnout_panel(reid, load_election(reid).date)
+    render_runoff(reid)
 
-tab_runoff, tab_props = st.tabs([f":material/how_to_vote: {t('runoff_tab', lang)}",
-                                 f":material/gavel: {t('props_tab', lang)}"])
-with tab_runoff:
-    for reid in runoff_eids[-1:]:
-        render_runoff(reid)
-with tab_props:
+st.space("small")
+st.subheader(t("props_for_you", lang), icon=":material/gavel:")
+st.caption(t("props_for_you_note", lang))
+if True:
     props = [(p, load_extras(eid, pid)) for pid in (election.proposition_ids if election else [])
              if (p := load_proposition(eid, pid))]
     props = [(p, x) for p, x in props if x]
@@ -605,9 +604,9 @@ with tab_props:
 
 
     if mine:
-        props.sort(key=lambda px: -len(matches(px[1])))
-        if only_mine:
-            props = [px for px in props if matches(px[1])]
+        props = [px for px in props if matches(px[1])]
+        if not props:
+            st.info(t("no_topic_props", lang), icon=":material/info:")
 
     def loc(x: Extras) -> Localized:
         return x.translations.get(lang) or x.translations.get("en") or Localized(tweet=x.tweet)
@@ -643,42 +642,27 @@ with tab_props:
             st.caption(f":material/chat: {t('tweet_label', lang)}")
             tweet_card(L.tweet)
 
-            left, right = st.columns(2, gap="large")
-            with left:
-                g = fk_grade(p.official_text)
-                st.caption(f":material/description: {t('ballot_speak', lang)} · "
-                           f":red-badge[{t('grade', lang, g=(str(round(g)) if g < 20 else '20+'))}]")
-                st.markdown(f"_{L.official_text or p.official_text}_")
-                if lang != "en" and t("translated_note", lang):
-                    st.caption(t("translated_note", lang))
-                if x.jargon:
-                    with st.expander(t("jargon", lang), icon=":material/translate:"):
-                        for i, j in enumerate(x.jargon):
-                            meaning = L.jargon_meanings[i] if i < len(L.jargon_meanings) else j.meaning
-                            st.markdown(f"**“{j.term}”** → {meaning}")
-            with right:
-                st.caption(f":material/translate: {t('plain', lang)}")
-                nf = f":gray-badge[{t('not_found', lang)}]"
-                st.markdown(L.plain_english or nf)
-                st.markdown(f":blue-badge[{t('yes', lang)}] {L.yes_means or nf}")
-                st.markdown(f":violet-badge[{t('no', lang)}] {L.no_means or nf}")
-                st.markdown(f":gray-badge[:material/payments: {t('cost', lang)}] "
-                            f"{L.fiscal_impact or t('no_cost', lang)}")
-                if home_value and (f := per_100k(p)):
-                    st.markdown(f":green-badge[:material/home: {t('your_cost', lang)}] "
-                                f"**${f[0] * home_value / 100_000:,.2f}** {t('per_year', lang)} "
-                                f"(${f[0]:.2f} × ${home_value:,} / $100,000)")
-                    st.caption(f"{t('cost_note', lang)} [{domain(f[1].url)}]({f[1].url})")
-
+            if home_value and (f := per_100k(p)):
+                st.markdown(f":green-badge[:material/home: {t('your_cost', lang)}] "
+                            f"**${f[0] * home_value / 100_000:,.2f}** {t('per_year', lang)} "
+                            f"(${f[0]:.2f} × ${home_value:,} / $100,000)")
+                st.caption(f"{t('cost_note', lang)} [{domain(f[1].url)}]({f[1].url})")
+            elif tenure == "rent" and per_100k(p):
+                st.caption(f":material/home: {t('renter_note', lang)}")
+            if x.jargon:
+                with st.expander(t("jargon", lang), icon=":material/translate:"):
+                    for i, j in enumerate(x.jargon):
+                        meaning = L.jargon_meanings[i] if i < len(L.jargon_meanings) else j.meaning
+                        st.markdown(f"**“{j.term}”** → {meaning}")
             if x.fine_print:
-                st.markdown(f"**:material/search: {t('fine_print', lang)}**")
-                for i, f in enumerate(x.fine_print):
-                    text = L.fine_print[i] if i < len(L.fine_print) else f.text
-                    c1, c2 = st.columns([5, 1])
-                    c1.markdown(f"- {text}  \n  [{domain(f.url)}]({f.url})")
-                    with c2.popover("Quote", icon=":material/format_quote:", width="stretch"):
-                        st.markdown(f"> {f.quote}")
-                        st.caption(f"[{f.title or domain(f.url)}]({f.url})")
+                with st.expander(t("fine_print", lang), icon=":material/search:"):
+                    for i, f in enumerate(x.fine_print):
+                        text = L.fine_print[i] if i < len(L.fine_print) else f.text
+                        c1, c2 = st.columns([5, 1])
+                        c1.markdown(f"- {text}  \n  [{domain(f.url)}]({f.url})")
+                        with c2.popover("Quote", icon=":material/format_quote:", width="stretch"):
+                            st.markdown(f"> {f.quote}")
+                            st.caption(f"[{f.title or domain(f.url)}]({f.url})")
 
             st.markdown(f"**:material/campaign: {t('voices', lang)}**")
             if x.voices:

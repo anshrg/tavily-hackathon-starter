@@ -9,6 +9,8 @@ from zoneinfo import ZoneInfo
 
 import streamlit as st
 
+from i18n import ui  # owner: Z (app-wide language)
+
 from pipeline.schema import list_elections, load_election
 from ui_shared import PHOTO_CREDIT, VOTING_INFO
 
@@ -85,17 +87,16 @@ with st.container(key="hero", gap="medium"):
                     f"{' · polls open ' + info['hours'] if is_today else ''}]")
         if is_today:
             poll_countdown(next_election.date, info["hours"])
-    st.title("Know what's on your Austin ballot.")
-    st.markdown("Every race and proposition in plain English. Every claim cited to its source. "
-                "Nothing ranked, nothing recommended.")
+    st.title(ui("home_title"))
+    st.markdown(ui("home_tagline"))
     with st.form("address", border=False):
         c1, c2 = st.columns([4, 1], vertical_alignment="bottom")
-        addr = c1.text_input("Your Austin street address", placeholder="e.g. 5800 Manchaca Rd, Austin, TX 78745")
-        go = c2.form_submit_button("Show my ballot", icon=":material/arrow_forward:", type="primary", width="stretch")
+        addr = c1.text_input(ui("your_address"), placeholder="e.g. 5800 Manchaca Rd, Austin, TX 78745")
+        go = c2.form_submit_button(ui("show_ballot"), icon=":material/arrow_forward:", type="primary", width="stretch")
     if go:
         st.session_state["prefill_address"] = addr
         st.switch_page("app_pages/ballot.py")
-    if st.button("Or browse every race and proposition", icon=":material/list:", type="tertiary"):
+    if st.button(ui("browse_all"), icon=":material/list:", type="tertiary"):
         st.session_state["prefill_address"] = ""
         st.switch_page("app_pages/ballot.py")
 
