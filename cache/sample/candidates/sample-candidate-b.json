@@ -1,0 +1,99 @@
+{
+  "id": "sample-candidate-b",
+  "name": "Sample Candidate B",
+  "race_id": "council-d0",
+  "website": "https://example.com",
+  "background": {
+    "status": "found",
+    "text": "Sample Candidate B is a placeholder candidate used for UI development.",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "stances": [
+    {
+      "issue": "housing",
+      "position": {
+        "status": "found",
+        "text": "Sample Candidate B's sample position on housing & zoning.",
+        "citations": [
+          {
+            "url": "https://example.com/sample",
+            "title": "Sample source",
+            "quote": "Sample quote."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "homelessness",
+      "position": {
+        "status": "not_found",
+        "text": null,
+        "citations": []
+      }
+    },
+    {
+      "issue": "transit",
+      "position": {
+        "status": "found",
+        "text": "Sample Candidate B's sample position on transit & project connect.",
+        "citations": [
+          {
+            "url": "https://example.com/sample",
+            "title": "Sample source",
+            "quote": "Sample quote."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "public_safety",
+      "position": {
+        "status": "found",
+        "text": "Sample Candidate B's sample position on public safety & policing.",
+        "citations": [
+          {
+            "url": "https://example.com/sample",
+            "title": "Sample source",
+            "quote": "Sample quote."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "affordability",
+      "position": {
+        "status": "found",
+        "text": "Sample Candidate B's sample position on taxes, budget & affordability.",
+        "citations": [
+          {
+            "url": "https://example.com/sample",
+            "title": "Sample source",
+            "quote": "Sample quote."
+          }
+        ]
+      }
+    }
+  ],
+  "endorsements": {
+    "status": "found",
+    "text": "Sample Neighborhood Association.",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "sources_searched": [
+    "sample query 1",
+    "https://example.com/sample"
+  ],
+  "generated_at": "2026-12-12T18:39:53+00:00"
+}

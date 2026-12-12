@@ -1,0 +1,61 @@
+{
+  "id": "prop-z",
+  "election_id": "sample",
+  "title": "Proposition Z (sample): Library bond",
+  "official_text": "The issuance of $00,000,000 in general obligation bonds for library facilities... (SAMPLE)",
+  "plain_english": {
+    "status": "found",
+    "text": "Lets the city borrow money to fix and expand libraries (sample).",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "yes_means": {
+    "status": "found",
+    "text": "The city may issue the bonds (sample).",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "found",
+    "text": "The city may not issue the bonds (sample).",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "fiscal_impact": {
+    "status": "found",
+    "text": "Sample: about $X/year for a typical homeowner.",
+    "citations": [
+      {
+        "url": "https://example.com/sample",
+        "title": "Sample source",
+        "quote": "Sample quote."
+      }
+    ]
+  },
+  "supporters": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "opponents": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "generated_at": "2026-12-12T18:39:53+00:00"
+}

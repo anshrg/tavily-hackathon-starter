@@ -31,3 +31,16 @@ Start with the `tavily-search` skill.
 - **Environment & tooling:** Python is managed with `uv`. Run `uv sync` once, then `uv run <command>`. Secrets live in `.env` (see `.env.example`) — never commit or print their values.
 - **Style:** keep examples short and hackable. One notebook or script should show one clear idea.
 - **Build Day projects:** the ideas in `IDEAS.md` under "More ideas" and the demo questions in the scripts are illustrations only. Do not propose them as the builder's project. Ask which track and problem area they picked, then help them build that.
+
+## Build Day team rules (Austin Ballot Decoder) — read PLAN.md first
+
+Four people, each with their own coding agent, push to `main`. To avoid stepping on each other:
+
+- **The project is chosen.** It is the Austin Ballot Decoder in `PLAN.md`; do not propose a different project.
+- **Stay in your files.** A: `pipeline/candidates.py` · B: `pipeline/propositions.py` · C: `app.py` · D: `cache/<election_id>/` and demo material. Create new files only inside your own area.
+- **`pipeline/schema.py` is the data contract.** Do not edit it unless your human explicitly says the team agreed to the change. Write and read data only through its models and helpers (`save`, `load_*`, `candidate_path`, ...).
+- **Do not touch shared files** (`pyproject.toml`, `uv.lock`, `AGENTS.md`, `PLAN.md`) and do not run `uv add`. Ask your human, who will coordinate with the team.
+- **Do not reformat or "clean up" code you do not own.**
+- **Neutrality:** never add fields or text that score, rank, or recommend candidates. A claim without a source is `CitedText(status="not_found")`, never a guess.
+- **Git:** commit small and often, but let your human push. Never commit `.env` or print API keys.
+- **Save Tavily/Claude results to `cache/`** while developing instead of re-running the same searches.
