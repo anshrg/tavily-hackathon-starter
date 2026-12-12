@@ -1,0 +1,286 @@
+{
+  "prop_id": "prop-b",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop B, translated from Ballotese 📚: Austin may borrow up to $35M to renovate and expand the Hampton Branch at Oak Hill library and build a new Colony Park branch, repaid with property taxes.",
+  "jargon": [
+    {
+      "term": "issuance of bonds",
+      "meaning": "The city borrowing money by selling bonds to investors, then paying it back over time."
+    },
+    {
+      "term": "levy of taxes",
+      "meaning": "The city charging property taxes, here to cover the bond payments."
+    },
+    {
+      "term": "principal of and interest on the bonds",
+      "meaning": "The amount borrowed plus the extra cost of borrowing it."
+    },
+    {
+      "term": "THIS IS A TAX INCREASE",
+      "meaning": "Required label: repaying this debt would raise property taxes somewhat."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "These bonds pay for building and renovation projects, not for the city's day-to-day operating costs like staffing.",
+      "quote": "They fund construction and improvements rather than the city’s day-to-day operations.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    },
+    {
+      "text": "City estimates for the full parks-and-libraries package put the typical taxpayer's cost above $40 a year once the debt is issued, likely around 2033.",
+      "quote": "City estimates show that if voters approve the bond, it would eventually cost the typical taxpayer more than $40 a year once the city issues the debt, likely around 2033.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    },
+    {
+      "text": "The city already has a backlog of unfinished projects from earlier voter-approved bonds.",
+      "quote": "After a bond sale this year, the city will have $715 million worth of unfinished, voter-approved bond projects, according to a city spokesperson.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "parks_libraries",
+      "why": "The bond money would go to renovating and expanding the Hampton Branch at Oak Hill library and a new Colony Park branch library."
+    },
+    {
+      "topic": "affordability",
+      "why": "The bonds would be repaid through property taxes, which the ballot labels a tax increase."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Tim Staley",
+      "role": "Executive director, Austin Public Library Foundation",
+      "stance": "supports",
+      "summary": "Called the Hampton Branch renovation much needed and said the library system has not kept up with Austin's growth.",
+      "quote": "There are just too many Austinites that do not have the access to the services and amenities that the public library provides,",
+      "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+      "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Kirk Watson",
+      "role": "Mayor of Austin",
+      "stance": "mixed",
+      "summary": "Called the investments worthwhile but questioned whether now is the right time and the right way to pay for them.",
+      "quote": "Of course they are worthwhile. Of course community investments are worthwhile. But that’s not the only question.",
+      "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+      "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Mike Siegel",
+      "role": "Austin City Council member",
+      "stance": "supports",
+      "summary": "Argued the parks and libraries bond proposal is small enough not to burden taxpayers heavily.",
+      "quote": "This bond proposal is small enough that it doesn’t require a major burden on taxpayers,",
+      "url": "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+      "title": "Austin City Council signs off on $295 million bond proposal for parks and libraries | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Straight breakdown of all propositions, notes tax rate increases"
+    },
+    {
+      "headline": "Austin voters weigh $295 million in library, parks bonds",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+      "published": "2026-10-15",
+      "tone": "critical",
+      "tone_reason": "Highlights rejected Prop Q, financial impact concerns, unspent bond dollars"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Explainer describing tax increase and library renovations"
+    },
+    {
+      "headline": "Austin election 2026: How much could the $295M bond cost ...",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Cost-focused explainer question, no clear lean"
+    },
+    {
+      "headline": "Austin voters to decide Tuesday on $295M bond for parks and ...",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/local/proposition-a-b-austin-parks-and-libraries-295-million-bond-package-improvements/269-884bb760-89d4-4552-996b-76593fd4e953",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Preview stating bond would generate $35M for library"
+    },
+    {
+      "headline": "Austin voters to decide on $295M bond package for park, library ...",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/video/news/politics/vote-texas/proposition-a-b-austin-parks-and-libraries-improvements-295-million-2-bonds/269-7b37977c-176c-4775-99bb-82fc17d7d07c",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Preview describing funds to improve parks and libraries"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop B, translated from Ballotese 📚: Austin may borrow up to $35M to renovate and expand the Hampton Branch at Oak Hill library and build a new Colony Park branch, repaid with property taxes.",
+      "plain_english": "Proposition B asks if the City of Austin may borrow up to $35,000,000 by selling bonds to fix up, expand, build and equip library buildings. The city repays these bonds with property taxes. The priorities are the existing Hampton Branch at Oak Hill library, with $20 million, and a new Colony Park branch library, with $15 million. The work may include more library space, renovations and other building upgrades.",
+      "yes_means": "A YES vote allows the City Council to sell up to $35,000,000 in bonds for library facilities. It also allows the city to collect property taxes high enough to pay back the bonds and their interest.",
+      "no_means": "A NO vote means the City Council does not get permission to sell these $35,000,000 in library bonds.",
+      "fiscal_impact": "The city estimates the bonds would cost about $26,026,500 in interest (assuming a 6% interest rate), for a total of about $61,026,500 paid over 20 years. The city estimates the most this would add to yearly taxes on a home valued at $100,000 is $1.10. That figure assumes a $20,000 homestead exemption.",
+      "jargon_meanings": [
+        "The city borrowing money by selling bonds to investors, then paying it back over time.",
+        "The city charging property taxes, here to cover the bond payments.",
+        "The amount borrowed plus the extra cost of borrowing it.",
+        "Required label: repaying this debt would raise property taxes somewhat."
+      ],
+      "fine_print": [
+        "These bonds pay for building and renovation projects, not for the city's day-to-day operating costs like staffing.",
+        "City estimates for the full parks-and-libraries package put the typical taxpayer's cost above $40 a year once the debt is issued, likely around 2033.",
+        "The city already has a backlog of unfinished projects from earlier voter-approved bonds."
+      ],
+      "topic_whys": [
+        "The bond money would go to renovating and expanding the Hampton Branch at Oak Hill library and a new Colony Park branch library.",
+        "The bonds would be repaid through property taxes, which the ballot labels a tax increase."
+      ],
+      "voice_summaries": [
+        "Called the Hampton Branch renovation much needed and said the library system has not kept up with Austin's growth.",
+        "Called the investments worthwhile but questioned whether now is the right time and the right way to pay for them.",
+        "Argued the parks and libraries bond proposal is small enough not to burden taxpayers heavily."
+      ],
+      "official_text": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $35,000,000 for library facilities and the levy of taxes sufficient to pay the principal of and interest on the bonds."
+    },
+    "es": {
+      "tweet": "Prop B, traducida del idioma de las boletas 📚: Austin podría pedir prestado hasta $35M para renovar y ampliar la biblioteca Hampton Branch at Oak Hill y construir una nueva sucursal en Colony Park, pagado con impuestos a la propiedad.",
+      "plain_english": "La Proposición B pregunta si la Ciudad de Austin puede pedir prestado hasta $35,000,000 vendiendo bonos para arreglar, ampliar, construir y equipar edificios de bibliotecas. La ciudad paga estos bonos con impuestos a la propiedad. Las prioridades son la biblioteca existente Hampton Branch at Oak Hill, con $20 millones, y una nueva biblioteca sucursal en Colony Park, con $15 millones. El trabajo puede incluir más espacio para bibliotecas, renovaciones y otras mejoras a los edificios.",
+      "yes_means": "Un voto por el SÍ permite que el Concejo Municipal venda hasta $35,000,000 en bonos para instalaciones de bibliotecas. También permite que la ciudad cobre impuestos a la propiedad suficientes para pagar los bonos y sus intereses.",
+      "no_means": "Un voto por el NO significa que el Concejo Municipal no recibe permiso para vender estos $35,000,000 en bonos para bibliotecas.",
+      "fiscal_impact": "La ciudad calcula que los bonos costarían unos $26,026,500 en intereses (suponiendo una tasa de interés del 6%), para un total de unos $61,026,500 pagados en 20 años. La ciudad calcula que lo máximo que esto sumaría a los impuestos anuales de una vivienda valorada en $100,000 es $1.10. Esa cifra supone una exención de vivienda principal (homestead) de $20,000.",
+      "jargon_meanings": [
+        "La ciudad pide dinero prestado vendiendo bonos a inversionistas y luego lo paga con el tiempo.",
+        "La ciudad cobra impuestos a la propiedad, en este caso para cubrir los pagos de los bonos.",
+        "La cantidad prestada más el costo adicional de pedirla prestada.",
+        "Aviso obligatorio: pagar esta deuda aumentaría algo los impuestos a la propiedad."
+      ],
+      "fine_print": [
+        "Estos bonos pagan proyectos de construcción y renovación, no los gastos diarios de operación de la ciudad, como el personal.",
+        "Los cálculos de la ciudad para el paquete completo de parques y bibliotecas indican que el costo para el contribuyente típico superaría los $40 al año una vez emitida la deuda, probablemente alrededor de 2033.",
+        "La ciudad ya tiene un retraso de proyectos sin terminar de bonos anteriores aprobados por los votantes."
+      ],
+      "topic_whys": [
+        "El dinero de los bonos se usaría para renovar y ampliar la biblioteca Hampton Branch at Oak Hill y una nueva biblioteca sucursal en Colony Park.",
+        "Los bonos se pagarían con impuestos a la propiedad, lo que la boleta califica como un aumento de impuestos."
+      ],
+      "voice_summaries": [
+        "Dijo que la renovación de Hampton Branch es muy necesaria y que el sistema de bibliotecas no ha seguido el ritmo del crecimiento de Austin.",
+        "Dijo que las inversiones valen la pena, pero cuestionó si este es el momento adecuado y la forma correcta de pagarlas.",
+        "Argumentó que la propuesta de bonos para parques y bibliotecas es lo bastante pequeña como para no ser una carga pesada para los contribuyentes."
+      ],
+      "official_text": "ESTO ES UN AUMENTO DE IMPUESTOS; la emisión de bonos por la cantidad de $35,000,000 para instalaciones de bibliotecas y el cobro de impuestos suficientes para pagar el capital y los intereses de los bonos."
+    },
+    "zh": {
+      "tweet": "B号提案，从“选票术语”翻译成大白话 📚：奥斯汀市可借款最多3500万美元，用于翻新和扩建橡树山汉普顿分馆（Hampton Branch at Oak Hill）图书馆，并新建Colony Park分馆，借款将用房产税偿还。",
+      "plain_english": "B号提案询问奥斯汀市是否可以通过发行债券借款最多35,000,000美元，用于维修、扩建、新建图书馆建筑并配备设施。市政府将用房产税偿还这些债券。优先项目是现有的橡树山汉普顿分馆图书馆（2000万美元）和新建的Colony Park分馆图书馆（1500万美元）。工程可能包括增加图书馆空间、翻新以及其他建筑升级。",
+      "yes_means": "投“赞成”票（YES）表示允许市议会发行最多35,000,000美元的债券，用于图书馆设施。同时也允许市政府征收足够的房产税，用来偿还债券本金和利息。",
+      "no_means": "投“反对”票（NO）表示市议会不能获准发行这笔35,000,000美元的图书馆债券。",
+      "fiscal_impact": "市政府估计，这些债券的利息约为26,026,500美元（假设利率为6%），20年内总共需偿还约61,026,500美元。市政府估计，对于价值100,000美元的住房，每年最多增加1.10美元的税款。这一数字假设有20,000美元的自住房屋免税额（homestead exemption）。",
+      "jargon_meanings": [
+        "市政府通过向投资者出售债券来借钱，然后在一段时间内逐步偿还。",
+        "市政府征收房产税，在这里是用来支付债券还款。",
+        "借款金额加上借款的额外成本。",
+        "法定标注：偿还这笔债务会使房产税有所增加。"
+      ],
+      "fine_print": [
+        "这些债券用于建设和翻新项目，不用于市政府的日常运营开支，例如人员费用。",
+        "根据市政府对整个公园与图书馆方案的估计，债务发行后（可能在2033年左右），一般纳税人每年的费用将超过40美元。",
+        "市政府已有一批之前经选民批准的债券项目尚未完成。"
+      ],
+      "topic_whys": [
+        "债券资金将用于翻新和扩建橡树山汉普顿分馆图书馆，以及新建Colony Park分馆图书馆。",
+        "这些债券将通过房产税偿还，选票上将其标注为增税。"
+      ],
+      "voice_summaries": [
+        "认为汉普顿分馆的翻新非常必要，并表示图书馆系统没有跟上奥斯汀的发展。",
+        "认为这些投资是值得的，但质疑现在是否是合适的时机，以及这种筹资方式是否合适。",
+        "认为公园与图书馆债券提案规模较小，不会给纳税人带来很重的负担。"
+      ],
+      "official_text": "此为增税提案；发行金额为35,000,000美元的债券用于图书馆设施，并征收足以支付债券本金和利息的税款。"
+    },
+    "ar": {
+      "tweet": "المقترح B مترجَمًا من لغة بطاقات الاقتراع 📚: يجوز لمدينة أوستن اقتراض ما يصل إلى 35 مليون دولار لتجديد وتوسيع مكتبة فرع هامبتون في أوك هيل وبناء فرع جديد في كولوني بارك، على أن تُسدَّد من ضرائب العقارات.",
+      "plain_english": "يسأل المقترح B عمّا إذا كان يجوز لمدينة أوستن اقتراض ما يصل إلى 35,000,000 دولار عن طريق بيع سندات لإصلاح مباني المكتبات وتوسيعها وبنائها وتجهيزها. وتسدّد المدينة هذه السندات من ضرائب العقارات. والأولويات هي مكتبة فرع هامبتون الحالية في أوك هيل بمبلغ 20 مليون دولار، ومكتبة فرعية جديدة في كولوني بارك بمبلغ 15 مليون دولار. وقد تشمل الأعمال مساحات إضافية للمكتبات وتجديدات وتحسينات أخرى للمباني.",
+      "yes_means": "التصويت بـ«نعم» يسمح لمجلس المدينة ببيع سندات تصل قيمتها إلى 35,000,000 دولار لمرافق المكتبات. كما يسمح للمدينة بتحصيل ضرائب عقارية كافية لسداد السندات وفوائدها.",
+      "no_means": "التصويت بـ«لا» يعني أن مجلس المدينة لن يحصل على إذن ببيع سندات المكتبات هذه البالغة 35,000,000 دولار.",
+      "fiscal_impact": "تقدّر المدينة أن تكلفة فوائد السندات ستبلغ نحو 26,026,500 دولار (بافتراض سعر فائدة 6%)، ليصل المجموع إلى نحو 61,026,500 دولار تُدفع على مدى 20 عامًا. وتقدّر المدينة أن أقصى زيادة في الضرائب السنوية على منزل قيمته 100,000 دولار هي 1.10 دولار. ويفترض هذا الرقم وجود إعفاء للمسكن الرئيسي بقيمة 20,000 دولار.",
+      "jargon_meanings": [
+        "اقتراض المدينة للمال عن طريق بيع سندات للمستثمرين، ثم سداده على مدى فترة من الزمن.",
+        "فرض المدينة لضرائب العقارات، وهي هنا لتغطية دفعات السندات.",
+        "المبلغ المقترض مضافًا إليه التكلفة الإضافية للاقتراض.",
+        "عبارة مطلوبة قانونًا: سداد هذا الدين سيرفع ضرائب العقارات بعض الشيء."
+      ],
+      "fine_print": [
+        "تموّل هذه السندات مشاريع البناء والتجديد، وليس تكاليف التشغيل اليومية للمدينة مثل رواتب الموظفين.",
+        "تشير تقديرات المدينة للحزمة الكاملة الخاصة بالحدائق والمكتبات إلى أن تكلفتها على دافع الضرائب المعتاد ستتجاوز 40 دولارًا سنويًا بعد إصدار الدين، على الأرجح نحو عام 2033.",
+        "لدى المدينة بالفعل تراكم من المشاريع غير المكتملة من سندات سابقة وافق عليها الناخبون."
+      ],
+      "topic_whys": [
+        "ستُخصَّص أموال السندات لتجديد وتوسيع مكتبة فرع هامبتون في أوك هيل ولمكتبة فرعية جديدة في كولوني بارك.",
+        "ستُسدَّد السندات من ضرائب العقارات، وهو ما تصفه بطاقة الاقتراع بأنه زيادة ضريبية."
+      ],
+      "voice_summaries": [
+        "وصف تجديد فرع هامبتون بأنه ضروري جدًا، وقال إن نظام المكتبات لم يواكب نمو أوستن.",
+        "وصف هذه الاستثمارات بأنها مجدية، لكنه تساءل عمّا إذا كان هذا هو الوقت المناسب والطريقة المناسبة لتمويلها.",
+        "رأى أن مقترح سندات الحدائق والمكتبات صغير بما يكفي كي لا يثقل كاهل دافعي الضرائب كثيرًا."
+      ],
+      "official_text": "هذه زيادة ضريبية؛ إصدار سندات بمبلغ 35,000,000 دولار لمرافق المكتبات، وفرض ضرائب كافية لسداد أصل السندات وفوائدها."
+    },
+    "vi": {
+      "tweet": "Dự luật B, dịch từ ngôn ngữ lá phiếu 📚: Austin có thể vay tối đa $35 triệu để sửa chữa và mở rộng Thư viện Chi nhánh Hampton tại Oak Hill và xây một chi nhánh mới ở Colony Park, trả nợ bằng thuế bất động sản.",
+      "plain_english": "Dự luật B hỏi liệu Thành phố Austin có được vay tối đa $35,000,000 bằng cách bán trái phiếu để sửa chữa, mở rộng, xây dựng và trang bị các tòa nhà thư viện hay không. Thành phố trả nợ các trái phiếu này bằng thuế bất động sản. Các ưu tiên là thư viện hiện có Chi nhánh Hampton tại Oak Hill, với $20 triệu, và một thư viện chi nhánh mới ở Colony Park, với $15 triệu. Công việc có thể bao gồm thêm không gian thư viện, cải tạo và các nâng cấp khác cho tòa nhà.",
+      "yes_means": "Bỏ phiếu THUẬN cho phép Hội đồng Thành phố bán tối đa $35,000,000 trái phiếu cho các cơ sở thư viện. Điều này cũng cho phép thành phố thu thuế bất động sản đủ để trả lại tiền gốc và tiền lãi của trái phiếu.",
+      "no_means": "Bỏ phiếu CHỐNG có nghĩa là Hội đồng Thành phố không được phép bán $35,000,000 trái phiếu thư viện này.",
+      "fiscal_impact": "Thành phố ước tính các trái phiếu sẽ tốn khoảng $26,026,500 tiền lãi (giả sử lãi suất 6%), tổng cộng khoảng $61,026,500 trả trong 20 năm. Thành phố ước tính mức tăng tối đa cho thuế hằng năm của một căn nhà trị giá $100,000 là $1.10. Con số này giả định có miễn thuế nhà ở chính (homestead exemption) $20,000.",
+      "jargon_meanings": [
+        "Thành phố vay tiền bằng cách bán trái phiếu cho nhà đầu tư, rồi trả lại dần theo thời gian.",
+        "Thành phố thu thuế bất động sản, ở đây là để trả các khoản nợ trái phiếu.",
+        "Số tiền vay cộng với chi phí phát sinh của việc vay.",
+        "Nhãn bắt buộc: việc trả khoản nợ này sẽ làm tăng thuế bất động sản phần nào."
+      ],
+      "fine_print": [
+        "Các trái phiếu này chi trả cho các dự án xây dựng và cải tạo, không dùng cho chi phí hoạt động hằng ngày của thành phố như trả lương nhân viên.",
+        "Theo ước tính của thành phố cho toàn bộ gói công viên và thư viện, chi phí cho một người đóng thuế điển hình sẽ hơn $40 mỗi năm khi khoản nợ được phát hành, có thể vào khoảng năm 2033.",
+        "Thành phố hiện vẫn còn tồn đọng nhiều dự án chưa hoàn thành từ các đợt trái phiếu trước đây đã được cử tri chấp thuận."
+      ],
+      "topic_whys": [
+        "Tiền trái phiếu sẽ được dùng để cải tạo và mở rộng Thư viện Chi nhánh Hampton tại Oak Hill và xây một thư viện chi nhánh mới ở Colony Park.",
+        "Các trái phiếu sẽ được trả bằng thuế bất động sản, điều mà lá phiếu ghi là tăng thuế."
+      ],
+      "voice_summaries": [
+        "Cho rằng việc cải tạo Chi nhánh Hampton là rất cần thiết và nói rằng hệ thống thư viện chưa theo kịp sự phát triển của Austin.",
+        "Cho rằng các khoản đầu tư này đáng giá nhưng đặt câu hỏi liệu bây giờ có phải là thời điểm và cách chi trả phù hợp hay không.",
+        "Lập luận rằng đề xuất trái phiếu công viên và thư viện đủ nhỏ để không gây gánh nặng lớn cho người đóng thuế."
+      ],
+      "official_text": "ĐÂY LÀ MỘT KHOẢN TĂNG THUẾ; việc phát hành trái phiếu với số tiền $35,000,000 cho các cơ sở thư viện và việc đánh thuế đủ để trả tiền gốc và tiền lãi của trái phiếu."
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/text/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+    "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+    "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_B,_Library_Bond_Measure_(November_2026)",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://www.austintexas.gov/Bond2026",
+    "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+    "https://www.austintexas.gov/capital-delivery/2026-bond-development"
+  ],
+  "generated_at": "2026-12-12T19:50:16+00:00"
+}

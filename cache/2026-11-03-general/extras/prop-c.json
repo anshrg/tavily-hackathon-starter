@@ -1,0 +1,225 @@
+{
+  "prop_id": "prop-c",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop C asks, in one 100-word sentence, whether Austin's redistricting commission should be declared independent of Council, let students serve, change how vacancies are filled & let staff talk to it outside meetings 😮‍💨",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a city constitution. Changing it requires a public vote."
+    },
+    {
+      "term": "Independent Citizens Redistricting Commission (ICRC)",
+      "meaning": "A citizen panel that draws the lines for Austin's 10 City Council districts."
+    },
+    {
+      "term": "residency duration exceptions",
+      "meaning": "Exceptions to rules about how long someone must have lived in Austin to serve."
+    },
+    {
+      "term": "filing vacancies",
+      "meaning": "Filling open seats on the commission when a member leaves."
+    },
+    {
+      "term": "Texas Open Meetings Act",
+      "meaning": "State law requiring government bodies to do their official business in public meetings."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "Beyond declaring independence, the measure would widen who can apply to serve on the commission and spell out how members are selected and vacancies filled.",
+      "quote": "It would also expand who can apply to be on the commission and determine the selection and vacancy filling process.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "text": "The commission could revisit council district lines whenever the city's own boundaries change, not only during its regular redistricting cycle, and would get more flexibility to fill vacancies.",
+      "quote": "The amendment also allows the commissioners to talk to city staff outside of meetings, review the city council districts when the city’s boundary changes and gives it more flexibility to fill vacancies.",
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes City Charter rules for the commission that draws City Council district lines, including its independence from the council and how staff communicate with it."
+    }
+  ],
+  "voices": [],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Ballot guide breakdown of all 10 propositions"
+    },
+    {
+      "headline": "What Austin voters should know about Prop I",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Explainer quoting Prop C ballot language"
+    },
+    {
+      "headline": "Overview of the propositions Austinites are voting on now",
+      "domain": "austin.culturemap.com",
+      "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Voter's guide overview of all propositions"
+    },
+    {
+      "headline": "Austin has seven smaller charter amendments. Here's where we stand",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Overview of smaller charter amendments"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Plain explanation of Prop C"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Explainer describing Prop C amendment"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop C asks, in one 100-word sentence, whether Austin's redistricting commission should be declared independent of Council, let students serve, change how vacancies are filled & let staff talk to it outside meetings 😮‍💨",
+      "plain_english": "Austin's Independent Citizens Redistricting Commission redraws Austin's 10 council districts every 10 years. This change to the City Charter would clarify the commission's independence and procedures. It lets the commission review City Council district boundaries when the city's boundary changes, and it sets guidelines on when district maps take effect. It lets college students serve and changes how vacancies are filled. It also lets city staff talk with commissioners outside of a meeting, as long as this does not conflict with the Texas Open Meetings Act.",
+      "yes_means": "A yes vote amends the City Charter. The charter then states the redistricting commission is independent of City Council control. The commission can review districts after the city's boundary lines change. Student members get exceptions to voter registration and residency duration rules. The pool of potential appointees grows. The charter clarifies how and when vacancies are filled and provides an effective date for the redistricting plan. City staff can communicate with the commission outside of a meeting if this complies with the Texas Open Meetings Act.",
+      "no_means": "A no vote means the City Charter is not amended with these changes to the redistricting commission.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a city constitution. Changing it requires a public vote.",
+        "A citizen panel that draws the lines for Austin's 10 City Council districts.",
+        "Exceptions to rules about how long someone must have lived in Austin to serve.",
+        "Filling open seats on the commission when a member leaves.",
+        "State law requiring government bodies to do their official business in public meetings."
+      ],
+      "fine_print": [
+        "Beyond declaring independence, the measure would widen who can apply to serve on the commission and spell out how members are selected and vacancies filled.",
+        "The commission could revisit council district lines whenever the city's own boundaries change, not only during its regular redistricting cycle, and would get more flexibility to fill vacancies."
+      ],
+      "topic_whys": [
+        "It changes City Charter rules for the commission that draws City Council district lines, including its independence from the council and how staff communicate with it."
+      ],
+      "voice_summaries": [],
+      "official_text": "Shall the City Charter be amended to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of City Council control, allow the ICRC to review City districts after changes to the City’s boundary lines, create voter registration and residency duration exceptions for student members, provide an effective date for the redistricting plan adopted by the ICRC, increase the potential appointees to the ICRC, clarify the method and timing of filing vacancies on the ICRC, and allow City staff to communicate with the ICRC outside of meeting as long as such communication is in compliance with the Texas Open Meetings Act?"
+    },
+    "es": {
+      "tweet": "La Prop C pregunta, en una sola oración de 100 palabras, si la comisión de redistribución de distritos de Austin debe declararse independiente del Concejo, permitir que estudiantes sean miembros, cambiar cómo se llenan las vacantes y permitir que el personal de la ciudad hable con ella fuera de las reuniones 😮‍💨",
+      "plain_english": "La Comisión Independiente de Ciudadanos para la Redistribución de Distritos de Austin vuelve a trazar los 10 distritos del concejo de Austin cada 10 años. Este cambio a la Carta Municipal aclararía la independencia y los procedimientos de la comisión. Le permite revisar los límites de los distritos del Concejo Municipal cuando cambian los límites de la ciudad, y establece pautas sobre cuándo entran en vigor los mapas de los distritos. Permite que estudiantes universitarios sean miembros y cambia cómo se llenan las vacantes. También permite que el personal de la ciudad hable con los comisionados fuera de una reunión, siempre que esto no esté en conflicto con la Ley de Reuniones Abiertas de Texas.",
+      "yes_means": "Un voto a favor (SÍ) modifica la Carta Municipal. La carta entonces dirá que la comisión de redistribución de distritos es independiente del control del Concejo Municipal. La comisión podrá revisar los distritos después de que cambien los límites de la ciudad. Los miembros estudiantes tendrán excepciones a las reglas de inscripción como votante y de tiempo de residencia. Aumenta el grupo de posibles candidatos a ser nombrados. La carta aclara cómo y cuándo se llenan las vacantes y establece una fecha de entrada en vigor para el plan de redistribución. El personal de la ciudad podrá comunicarse con la comisión fuera de una reunión si esto cumple con la Ley de Reuniones Abiertas de Texas.",
+      "no_means": "Un voto en contra (NO) significa que la Carta Municipal no se modifica con estos cambios a la comisión de redistribución de distritos.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El reglamento fundador de Austin, como una constitución de la ciudad. Para cambiarlo se necesita un voto público.",
+        "Un grupo de ciudadanos que traza los límites de los 10 distritos del Concejo Municipal de Austin.",
+        "Excepciones a las reglas sobre cuánto tiempo una persona debe haber vivido en Austin para poder ser miembro.",
+        "Llenar los puestos vacíos en la comisión cuando un miembro se va.",
+        "Ley estatal que exige que los organismos del gobierno realicen sus asuntos oficiales en reuniones públicas."
+      ],
+      "fine_print": [
+        "Además de declarar su independencia, la medida ampliaría quién puede solicitar ser miembro de la comisión y detallaría cómo se seleccionan los miembros y cómo se llenan las vacantes.",
+        "La comisión podría revisar los límites de los distritos del concejo cada vez que cambien los límites de la ciudad, no solo durante su ciclo regular de redistribución, y tendría más flexibilidad para llenar vacantes."
+      ],
+      "topic_whys": [
+        "Cambia las reglas de la Carta Municipal para la comisión que traza los distritos del Concejo Municipal, incluida su independencia del concejo y cómo el personal se comunica con ella."
+      ],
+      "voice_summaries": [],
+      "official_text": "¿Se deberá modificar la Carta Municipal para aclarar que la Comisión Independiente de Ciudadanos para la Redistribución de Distritos (ICRC) es independiente del control del Concejo Municipal, permitir que la ICRC revise los distritos de la Ciudad después de cambios en los límites de la Ciudad, crear excepciones de inscripción como votante y de tiempo de residencia para los miembros estudiantes, establecer una fecha de entrada en vigor para el plan de redistribución adoptado por la ICRC, aumentar los posibles candidatos a ser nombrados a la ICRC, aclarar el método y el momento para llenar vacantes en la ICRC, y permitir que el personal de la Ciudad se comunique con la ICRC fuera de las reuniones siempre que dicha comunicación cumpla con la Ley de Reuniones Abiertas de Texas?"
+    },
+    "zh": {
+      "tweet": "C号提案用一句长达100个单词的话询问：奥斯汀的选区重划委员会是否应被宣布独立于市议会、是否允许学生担任委员、是否改变空缺填补方式，以及是否允许市政府工作人员在会议之外与委员会沟通 😮‍💨",
+      "plain_english": "奥斯汀独立公民选区重划委员会每10年重新划定奥斯汀的10个市议会选区。这项《城市宪章》修正案将明确该委员会的独立性和工作程序。它允许委员会在城市边界发生变化时审查市议会选区边界，并规定选区地图何时生效。它允许大学生担任委员，并改变空缺的填补方式。它还允许市政府工作人员在会议之外与委员沟通，前提是不违反《德克萨斯州公开会议法》。",
+      "yes_means": "投“赞成”票即修订《城市宪章》。宪章将规定选区重划委员会独立于市议会的控制。城市边界线变化后，委员会可以审查选区。学生委员可不受选民登记和居住年限规定的限制。可被任命人选的范围将扩大。宪章将明确空缺的填补方式和时间，并规定选区重划方案的生效日期。只要符合《德克萨斯州公开会议法》，市政府工作人员可以在会议之外与委员会沟通。",
+      "no_means": "投“反对”票意味着《城市宪章》不会作出这些有关选区重划委员会的修改。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的根本规章，类似于城市的宪法。修改它需要经过公众投票。",
+        "由公民组成的小组，负责划定奥斯汀10个市议会选区的边界。",
+        "对担任委员者必须在奥斯汀居住多长时间这一规定的例外。",
+        "当委员离职时，填补委员会中的空缺席位。",
+        "要求政府机构在公开会议上处理正式事务的州法律。"
+      ],
+      "fine_print": [
+        "除宣布独立外，该措施还将扩大可申请担任委员的人员范围，并明确委员的遴选方式和空缺的填补方式。",
+        "每当城市自身边界发生变化时，委员会都可以重新审查市议会选区边界，而不仅限于常规的选区重划周期；委员会在填补空缺方面也将获得更大的灵活性。"
+      ],
+      "topic_whys": [
+        "它修改了《城市宪章》中关于负责划定市议会选区边界的委员会的规定，包括该委员会独立于市议会，以及工作人员如何与其沟通。"
+      ],
+      "voice_summaries": [],
+      "official_text": "是否应修订《城市宪章》，以明确独立公民选区重划委员会（ICRC）独立于市议会的控制；允许ICRC在城市边界线变化后审查城市选区；为学生委员设立选民登记和居住年限方面的例外；规定ICRC所通过的选区重划方案的生效日期；增加ICRC的潜在被任命人选；明确ICRC空缺的填补方式和时间；并允许市政府工作人员在会议之外与ICRC沟通，前提是此类沟通符合《德克萨斯州公开会议法》？"
+    },
+    "ar": {
+      "tweet": "يسأل المقترح C، في جملة واحدة من 100 كلمة، عمّا إذا كان ينبغي إعلان استقلال لجنة إعادة تقسيم الدوائر في أوستن عن المجلس البلدي، والسماح للطلاب بالعمل فيها، وتغيير طريقة شغل المقاعد الشاغرة، والسماح لموظفي المدينة بالتواصل معها خارج الاجتماعات 😮‍💨",
+      "plain_english": "تعيد لجنة المواطنين المستقلة لإعادة تقسيم الدوائر في أوستن رسم الدوائر العشر للمجلس البلدي كل 10 سنوات. وهذا التعديل على ميثاق المدينة يوضّح استقلال اللجنة وإجراءاتها. فهو يسمح للجنة بمراجعة حدود دوائر المجلس البلدي عندما تتغير حدود المدينة، ويضع قواعد لموعد بدء العمل بخرائط الدوائر. ويسمح لطلاب الجامعات بالعمل في اللجنة، ويغيّر طريقة شغل المقاعد الشاغرة. كما يسمح لموظفي المدينة بالتحدث مع أعضاء اللجنة خارج الاجتماعات، بشرط ألا يتعارض ذلك مع قانون الاجتماعات المفتوحة في تكساس.",
+      "yes_means": "التصويت بـ«نعم» يعني تعديل ميثاق المدينة. وعندها ينص الميثاق على أن لجنة إعادة تقسيم الدوائر مستقلة عن سيطرة المجلس البلدي. ويمكن للجنة مراجعة الدوائر بعد تغيّر حدود المدينة. ويحصل الأعضاء الطلاب على استثناءات من قواعد تسجيل الناخبين ومدة الإقامة. ويتّسع نطاق الأشخاص الذين يمكن تعيينهم. ويوضّح الميثاق كيفية شغل المقاعد الشاغرة وموعده، ويحدد تاريخ بدء العمل بخطة إعادة التقسيم. ويمكن لموظفي المدينة التواصل مع اللجنة خارج الاجتماعات إذا كان ذلك متوافقًا مع قانون الاجتماعات المفتوحة في تكساس.",
+      "no_means": "التصويت بـ«لا» يعني عدم تعديل ميثاق المدينة بهذه التغييرات المتعلقة بلجنة إعادة تقسيم الدوائر.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة التأسيسية لمدينة أوستن، وهي بمثابة دستور المدينة. ويتطلب تغييرها تصويتًا عامًا.",
+        "هيئة من المواطنين ترسم حدود الدوائر العشر للمجلس البلدي في أوستن.",
+        "استثناءات من القواعد المتعلقة بالمدة التي يجب أن يكون الشخص قد عاشها في أوستن ليعمل في اللجنة.",
+        "شغل المقاعد الشاغرة في اللجنة عندما يغادرها أحد الأعضاء.",
+        "قانون الولاية الذي يُلزم الهيئات الحكومية بإنجاز أعمالها الرسمية في اجتماعات علنية."
+      ],
+      "fine_print": [
+        "إلى جانب إعلان الاستقلال، سيوسّع هذا الإجراء نطاق من يحق لهم التقدم للعمل في اللجنة، ويوضّح طريقة اختيار الأعضاء وشغل المقاعد الشاغرة.",
+        "يمكن للجنة إعادة النظر في حدود دوائر المجلس البلدي كلما تغيّرت حدود المدينة نفسها، وليس فقط خلال دورتها المعتادة لإعادة التقسيم، وستحصل على مرونة أكبر في شغل المقاعد الشاغرة."
+      ],
+      "topic_whys": [
+        "يغيّر قواعد ميثاق المدينة الخاصة باللجنة التي ترسم حدود دوائر المجلس البلدي، بما في ذلك استقلالها عن المجلس وطريقة تواصل الموظفين معها."
+      ],
+      "voice_summaries": [],
+      "official_text": "هل ينبغي تعديل ميثاق المدينة لتوضيح أن لجنة المواطنين المستقلة لإعادة تقسيم الدوائر (ICRC) مستقلة عن سيطرة المجلس البلدي، والسماح للجنة بمراجعة دوائر المدينة بعد التغييرات في حدود المدينة، وإنشاء استثناءات من شرطي تسجيل الناخبين ومدة الإقامة للأعضاء الطلاب، وتحديد تاريخ بدء العمل بخطة إعادة التقسيم التي تعتمدها اللجنة، وزيادة عدد الأشخاص المحتمل تعيينهم في اللجنة، وتوضيح طريقة وتوقيت شغل المقاعد الشاغرة في اللجنة، والسماح لموظفي المدينة بالتواصل مع اللجنة خارج الاجتماعات طالما كان هذا التواصل متوافقًا مع قانون الاجتماعات المفتوحة في تكساس؟"
+    },
+    "vi": {
+      "tweet": "Dự luật C hỏi, chỉ trong một câu dài 100 chữ, liệu ủy ban vẽ lại ranh giới khu vực bầu cử của Austin có nên được tuyên bố độc lập với Hội đồng Thành phố, cho phép sinh viên tham gia, thay đổi cách lấp các ghế trống và cho phép nhân viên thành phố trao đổi với ủy ban ngoài các cuộc họp hay không 😮‍💨",
+      "plain_english": "Ủy ban Công dân Độc lập về Phân định Khu vực Bầu cử của Austin vẽ lại 10 khu vực hội đồng thành phố của Austin mỗi 10 năm một lần. Thay đổi này đối với Hiến chương Thành phố sẽ làm rõ tính độc lập và thủ tục của ủy ban. Thay đổi này cho phép ủy ban xem xét lại ranh giới các khu vực Hội đồng Thành phố khi ranh giới của thành phố thay đổi, và đặt ra hướng dẫn về thời điểm bản đồ khu vực có hiệu lực. Thay đổi này cho phép sinh viên đại học tham gia ủy ban và thay đổi cách lấp các ghế trống. Thay đổi này cũng cho phép nhân viên thành phố trao đổi với các ủy viên bên ngoài cuộc họp, miễn là việc này không mâu thuẫn với Đạo luật Họp Công khai của Texas.",
+      "yes_means": "Bỏ phiếu THUẬN là sửa đổi Hiến chương Thành phố. Khi đó, hiến chương sẽ ghi rõ ủy ban phân định khu vực bầu cử độc lập, không chịu sự kiểm soát của Hội đồng Thành phố. Ủy ban có thể xem xét lại các khu vực sau khi đường ranh giới của thành phố thay đổi. Các thành viên là sinh viên được miễn một số quy định về đăng ký cử tri và thời gian cư trú. Số người có thể được bổ nhiệm sẽ tăng lên. Hiến chương làm rõ cách thức và thời điểm lấp các ghế trống, đồng thời quy định ngày có hiệu lực của kế hoạch phân định khu vực. Nhân viên thành phố có thể trao đổi với ủy ban bên ngoài cuộc họp nếu việc này tuân thủ Đạo luật Họp Công khai của Texas.",
+      "no_means": "Bỏ phiếu CHỐNG nghĩa là Hiến chương Thành phố không được sửa đổi với những thay đổi này đối với ủy ban phân định khu vực bầu cử.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp của thành phố. Muốn thay đổi phải có cuộc bỏ phiếu của người dân.",
+        "Một nhóm công dân vẽ đường ranh giới cho 10 khu vực Hội đồng Thành phố của Austin.",
+        "Các trường hợp ngoại lệ đối với quy định về thời gian một người phải sống ở Austin để được tham gia ủy ban.",
+        "Lấp các ghế trống trong ủy ban khi có thành viên rời đi.",
+        "Luật của tiểu bang yêu cầu các cơ quan chính quyền thực hiện công việc chính thức trong các cuộc họp công khai."
+      ],
+      "fine_print": [
+        "Ngoài việc tuyên bố tính độc lập, dự luật sẽ mở rộng đối tượng có thể nộp đơn tham gia ủy ban và quy định rõ cách chọn thành viên và lấp ghế trống.",
+        "Ủy ban có thể xem xét lại ranh giới các khu vực hội đồng bất cứ khi nào ranh giới của chính thành phố thay đổi, không chỉ trong chu kỳ phân định thường lệ, và sẽ linh hoạt hơn trong việc lấp ghế trống."
+      ],
+      "topic_whys": [
+        "Dự luật thay đổi các quy định trong Hiến chương Thành phố về ủy ban vẽ ranh giới các khu vực Hội đồng Thành phố, bao gồm tính độc lập của ủy ban đối với hội đồng và cách nhân viên trao đổi với ủy ban."
+      ],
+      "voice_summaries": [],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để làm rõ rằng Ủy ban Công dân Độc lập về Phân định Khu vực Bầu cử (ICRC) độc lập, không chịu sự kiểm soát của Hội đồng Thành phố, cho phép ICRC xem xét lại các khu vực của Thành phố sau khi đường ranh giới của Thành phố thay đổi, tạo ngoại lệ về đăng ký cử tri và thời gian cư trú cho các thành viên là sinh viên, quy định ngày có hiệu lực cho kế hoạch phân định khu vực do ICRC thông qua, tăng số người có thể được bổ nhiệm vào ICRC, làm rõ phương thức và thời điểm lấp các ghế trống trong ICRC, và cho phép nhân viên Thành phố trao đổi với ICRC bên ngoài cuộc họp miễn là việc trao đổi đó tuân thủ Đạo luật Họp Công khai của Texas hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
+    "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+    "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+    "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+    "https://www.austinchronicle.com/wp-content/uploads/issues/2026-10-30/chronicle.pdf"
+  ],
+  "generated_at": "2026-12-12T19:51:16+00:00"
+}

@@ -1,0 +1,321 @@
+{
+  "prop_id": "prop-i",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop I asks: put an outside review of Austin city spending in the charter, every 5 years and before any tax-rate election, and the reviewer must find savings bigger than its fee. Official name? A five-word mouthful 😅",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's basic governing document, like a city constitution; changing it takes a public vote."
+    },
+    {
+      "term": "Independent Affordability and Efficiency Initiative",
+      "meaning": "The official name for an outside company's review of city spending and services."
+    },
+    {
+      "term": "tax rate increase election",
+      "meaning": "A vote where the city asks residents to approve raising the property tax rate."
+    },
+    {
+      "term": "independent contractor",
+      "meaning": "An outside company hired by the city, not city staff, to do the review."
+    },
+    {
+      "term": "annual and multi-year savings",
+      "meaning": "Money the city could save each year and over several years combined."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "The city could not ask voters to approve a tax increase unless one of these reviews had been finished within the prior 12 months.",
+      "quote": "It would also bar the city from asking voters to approve a tax hike unless an audit had been completed within the previous 12 months.",
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+      "title": "Austin voters reject Prop I. See which other bonds passed and failed"
+    },
+    {
+      "text": "The review identifies possible savings, but the City Council would still decide whether to act on them.",
+      "quote": "Proposition I, spearheaded by the local PAC Save Austin Now, would require Austin to undergo an independent spending audit every five years to identify potential cost savings for City Council to consider.",
+      "url": "https://www.statesman.com/news/article/austin-prop-i-campaign-finance-22494823.php",
+      "title": "Are MAGA billionaires behind Austin’s city spending audit measure?"
+    },
+    {
+      "text": "The measure does not automatically end the outside audit the city already started under its own ordinance.",
+      "quote": "The proposal language does not automatically force the current audit to be repealed.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It adds a charter requirement for regular outside reviews of city spending and operations."
+    },
+    {
+      "topic": "affordability",
+      "why": "It requires a review before any election to raise the city tax rate and ties the review to finding savings."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Save Austin Now",
+      "role": "Political action committee",
+      "stance": "supports",
+      "summary": "The PAC led the petition drive and campaign to put the outside audit requirement in the City Charter.",
+      "quote": "Proposition I, spearheaded by the local PAC Save Austin Now, would require Austin to undergo an independent spending audit every five years to identify potential cost savings for City Council to consider.",
+      "url": "https://www.statesman.com/news/article/austin-prop-i-campaign-finance-22494823.php",
+      "title": "Are MAGA billionaires behind Austin’s city spending audit measure?"
+    },
+    {
+      "speaker": "Bill Aleshire",
+      "role": "Author of Prop I, Austin lawyer and former Travis County judge",
+      "stance": "supports",
+      "summary": "Wrote the proposition and says it would replace the audit the city is already doing.",
+      "quote": "If Prop I passes, Bill Aleshire, an Austin lawyer and former Travis County judge who authored the proposition, said it would replace the audit already being done by the city.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Vanessa Fuentes",
+      "role": "Austin City Council Member",
+      "stance": "opposes",
+      "summary": "Says the measure would be expensive and that requiring consultants to find cuts covering their fees is a conflict of interest.",
+      "quote": "City Council Member Vanessa Fuentes spoke out during an Oct. 7 press conference against the proposal.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Greg Casar",
+      "role": "U.S. Representative, D-Austin",
+      "stance": "opposes",
+      "summary": "Spoke at a rally against the measure, arguing it was driven by outside donors and for-profit consultants.",
+      "quote": "“Prop I did not come from Austin,” U.S. Rep. Greg Casar, an Austin Democrat, declared at a rally in early October outside City Hall to oppose the measure.",
+      "url": "https://www.statesman.com/news/article/austin-prop-i-campaign-finance-22494823.php",
+      "title": "Are MAGA billionaires behind Austin’s city spending audit measure?"
+    },
+    {
+      "speaker": "Kirk Watson",
+      "role": "Mayor of Austin",
+      "stance": "opposes",
+      "summary": "Has called the proposal a political attack; backed the city's own outside audit ordinance instead.",
+      "quote": "Mayor Kirk Watson was not at the event but has previously called the proposal a political attack.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Don’t DOGE Our Austin",
+      "role": "Political action committee",
+      "stance": "opposes",
+      "summary": "PAC formed to campaign against the measure, comparing it to federal DOGE spending cuts.",
+      "quote": "The local PAC behind the signs, Don’t DOGE Our Austin, opposes a ballot measure that critics have compared to Musk’s short-lived but impactful effort to slash federal spending and characterized as an effort by out-of-state MAGA billionaires to gut public services.",
+      "url": "https://www.statesman.com/news/article/austin-prop-i-campaign-finance-22494823.php",
+      "title": "Are MAGA billionaires behind Austin’s city spending audit measure?"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Ballot explainer describing Prop I origins"
+    },
+    {
+      "headline": "What Austin voters should know about Prop I",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "'What voters should know' explainer with ballot text"
+    },
+    {
+      "headline": "Opposing political groups go head-to-head on Austin’s Prop I",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/local/austin/opposing-political-groups-go-head-to-head-on-austins-prop-i/amp",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Both groups support or oppose; 'head-to-head'"
+    },
+    {
+      "headline": "Petition launched to force spending, efficiency audits at city of Austin",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/local/austin/petition-launched-to-force-regular-spending-audits-at-city-of-austin",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Factual petition launch report"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop I asks: put an outside review of Austin city spending in the charter, every 5 years and before any tax-rate election, and the reviewer must find savings bigger than its fee. Official name? A five-word mouthful 😅",
+      "plain_english": "Proposition I is a change to the City Charter. It requires the city to have an outside company review city spending, called an \"Independent Affordability and Efficiency Initiative.\" This review happens every five years and before any election to raise the tax rate. The company must find yearly and multi-year savings that are bigger than what the city pays it. Because the rule goes in the charter, changing it later takes another vote of the people.",
+      "yes_means": "A YES vote adds this outside review to the City Charter. The city must hold it on a regular basis and before any tax rate increase election. The hired company must find savings larger than its own cost. Any later changes would have to go back to voters. The measure's author says it would replace the review the city is already doing, but the wording does not automatically cancel that review.",
+      "no_means": "The city's current outside review, done by a company called Public Works, stays in place. The City Council can change or remove an ordinance more easily than a charter rule.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's basic governing document, like a city constitution; changing it takes a public vote.",
+        "The official name for an outside company's review of city spending and services.",
+        "A vote where the city asks residents to approve raising the property tax rate.",
+        "An outside company hired by the city, not city staff, to do the review.",
+        "Money the city could save each year and over several years combined."
+      ],
+      "fine_print": [
+        "The city could not ask voters to approve a tax increase unless one of these reviews had been finished within the prior 12 months.",
+        "The review identifies possible savings, but the City Council would still decide whether to act on them.",
+        "The measure does not automatically end the outside audit the city already started under its own ordinance."
+      ],
+      "topic_whys": [
+        "It adds a charter requirement for regular outside reviews of city spending and operations.",
+        "It requires a review before any election to raise the city tax rate and ties the review to finding savings."
+      ],
+      "voice_summaries": [
+        "The PAC led the petition drive and campaign to put the outside audit requirement in the City Charter.",
+        "Wrote the proposition and says it would replace the audit the city is already doing.",
+        "Says the measure would be expensive and that requiring consultants to find cuts covering their fees is a conflict of interest.",
+        "Spoke at a rally against the measure, arguing it was driven by outside donors and for-profit consultants.",
+        "Has called the proposal a political attack; backed the city's own outside audit ordinance instead.",
+        "PAC formed to campaign against the measure, comparing it to federal DOGE spending cuts."
+      ],
+      "official_text": "Shall the City Charter be amended to require an Independent Affordability and Efficiency Initiative on a regular basis and before any tax rate increase election and requiring the independent contractor to identify annual and multi-year savings that exceed the cost of the contractor’s service?"
+    },
+    "es": {
+      "tweet": "La Prop I pregunta: ¿incluir en la carta municipal una revisión externa del gasto de la Ciudad de Austin, cada 5 años y antes de cualquier elección sobre la tasa de impuestos? La empresa revisora tendría que encontrar ahorros mayores que lo que cobra. ¿Nombre oficial? Uno larguísimo 😅",
+      "plain_english": "La Proposición I es un cambio a la Carta Municipal (City Charter). Exige que la ciudad contrate a una empresa externa para revisar el gasto de la ciudad. Esta revisión se llama \"Iniciativa Independiente de Asequibilidad y Eficiencia\". La revisión se hace cada cinco años y antes de cualquier elección para subir la tasa de impuestos. La empresa debe encontrar ahorros anuales y de varios años que sean mayores que lo que la ciudad le paga. Como la regla quedaría en la carta municipal, cambiarla más adelante requiere otro voto de la gente.",
+      "yes_means": "Un voto SÍ agrega esta revisión externa a la Carta Municipal. La ciudad tendría que hacerla de forma regular y antes de cualquier elección para subir la tasa de impuestos. La empresa contratada tendría que encontrar ahorros mayores que su propio costo. Cualquier cambio futuro tendría que volver a los votantes. El autor de la medida dice que reemplazaría la revisión que la ciudad ya está haciendo, pero el texto no cancela esa revisión automáticamente.",
+      "no_means": "La revisión externa actual de la ciudad, hecha por una empresa llamada Public Works, sigue vigente. El Concejo Municipal puede cambiar o eliminar una ordenanza con más facilidad que una regla de la carta municipal.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El documento básico de gobierno de Austin, como una constitución de la ciudad; cambiarlo requiere un voto público.",
+        "El nombre oficial de la revisión que hace una empresa externa del gasto y los servicios de la ciudad.",
+        "Una votación en la que la ciudad pide a los residentes que aprueben subir la tasa del impuesto sobre la propiedad.",
+        "Una empresa externa contratada por la ciudad, no personal de la ciudad, para hacer la revisión.",
+        "Dinero que la ciudad podría ahorrar cada año y en varios años sumados."
+      ],
+      "fine_print": [
+        "La ciudad no podría pedir a los votantes que aprueben un aumento de impuestos a menos que se haya terminado una de estas revisiones en los 12 meses anteriores.",
+        "La revisión identifica posibles ahorros, pero el Concejo Municipal seguiría decidiendo si actúa o no sobre ellos.",
+        "La medida no pone fin automáticamente a la auditoría externa que la ciudad ya comenzó bajo su propia ordenanza."
+      ],
+      "topic_whys": [
+        "Agrega a la carta municipal un requisito de revisiones externas regulares del gasto y las operaciones de la ciudad.",
+        "Exige una revisión antes de cualquier elección para subir la tasa de impuestos de la ciudad y vincula la revisión a encontrar ahorros."
+      ],
+      "voice_summaries": [
+        "El PAC dirigió la recolección de firmas y la campaña para incluir el requisito de auditoría externa en la Carta Municipal.",
+        "Redactó la proposición y dice que reemplazaría la auditoría que la ciudad ya está haciendo.",
+        "Dice que la medida sería costosa y que exigir que los consultores encuentren recortes que cubran sus honorarios es un conflicto de intereses.",
+        "Habló en un mitin en contra de la medida y argumentó que la impulsaron donantes de fuera y consultores con fines de lucro.",
+        "Ha calificado la propuesta como un ataque político; en cambio, apoyó la ordenanza de auditoría externa de la propia ciudad.",
+        "PAC creado para hacer campaña en contra de la medida, que la compara con los recortes de gasto federal de DOGE."
+      ],
+      "official_text": "¿Se deberá enmendar la Carta Municipal para exigir una Iniciativa Independiente de Asequibilidad y Eficiencia de forma regular y antes de cualquier elección para aumentar la tasa de impuestos, y exigir que el contratista independiente identifique ahorros anuales y de varios años que superen el costo del servicio del contratista?"
+    },
+    "zh": {
+      "tweet": "I号提案问的是：是否把对奥斯汀市政府开支的外部审查写进市宪章，每5年一次，并在任何税率选举之前进行，而且审查方找到的节省金额必须超过它收取的费用。正式名称？一长串，读起来真拗口 😅",
+      "plain_english": "I号提案是对《市宪章》的修改。它要求市政府请一家外部公司审查市政府的开支，这项审查叫做“独立可负担性与效率倡议”。审查每五年进行一次，并且在任何提高税率的选举之前也要进行。这家公司必须找出每年和多年的节省金额，而且要比市政府付给它的费用多。因为这条规定写进市宪章，以后要修改它，需要再由选民投票决定。",
+      "yes_means": "投“赞成”（YES）票表示把这项外部审查加入《市宪章》。市政府必须定期进行审查，并在任何提高税率的选举之前进行。受雇的公司必须找出比它自己的费用更多的节省金额。以后的任何修改都必须再交由选民决定。提案起草人说，这将取代市政府目前正在进行的审查，但条文并不会自动取消那项审查。",
+      "no_means": "投“反对”（NO）票表示市政府目前由一家名为 Public Works 的公司进行的外部审查将继续保留。市议会修改或取消一项条例，比修改市宪章规定更容易。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本治理文件，就像一部城市宪法；修改它需要公众投票。",
+        "外部公司对市政府开支和服务进行审查的正式名称。",
+        "市政府请居民批准提高房产税税率的投票。",
+        "由市政府雇用、而不是市政府员工的外部公司，负责进行审查。",
+        "市政府每年以及多年合计可能节省的钱。"
+      ],
+      "fine_print": [
+        "除非在之前12个月内已完成一次这样的审查，否则市政府不能请选民批准加税。",
+        "审查会找出可能节省的地方，但是否采取行动仍由市议会决定。",
+        "这项提案不会自动终止市政府根据自己的条例已经开始的外部审计。"
+      ],
+      "topic_whys": [
+        "它在市宪章中增加一项要求：定期对市政府的开支和运作进行外部审查。",
+        "它要求在任何提高市税率的选举之前进行审查，并把审查与找出节省金额挂钩。"
+      ],
+      "voice_summaries": [
+        "这个政治行动委员会（PAC）领导了请愿和竞选活动，要把外部审计要求写进《市宪章》。",
+        "起草了这项提案，并表示它将取代市政府目前正在进行的审计。",
+        "认为这项提案代价高昂，并且要求顾问找出足以支付其费用的削减是一种利益冲突。",
+        "在反对这项提案的集会上发言，认为它是由外部捐款人和营利性顾问推动的。",
+        "称这项提案是一种政治攻击；转而支持市政府自己的外部审计条例。",
+        "为反对这项提案而成立的政治行动委员会（PAC），把它比作联邦 DOGE 的开支削减。"
+      ],
+      "official_text": "是否应修订《市宪章》，要求定期并在任何提高税率的选举之前进行“独立可负担性与效率倡议”，并要求独立承包商找出超过其服务费用的年度及多年节省金额？"
+    },
+    "ar": {
+      "tweet": "المقترح I يسأل: هل يُضاف إلى الميثاق مراجعة خارجية لإنفاق مدينة أوستن كل 5 سنوات وقبل أي انتخاب على معدل الضريبة، على أن تجد الجهة المراجِعة وفورات أكبر من أتعابها؟ والاسم الرسمي؟ خمس كلمات طويلة 😅",
+      "plain_english": "المقترح I هو تعديل على ميثاق المدينة. وهو يُلزم المدينة بأن تكلّف شركة خارجية بمراجعة إنفاق المدينة، وتُسمّى هذه المراجعة \"المبادرة المستقلة للقدرة على تحمّل التكاليف والكفاءة\". تجري هذه المراجعة كل خمس سنوات، وقبل أي انتخاب لرفع معدل الضريبة. ويجب على الشركة أن تجد وفورات سنوية ومتعددة السنوات تزيد على ما تدفعه لها المدينة. ولأن هذه القاعدة ستُوضع في الميثاق، فإن تغييرها لاحقًا يحتاج إلى تصويت آخر من السكان.",
+      "yes_means": "التصويت بـ\"نعم\" يضيف هذه المراجعة الخارجية إلى ميثاق المدينة. ويجب على المدينة إجراؤها بشكل منتظم وقبل أي انتخاب لزيادة معدل الضريبة. ويجب على الشركة المتعاقد معها أن تجد وفورات تزيد على تكلفتها هي. وأي تغييرات لاحقة يجب أن تُعرض مرة أخرى على الناخبين. ويقول واضع المقترح إنه سيحلّ محل المراجعة التي تجريها المدينة حاليًا، لكن نصّه لا يُلغي تلك المراجعة تلقائيًا.",
+      "no_means": "تبقى المراجعة الخارجية الحالية للمدينة، التي تجريها شركة تُدعى Public Works، كما هي. ويستطيع مجلس المدينة تعديل أو إلغاء قرار بلدي بسهولة أكبر من تعديل قاعدة في الميثاق.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة الأساسية لحكم مدينة أوستن، وهي بمثابة دستور للمدينة؛ وتغييرها يحتاج إلى تصويت عام.",
+        "الاسم الرسمي لمراجعة تجريها شركة خارجية لإنفاق المدينة وخدماتها.",
+        "انتخاب تطلب فيه المدينة من السكان الموافقة على رفع معدل ضريبة العقارات.",
+        "شركة خارجية تتعاقد معها المدينة، وليست من موظفي المدينة، لإجراء المراجعة.",
+        "الأموال التي يمكن أن توفّرها المدينة كل عام وعلى مدى عدة سنوات مجتمعة."
+      ],
+      "fine_print": [
+        "لا يحق للمدينة أن تطلب من الناخبين الموافقة على زيادة ضريبية إلا إذا اكتملت إحدى هذه المراجعات خلال الأشهر الـ12 السابقة.",
+        "تحدد المراجعة الوفورات الممكنة، لكن مجلس المدينة هو الذي يقرر ما إذا كان سيعمل بها.",
+        "لا يُنهي هذا المقترح تلقائيًا التدقيق الخارجي الذي بدأته المدينة بالفعل بموجب قرارها البلدي الخاص."
+      ],
+      "topic_whys": [
+        "يضيف شرطًا في الميثاق لإجراء مراجعات خارجية منتظمة لإنفاق المدينة وعملياتها.",
+        "يشترط إجراء مراجعة قبل أي انتخاب لرفع معدل ضريبة المدينة، ويربط المراجعة بإيجاد وفورات."
+      ],
+      "voice_summaries": [
+        "قادت لجنة العمل السياسي حملة جمع التوقيعات والحملة الانتخابية لإدراج شرط التدقيق الخارجي في ميثاق المدينة.",
+        "كتب المقترح ويقول إنه سيحلّ محل التدقيق الذي تجريها المدينة حاليًا.",
+        "يقول إن المقترح سيكون مكلفًا، وإن إلزام المستشارين بإيجاد تخفيضات تغطي أتعابهم يمثّل تضاربًا في المصالح.",
+        "تحدّث في تجمّع ضد المقترح، قائلًا إنه مدفوع من متبرعين من خارج المدينة ومستشارين يسعون إلى الربح.",
+        "وصف المقترح بأنه هجوم سياسي، ودعم بدلًا منه القرار البلدي الخاص بالمدينة للتدقيق الخارجي.",
+        "لجنة عمل سياسي تأسست للقيام بحملة ضد المقترح، وتشبّهه بتخفيضات الإنفاق الفيدرالية التي أجرتها DOGE."
+      ],
+      "official_text": "هل يجب تعديل ميثاق المدينة لاشتراط إجراء مبادرة مستقلة للقدرة على تحمّل التكاليف والكفاءة بشكل منتظم وقبل أي انتخاب لزيادة معدل الضريبة، وإلزام المتعاقد المستقل بتحديد وفورات سنوية ومتعددة السنوات تتجاوز تكلفة خدمات المتعاقد؟"
+    },
+    "vi": {
+      "tweet": "Dự luật I hỏi: đưa việc xem xét độc lập từ bên ngoài về chi tiêu của thành phố Austin vào hiến chương, cứ 5 năm một lần và trước bất kỳ cuộc bầu cử tăng thuế suất nào, và bên xem xét phải tìm ra khoản tiết kiệm lớn hơn phí của mình. Tên chính thức? Dài dòng tới năm chữ 😅",
+      "plain_english": "Dự luật I là một thay đổi đối với Hiến chương Thành phố. Dự luật yêu cầu thành phố thuê một công ty bên ngoài xem xét chi tiêu của thành phố, gọi là \"Sáng kiến Độc lập về Khả năng Chi trả và Hiệu quả\" (Independent Affordability and Efficiency Initiative). Việc xem xét này diễn ra cứ năm năm một lần và trước bất kỳ cuộc bầu cử nào nhằm tăng thuế suất. Công ty phải tìm ra các khoản tiết kiệm hằng năm và nhiều năm lớn hơn số tiền thành phố trả cho họ. Vì quy định này nằm trong hiến chương, muốn thay đổi sau này phải có một cuộc bỏ phiếu khác của người dân.",
+      "yes_means": "Bỏ phiếu CÓ là thêm việc xem xét từ bên ngoài này vào Hiến chương Thành phố. Thành phố phải tiến hành việc này thường xuyên và trước bất kỳ cuộc bầu cử tăng thuế suất nào. Công ty được thuê phải tìm ra khoản tiết kiệm lớn hơn chi phí của chính họ. Mọi thay đổi sau này sẽ phải đưa ra cho cử tri quyết định. Tác giả của dự luật nói rằng dự luật sẽ thay thế cuộc xem xét mà thành phố đang thực hiện, nhưng văn bản không tự động hủy bỏ cuộc xem xét đó.",
+      "no_means": "Cuộc xem xét từ bên ngoài hiện tại của thành phố, do một công ty tên là Public Works thực hiện, vẫn được giữ nguyên. Hội đồng Thành phố có thể thay đổi hoặc bãi bỏ một sắc lệnh dễ dàng hơn so với một quy định trong hiến chương.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Văn bản điều hành cơ bản của Austin, giống như hiến pháp của thành phố; muốn thay đổi phải có cuộc bỏ phiếu của người dân.",
+        "Tên chính thức cho việc một công ty bên ngoài xem xét chi tiêu và dịch vụ của thành phố.",
+        "Một cuộc bầu cử trong đó thành phố yêu cầu cư dân chấp thuận việc tăng thuế suất bất động sản.",
+        "Một công ty bên ngoài do thành phố thuê, không phải nhân viên thành phố, để thực hiện việc xem xét.",
+        "Số tiền thành phố có thể tiết kiệm mỗi năm và tổng cộng qua nhiều năm."
+      ],
+      "fine_print": [
+        "Thành phố không thể yêu cầu cử tri chấp thuận việc tăng thuế trừ khi một trong những cuộc xem xét này đã được hoàn tất trong vòng 12 tháng trước đó.",
+        "Cuộc xem xét xác định các khoản tiết kiệm có thể có, nhưng Hội đồng Thành phố vẫn quyết định có thực hiện hay không.",
+        "Dự luật không tự động chấm dứt cuộc kiểm toán bên ngoài mà thành phố đã bắt đầu theo sắc lệnh của chính mình."
+      ],
+      "topic_whys": [
+        "Dự luật thêm một yêu cầu vào hiến chương về việc xem xét thường xuyên từ bên ngoài đối với chi tiêu và hoạt động của thành phố.",
+        "Dự luật yêu cầu một cuộc xem xét trước bất kỳ cuộc bầu cử nào nhằm tăng thuế suất thành phố và gắn việc xem xét với việc tìm ra khoản tiết kiệm."
+      ],
+      "voice_summaries": [
+        "Ủy ban hành động chính trị (PAC) này dẫn đầu việc vận động thỉnh nguyện và chiến dịch để đưa yêu cầu kiểm toán bên ngoài vào Hiến chương Thành phố.",
+        "Đã soạn thảo dự luật và nói rằng dự luật sẽ thay thế cuộc kiểm toán mà thành phố đang thực hiện.",
+        "Cho rằng dự luật sẽ tốn kém và việc yêu cầu các nhà tư vấn tìm ra khoản cắt giảm đủ bù phí của họ là xung đột lợi ích.",
+        "Đã phát biểu tại một cuộc tập hợp phản đối dự luật, cho rằng dự luật được thúc đẩy bởi các nhà tài trợ bên ngoài và các nhà tư vấn vì lợi nhuận.",
+        "Đã gọi đề xuất này là một cuộc tấn công chính trị; thay vào đó ủng hộ sắc lệnh kiểm toán bên ngoài của chính thành phố.",
+        "Ủy ban hành động chính trị (PAC) được thành lập để vận động phản đối dự luật, so sánh dự luật với các đợt cắt giảm chi tiêu liên bang của DOGE."
+      ],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để yêu cầu thực hiện Sáng kiến Độc lập về Khả năng Chi trả và Hiệu quả một cách thường xuyên và trước bất kỳ cuộc bầu cử tăng thuế suất nào, và yêu cầu nhà thầu độc lập xác định các khoản tiết kiệm hằng năm và nhiều năm vượt quá chi phí dịch vụ của nhà thầu hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://www.statesman.com/news/politics/elections/local/article/austin-prop-i-election-city-hall-trust-22497289.php",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://www.statesman.com/opinion/editorials/article/reject-proposition-i-another-audit-isn-t-22421182.php",
+    "https://communityimpact.com/central-austin/government/what-s-next-for-austin-s-existing-third-party-audit-after-failure-of-proposition-i",
+    "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+    "https://www.statesman.com/news/article/austin-prop-i-campaign-finance-22494823.php",
+    "https://www.austinchronicle.com/wp-content/uploads/issues/2026-10-09/chronicle.pdf"
+  ],
+  "generated_at": "2026-12-12T19:50:26+00:00"
+}

@@ -1,0 +1,201 @@
+{
+  "prop_id": "prop-j",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop J: 24 charter fixes in one vote—typos, punctuation, sentence structure, plus dropping language state law or court orders replaced. Fittingly, the ballot asks about sentence structure in one very long sentence 📝",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a constitution for the city government."
+    },
+    {
+      "term": "non-substantive corrections",
+      "meaning": "Fixes that change wording or grammar but not what the rules actually do."
+    },
+    {
+      "term": "moot or unenforceable",
+      "meaning": "No longer matters or can't legally be applied anymore."
+    },
+    {
+      "term": "superseded by state law",
+      "meaning": "Replaced or overridden because a Texas law now controls that issue."
+    },
+    {
+      "term": "final court order",
+      "meaning": "A court ruling that is settled and can no longer be appealed."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "The measure was placed on the ballot by a vote of the Austin City Council, not by a citizen petition.",
+      "quote": "This measure was put on the ballot through a vote of the governing body of Austin.",
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition J, Charter Amendment (November 2026)"
+    },
+    {
+      "text": "A simple majority of voters is enough to approve the charter changes.",
+      "quote": "A simple majority vote was required to approve the measure.",
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition J, Charter Amendment (November 2026)"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It edits the city charter, the document that sets out how Austin's city government is structured and operates."
+    }
+  ],
+  "voices": [],
+  "headlines": [
+    {
+      "headline": "Austin has seven smaller charter amendments. Here's where we stand",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "published": null,
+      "tone": "favorable",
+      "tone_reason": "Editorial 'Recommended FOR', 'standard housekeeping measure'"
+    },
+    {
+      "headline": "Austin Proposition J election challenged over ballot language",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/courts/article/austin-proposition-j-election-lawsuit-22541861.php",
+      "published": null,
+      "tone": "critical",
+      "tone_reason": "Lawsuit says description 'concealed changes', 'voters weren't told'"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Ballot guide: 'what to know about Propositions A-J'"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop J: 24 charter fixes in one vote—typos, punctuation, sentence structure, plus dropping language state law or court orders replaced. Fittingly, the ballot asks about sentence structure in one very long sentence 📝",
+      "plain_english": "Proposition J is a cleanup of Austin's city charter, which works like the city's constitution. It fixes typos, punctuation and sentence structure. It also changes or removes charter language that is moot or unenforceable because state law or a final court order has replaced it. The measure bundles 24 changes to the charter into one vote.",
+      "yes_means": "A yes vote amends the city charter to correct typos, punctuation and sentence structure, and to remove language that state law or a court order has replaced.",
+      "no_means": "A no vote opposes amending the city charter to make these corrections and remove language that state law or a court order has replaced.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a constitution for the city government.",
+        "Fixes that change wording or grammar but not what the rules actually do.",
+        "No longer matters or can't legally be applied anymore.",
+        "Replaced or overridden because a Texas law now controls that issue.",
+        "A court ruling that is settled and can no longer be appealed."
+      ],
+      "fine_print": [
+        "The measure was placed on the ballot by a vote of the Austin City Council, not by a citizen petition.",
+        "A simple majority of voters is enough to approve the charter changes."
+      ],
+      "topic_whys": [
+        "It edits the city charter, the document that sets out how Austin's city government is structured and operates."
+      ],
+      "voice_summaries": [],
+      "official_text": "Shall the City Charter be amended to make non-substantive corrections of typographical errors, punctuation, and sentence structure, and to change or remove language that is moot or unenforceable because it has been superseded by state law or by a final court order?"
+    },
+    "es": {
+      "tweet": "Prop J: 24 correcciones a la carta municipal en un solo voto: errores tipográficos, puntuación, estructura de oraciones, además de eliminar texto que la ley estatal o fallos judiciales reemplazaron. Como era de esperar, la boleta pregunta sobre la estructura de oraciones en una sola oración muy larga 📝",
+      "plain_english": "La Proposición J es una limpieza de la carta municipal de Austin, que funciona como la constitución de la ciudad. Corrige errores tipográficos, de puntuación y de estructura de oraciones. También cambia o elimina texto de la carta que ya no tiene efecto o no se puede hacer cumplir porque una ley estatal o una orden judicial final lo ha reemplazado. La medida agrupa 24 cambios a la carta en un solo voto.",
+      "yes_means": "Un voto a favor (SÍ) enmienda la carta municipal para corregir errores tipográficos, de puntuación y de estructura de oraciones, y para eliminar texto que una ley estatal o una orden judicial ha reemplazado.",
+      "no_means": "Un voto en contra (NO) se opone a enmendar la carta municipal para hacer estas correcciones y eliminar texto que una ley estatal o una orden judicial ha reemplazado.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Las reglas fundamentales de Austin, como una constitución para el gobierno de la ciudad.",
+        "Correcciones que cambian la redacción o la gramática, pero no lo que las reglas realmente hacen.",
+        "Que ya no tiene importancia o que legalmente ya no se puede aplicar.",
+        "Reemplazado o anulado porque ahora una ley de Texas rige ese tema.",
+        "Un fallo judicial que ya está decidido y que ya no se puede apelar."
+      ],
+      "fine_print": [
+        "La medida fue incluida en la boleta por votación del Concejo Municipal de Austin, no por una petición ciudadana.",
+        "Basta con una mayoría simple de los votantes para aprobar los cambios a la carta municipal."
+      ],
+      "topic_whys": [
+        "Modifica la carta municipal, el documento que establece cómo está organizado y cómo funciona el gobierno de la ciudad de Austin."
+      ],
+      "voice_summaries": [],
+      "official_text": "¿Se deberá enmendar la Carta Municipal para hacer correcciones no sustanciales de errores tipográficos, de puntuación y de estructura de oraciones, y para cambiar o eliminar texto que ya no tiene efecto o no se puede hacer cumplir porque ha sido reemplazado por una ley estatal o por una orden judicial final?"
+    },
+    "zh": {
+      "tweet": "J号提案：一次投票包含24项市宪章修正——错别字、标点、句子结构，以及删除已被州法律或法院命令取代的条文。巧的是，选票上关于句子结构的问题本身就是一个很长的句子 📝",
+      "plain_english": "J号提案是对奥斯汀市宪章的一次清理。市宪章就像是市政府的宪法。该提案修正错别字、标点和句子结构。它还会修改或删除宪章中因已被州法律或最终法院命令取代而失去意义或无法执行的条文。该提案将对宪章的24项修改合并为一次投票。",
+      "yes_means": "投“赞成”票表示修订市宪章，以修正错别字、标点和句子结构，并删除已被州法律或法院命令取代的条文。",
+      "no_means": "投“反对”票表示反对修订市宪章以进行这些修正，以及删除已被州法律或法院命令取代的条文。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本规章，就像市政府的宪法。",
+        "只改变措辞或语法、但不改变规则实际作用的修正。",
+        "已不再有意义，或在法律上已无法适用。",
+        "因现在由德克萨斯州法律管辖该问题而被取代或推翻。",
+        "已经确定、不能再上诉的法院裁决。"
+      ],
+      "fine_print": [
+        "该提案是由奥斯汀市议会投票列入选票的，而不是通过公民请愿。",
+        "只需选民简单多数即可批准这些宪章修改。"
+      ],
+      "topic_whys": [
+        "它修改市宪章，即规定奥斯汀市政府如何组成和运作的文件。"
+      ],
+      "voice_summaries": [],
+      "official_text": "是否应修订市宪章，以对印刷错误、标点和句子结构进行非实质性修正，并修改或删除因已被州法律或最终法院命令取代而失去意义或无法执行的条文？"
+    },
+    "ar": {
+      "tweet": "المقترح J: ‏24 تصحيحًا في ميثاق المدينة في تصويت واحد: أخطاء مطبعية وعلامات ترقيم وبناء الجمل، إضافةً إلى حذف نصوص حلّ محلها قانون الولاية أو أحكام المحاكم. ومن المفارقة أن ورقة الاقتراع تسأل عن بناء الجمل في جملة واحدة طويلة جدًا 📝",
+      "plain_english": "المقترح J هو تنقيح لميثاق مدينة أوستن، وهو بمثابة دستور المدينة. يصحح المقترح الأخطاء المطبعية وعلامات الترقيم وبناء الجمل. كما يعدّل أو يحذف نصوصًا في الميثاق لم تعد ذات أثر أو لا يمكن تطبيقها، لأن قانون الولاية أو حكمًا قضائيًا نهائيًا قد حلّ محلها. ويجمع هذا الإجراء 24 تعديلًا على الميثاق في تصويت واحد.",
+      "yes_means": "التصويت بـ«نعم» يعني تعديل ميثاق المدينة لتصحيح الأخطاء المطبعية وعلامات الترقيم وبناء الجمل، وحذف النصوص التي حلّ محلها قانون الولاية أو حكم قضائي.",
+      "no_means": "التصويت بـ«لا» يعني رفض تعديل ميثاق المدينة لإجراء هذه التصحيحات وحذف النصوص التي حلّ محلها قانون الولاية أو حكم قضائي.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة التأسيسية لمدينة أوستن، وهي مثل دستور لحكومة المدينة.",
+        "تصحيحات تغيّر الصياغة أو القواعد اللغوية، لكنها لا تغيّر ما تفعله القواعد فعليًا.",
+        "لم يعد له أهمية أو لم يعد من الممكن تطبيقه قانونيًا.",
+        "استُبدل أو أُلغي أثره لأن قانونًا في ولاية تكساس أصبح هو الذي يحكم هذه المسألة.",
+        "حكم قضائي محسوم لم يعد من الممكن الطعن فيه بالاستئناف."
+      ],
+      "fine_print": [
+        "وُضع هذا الإجراء على ورقة الاقتراع بتصويت من مجلس مدينة أوستن، وليس عن طريق عريضة من المواطنين.",
+        "تكفي الأغلبية البسيطة من الناخبين للموافقة على تعديلات الميثاق."
+      ],
+      "topic_whys": [
+        "يعدّل ميثاق المدينة، وهو الوثيقة التي تحدد هيكل حكومة مدينة أوستن وطريقة عملها."
+      ],
+      "voice_summaries": [],
+      "official_text": "هل يجب تعديل ميثاق المدينة لإجراء تصحيحات غير جوهرية للأخطاء المطبعية وعلامات الترقيم وبناء الجمل، ولتعديل أو حذف النصوص التي لم تعد ذات أثر أو لا يمكن تطبيقها لأن قانون الولاية أو حكمًا قضائيًا نهائيًا قد حلّ محلها؟"
+    },
+    "vi": {
+      "tweet": "Dự luật J: 24 sửa đổi hiến chương trong một lần bỏ phiếu—lỗi đánh máy, dấu câu, cấu trúc câu, cùng với việc bỏ những điều khoản đã bị luật tiểu bang hoặc lệnh tòa thay thế. Thật đúng lúc, lá phiếu hỏi về cấu trúc câu bằng một câu rất dài 📝",
+      "plain_english": "Dự luật J là việc chỉnh sửa hiến chương thành phố Austin, văn bản giống như hiến pháp của thành phố. Dự luật sửa lỗi đánh máy, dấu câu và cấu trúc câu. Dự luật cũng thay đổi hoặc xóa bỏ những điều khoản trong hiến chương không còn giá trị hoặc không thể thi hành vì đã bị luật tiểu bang hoặc một lệnh tòa chung thẩm thay thế. Dự luật gộp 24 thay đổi đối với hiến chương vào một lần bỏ phiếu.",
+      "yes_means": "Bỏ phiếu THUẬN là đồng ý sửa đổi hiến chương thành phố để sửa lỗi đánh máy, dấu câu và cấu trúc câu, và để xóa bỏ những điều khoản đã bị luật tiểu bang hoặc lệnh tòa thay thế.",
+      "no_means": "Bỏ phiếu CHỐNG là phản đối việc sửa đổi hiến chương thành phố để thực hiện các chỉnh sửa này và xóa bỏ những điều khoản đã bị luật tiểu bang hoặc lệnh tòa thay thế.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp dành cho chính quyền thành phố.",
+        "Những chỉnh sửa thay đổi cách viết hoặc ngữ pháp nhưng không thay đổi tác dụng thực sự của các quy định.",
+        "Không còn ý nghĩa hoặc không thể áp dụng hợp pháp nữa.",
+        "Bị thay thế hoặc vô hiệu vì hiện nay một luật của Texas đã quy định vấn đề đó.",
+        "Phán quyết của tòa án đã được giải quyết xong và không thể kháng cáo được nữa."
+      ],
+      "fine_print": [
+        "Dự luật được đưa vào lá phiếu theo biểu quyết của Hội đồng Thành phố Austin, không phải qua kiến nghị của công dân.",
+        "Chỉ cần đa số cử tri đơn giản là đủ để thông qua các thay đổi hiến chương."
+      ],
+      "topic_whys": [
+        "Dự luật chỉnh sửa hiến chương thành phố, văn bản quy định cơ cấu và cách hoạt động của chính quyền thành phố Austin."
+      ],
+      "voice_summaries": [],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để thực hiện các chỉnh sửa không thay đổi nội dung đối với lỗi đánh máy, dấu câu và cấu trúc câu, và để thay đổi hoặc xóa bỏ những điều khoản không còn giá trị hoặc không thể thi hành vì đã bị luật tiểu bang hoặc một lệnh tòa chung thẩm thay thế hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://www.austinchronicle.com/wp-content/uploads/issues/2026-11-06/chronicle.pdf",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)"
+  ],
+  "generated_at": "2026-12-12T19:50:10+00:00"
+}

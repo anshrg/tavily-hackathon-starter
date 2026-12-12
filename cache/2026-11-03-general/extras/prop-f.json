@@ -1,0 +1,190 @@
+{
+  "prop_id": "prop-f",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop F: Austin's campaign donation & spending caps would get their yearly price update by Jan. 1, not at budget time (usually August). The ballot also vows to 'clarify the meaning of the term election.' Deep. 🤔",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a city constitution; changing it requires a public vote."
+    },
+    {
+      "term": "campaign contribution and expenditure limits",
+      "meaning": "Caps on how much people can give to, and campaigns can spend on, city candidates."
+    },
+    {
+      "term": "modified each year",
+      "meaning": "The dollar limits are adjusted annually to keep up with rising or falling prices."
+    },
+    {
+      "term": "with the adoption of the budget",
+      "meaning": "When the city council approves its yearly budget, usually in August."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "The first update under the new timing would come by January 1, 2027, rather than with the summer budget.",
+      "quote": "Proposition F will ensure that monetary limits for campaign donations and spending are modified by Jan. 1, 2027, instead of when the budget is adopted in the summer.",
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes when the city updates the campaign finance limits that apply to candidates for mayor and city council."
+    }
+  ],
+  "voices": [],
+  "headlines": [
+    {
+      "headline": "What Austin voters should know about Prop I",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Ballot guide quoting Prop F wording verbatim"
+    },
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Plain explanation of timing change and ballot text"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Explainer describing Jan. 1 timing and election definition"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Describes Prop F focus on clarifying 'election' and timing"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop F: Austin's campaign donation & spending caps would get their yearly price update by Jan. 1, not at budget time (usually August). The ballot also vows to 'clarify the meaning of the term election.' Deep. 🤔",
+      "plain_english": "Austin's city charter limits how much money people can give to candidates for mayor and city council. It also limits campaign spending. For example, the charter text lists a limit of $300 per contributor for each election. These limits go up or down based on a federal measure of prices (the Consumer Price Index). Right now, the limits are updated when the city adopts its budget, which is usually in August. Proposition F would have the limits set on January 1 instead. It would also make clear what kind of election the limits apply to.",
+      "yes_means": "A yes vote changes the charter so the campaign contribution and spending limits are updated each year by January 1 (or as state law provides), instead of when the city adopts its budget. It also clarifies the meaning of the word \"election\" in the charter.",
+      "no_means": "A no vote keeps the campaign contribution and spending limits being set when the city adopts its budget, which is usually in August.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a city constitution; changing it requires a public vote.",
+        "Caps on how much people can give to, and campaigns can spend on, city candidates.",
+        "The dollar limits are adjusted annually to keep up with rising or falling prices.",
+        "When the city council approves its yearly budget, usually in August."
+      ],
+      "fine_print": [
+        "The first update under the new timing would come by January 1, 2027, rather than with the summer budget."
+      ],
+      "topic_whys": [
+        "It changes when the city updates the campaign finance limits that apply to candidates for mayor and city council."
+      ],
+      "voice_summaries": [],
+      "official_text": "Shall the City Charter be amended to clarify the meaning of the term “election” and to provide that the campaign contribution and expenditure limits shall be modified each year by January 1st instead of with the adoption of the budget?"
+    },
+    "es": {
+      "tweet": "Prop F: Los límites de donaciones y gastos de campaña de Austin recibirían su ajuste anual por precios antes del 1 de enero, no al aprobarse el presupuesto (normalmente en agosto). La boleta también promete \"aclarar el significado del término elección\". Profundo. 🤔",
+      "plain_english": "La carta municipal de Austin limita cuánto dinero pueden dar las personas a los candidatos a alcalde y al concejo municipal. También limita los gastos de campaña. Por ejemplo, el texto de la carta fija un límite de $300 por donante para cada elección. Estos límites suben o bajan según una medida federal de precios (el Índice de Precios al Consumidor). Actualmente, los límites se actualizan cuando la ciudad aprueba su presupuesto, lo que suele ocurrir en agosto. La Proposición F haría que los límites se fijen el 1 de enero. También dejaría claro a qué tipo de elección se aplican los límites.",
+      "yes_means": "Votar SÍ cambia la carta municipal para que los límites de donaciones y gastos de campaña se actualicen cada año antes del 1 de enero (o según disponga la ley estatal), en lugar de cuando la ciudad aprueba su presupuesto. También aclara el significado de la palabra \"elección\" en la carta municipal.",
+      "no_means": "Votar NO mantiene que los límites de donaciones y gastos de campaña se fijen cuando la ciudad aprueba su presupuesto, lo que suele ocurrir en agosto.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El reglamento fundador de Austin, como una constitución de la ciudad; cambiarlo requiere un voto público.",
+        "Topes a cuánto pueden donar las personas a los candidatos municipales y cuánto pueden gastar las campañas.",
+        "Los límites en dólares se ajustan cada año para seguir el aumento o la baja de los precios.",
+        "Cuando el concejo municipal aprueba su presupuesto anual, normalmente en agosto."
+      ],
+      "fine_print": [
+        "La primera actualización con el nuevo calendario se haría antes del 1 de enero de 2027, en lugar de junto con el presupuesto de verano."
+      ],
+      "topic_whys": [
+        "Cambia cuándo la ciudad actualiza los límites de financiamiento de campañas que se aplican a los candidatos a alcalde y al concejo municipal."
+      ],
+      "voice_summaries": [],
+      "official_text": "¿Se deberá enmendar la Carta Municipal para aclarar el significado del término “elección” y para disponer que los límites de contribuciones y gastos de campaña se modifiquen cada año a más tardar el 1 de enero en lugar de con la adopción del presupuesto?"
+    },
+    "zh": {
+      "tweet": "F号提案：奥斯汀的竞选捐款和支出上限每年的物价调整将改在1月1日前完成，而不是在通过预算时（通常在8月）。选票上还承诺要“澄清‘选举’一词的含义”。真深奥。🤔",
+      "plain_english": "奥斯汀的城市宪章限制了人们可以向市长和市议会候选人捐多少钱，也限制了竞选支出。例如，宪章条文列出每位捐款人每次选举的上限为$300。这些上限会根据联邦的一项物价指标（消费者价格指数）上调或下调。目前，这些上限是在市政府通过预算时更新，通常在8月。F号提案将改为在1月1日设定这些上限。它还会明确这些上限适用于哪种选举。",
+      "yes_means": "投YES票表示修改宪章，使竞选捐款和支出上限每年在1月1日前（或按州法律规定）更新，而不是在市政府通过预算时更新。它还会澄清宪章中“选举”一词的含义。",
+      "no_means": "投NO票表示竞选捐款和支出上限仍在市政府通过预算时设定，通常在8月。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本规章，相当于城市的宪法；修改它需要公众投票。",
+        "对人们向市级候选人捐款的金额以及竞选活动支出金额的上限。",
+        "这些金额上限每年调整，以跟上物价的上涨或下跌。",
+        "市议会批准年度预算的时候，通常在8月。"
+      ],
+      "fine_print": [
+        "按新时间安排，第一次更新将在2027年1月1日前完成，而不是随夏季预算进行。"
+      ],
+      "topic_whys": [
+        "它改变了市政府更新适用于市长和市议会候选人的竞选财务上限的时间。"
+      ],
+      "voice_summaries": [],
+      "official_text": "是否应修订《城市宪章》，以澄清“选举”一词的含义，并规定竞选捐款和支出上限每年于1月1日前调整，而不是随预算的通过而调整？"
+    },
+    "ar": {
+      "tweet": "المقترح F: سيتم تحديث الحدود القصوى للتبرعات والإنفاق على الحملات الانتخابية في أوستن وفقًا للأسعار سنويًا بحلول 1 يناير، بدلًا من وقت إقرار الميزانية (عادةً في أغسطس). كما تتعهد ورقة الاقتراع بـ«توضيح معنى مصطلح الانتخابات». عميق. 🤔",
+      "plain_english": "يحدد ميثاق مدينة أوستن مقدار المال الذي يمكن للناس التبرع به للمرشحين لمنصب العمدة ولعضوية مجلس المدينة. كما يحدد سقفًا للإنفاق على الحملات الانتخابية. على سبيل المثال، ينص الميثاق على حد قدره 300 دولار لكل متبرع في كل انتخابات. ترتفع هذه الحدود أو تنخفض وفقًا لمقياس فيدرالي للأسعار (مؤشر أسعار المستهلك). حاليًا، يتم تحديث هذه الحدود عندما تعتمد المدينة ميزانيتها، وهو ما يحدث عادةً في أغسطس. أما المقترح F فسيجعل تحديد هذه الحدود في 1 يناير بدلًا من ذلك. كما سيوضح نوع الانتخابات التي تنطبق عليها هذه الحدود.",
+      "yes_means": "التصويت بـ«نعم» يعدّل الميثاق بحيث يتم تحديث حدود التبرعات والإنفاق على الحملات الانتخابية كل عام بحلول 1 يناير (أو حسبما ينص قانون الولاية)، بدلًا من وقت اعتماد المدينة لميزانيتها. كما يوضح معنى كلمة «الانتخابات» في الميثاق.",
+      "no_means": "التصويت بـ«لا» يُبقي على تحديد حدود التبرعات والإنفاق على الحملات الانتخابية عند اعتماد المدينة لميزانيتها، وهو ما يحدث عادةً في أغسطس.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة التأسيسية لمدينة أوستن، وهي بمثابة دستور للمدينة؛ ويتطلب تغييرها تصويتًا عامًا.",
+        "حدود قصوى لما يمكن للناس التبرع به لمرشحي المدينة، ولما يمكن للحملات إنفاقه.",
+        "يتم تعديل الحدود المالية بالدولار سنويًا لمواكبة ارتفاع الأسعار أو انخفاضها.",
+        "عندما يوافق مجلس المدينة على ميزانيته السنوية، وعادةً ما يكون ذلك في أغسطس."
+      ],
+      "fine_print": [
+        "سيتم أول تحديث وفق التوقيت الجديد بحلول 1 يناير 2027، بدلًا من تزامنه مع ميزانية الصيف."
+      ],
+      "topic_whys": [
+        "يغيّر موعد تحديث المدينة لحدود تمويل الحملات الانتخابية التي تنطبق على المرشحين لمنصب العمدة ولعضوية مجلس المدينة."
+      ],
+      "voice_summaries": [],
+      "official_text": "هل يجب تعديل ميثاق المدينة لتوضيح معنى مصطلح «الانتخابات»، والنص على أن يتم تعديل حدود التبرعات والإنفاق على الحملات الانتخابية كل عام بحلول 1 يناير بدلًا من تعديلها عند اعتماد الميزانية؟"
+    },
+    "vi": {
+      "tweet": "Dự luật F: Mức trần đóng góp & chi tiêu tranh cử của Austin sẽ được cập nhật theo giá cả hằng năm trước ngày 1 tháng 1, thay vì vào lúc thông qua ngân sách (thường là tháng 8). Lá phiếu còn hứa sẽ 'làm rõ ý nghĩa của từ bầu cử.' Sâu sắc thật. 🤔",
+      "plain_english": "Hiến chương thành phố Austin giới hạn số tiền mọi người có thể đóng góp cho các ứng cử viên thị trưởng và hội đồng thành phố. Hiến chương cũng giới hạn chi tiêu tranh cử. Ví dụ, văn bản hiến chương ghi mức giới hạn $300 cho mỗi người đóng góp trong mỗi cuộc bầu cử. Các giới hạn này tăng hoặc giảm dựa trên một chỉ số giá cả của liên bang (Chỉ số Giá Tiêu dùng, hay Consumer Price Index). Hiện nay, các giới hạn được cập nhật khi thành phố thông qua ngân sách, thường vào tháng 8. Dự luật F sẽ đổi thành ấn định các giới hạn vào ngày 1 tháng 1. Dự luật cũng sẽ làm rõ các giới hạn này áp dụng cho loại bầu cử nào.",
+      "yes_means": "Bỏ phiếu THUẬN sẽ sửa đổi hiến chương để các giới hạn đóng góp và chi tiêu tranh cử được cập nhật mỗi năm trước ngày 1 tháng 1 (hoặc theo quy định của luật tiểu bang), thay vì khi thành phố thông qua ngân sách. Dự luật cũng làm rõ ý nghĩa của từ \"bầu cử\" trong hiến chương.",
+      "no_means": "Bỏ phiếu CHỐNG sẽ giữ nguyên việc ấn định các giới hạn đóng góp và chi tiêu tranh cử vào lúc thành phố thông qua ngân sách, thường là vào tháng 8.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp của thành phố; muốn thay đổi phải có cuộc bỏ phiếu của công chúng.",
+        "Mức trần về số tiền mọi người có thể đóng góp, và số tiền các chiến dịch có thể chi tiêu, cho các ứng cử viên của thành phố.",
+        "Các mức giới hạn bằng tiền được điều chỉnh hằng năm để theo kịp giá cả tăng hoặc giảm.",
+        "Khi hội đồng thành phố phê duyệt ngân sách hằng năm, thường vào tháng 8."
+      ],
+      "fine_print": [
+        "Lần cập nhật đầu tiên theo thời gian mới sẽ diễn ra trước ngày 1 tháng 1 năm 2027, thay vì cùng với ngân sách vào mùa hè."
+      ],
+      "topic_whys": [
+        "Dự luật thay đổi thời điểm thành phố cập nhật các giới hạn tài chính tranh cử áp dụng cho ứng cử viên thị trưởng và hội đồng thành phố."
+      ],
+      "voice_summaries": [],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để làm rõ ý nghĩa của từ “bầu cử” và quy định rằng các giới hạn đóng góp và chi tiêu tranh cử sẽ được điều chỉnh mỗi năm trước ngày 1 tháng 1 thay vì cùng với việc thông qua ngân sách hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+    "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+    "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_F,_Election_Definition_Charter_Amendment_(November_2026)",
+    "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  ],
+  "generated_at": "2026-12-12T19:50:09+00:00"
+}

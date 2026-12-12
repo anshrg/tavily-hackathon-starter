@@ -1,0 +1,263 @@
+{
+  "prop_id": "prop-g",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop G: citizen-petition measures would only go on even-year November ballots. The ballot says it as 'the next available November election date that occurs in an even-numbered year and that allows sufficient time' 😮‍💨",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a city constitution; changing it requires a public vote."
+    },
+    {
+      "term": "initiative elections",
+      "meaning": "Votes on proposed city laws that residents put on the ballot by gathering petition signatures."
+    },
+    {
+      "term": "petitioned charter amendment elections",
+      "meaning": "Votes on charter changes that residents, not the council, put on the ballot by petition."
+    },
+    {
+      "term": "sufficient time to comply with other requirements of law",
+      "meaning": "Enough time to meet legal deadlines, like those for preparing and noticing an election."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "Under the current charter, petitioned measures go to voters on the next legally allowed election date; Prop G would replace that wording.",
+      "quote": "The city charter requires such ballot initiatives to go before voters “on the next statutorily-allowable election date.”",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "title": "Austin has seven smaller charter amendments. Here's where we stand"
+    },
+    {
+      "text": "One newspaper example: under Prop G's rule, the 2021 homeless camping ban vote would have been held 19 months later.",
+      "quote": "For example, had Prop G been in effect a few years ago, the vote to reinstate Austin’s homeless camping ban wouldn’t have been held in May 2021 — it would have happened 19 months later, in November 2022.",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "title": "Austin has seven smaller charter amendments. Here's where we stand"
+    },
+    {
+      "text": "Even-year November elections coincide with midterm and presidential races, while odd-year elections can have lower turnout.",
+      "quote": "Elections in odd-numbered years can have lower voter turnout.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes when residents' petition-driven measures and charter amendments can appear on Austin's ballot."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Paige Ellis",
+      "role": "Austin City Council Member",
+      "stance": "supports",
+      "summary": "Says holding petition votes in higher-turnout presidential and midterm elections would make the process more democratic.",
+      "quote": "Supporters, including Council Member Paige Ellis, say higher-turnout presidential and midterm elections would make the process more democratic.",
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+      "title": "Austin voters reject Prop I. See which other bonds passed and failed"
+    },
+    {
+      "speaker": "Save Our Springs Alliance",
+      "role": "Advocacy organization",
+      "stance": "opposes",
+      "summary": "Says the change could delay votes on petitioned measures and limit direct democracy.",
+      "quote": "Save Our Springs Alliance and other opponents say that could delay votes and limit direct democracy.",
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+      "title": "Austin voters reject Prop I. See which other bonds passed and failed"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Ballot guide breakdown of all 10 propositions"
+    },
+    {
+      "headline": "What Austin voters should know about Prop I",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Quotes Prop G ballot language plainly"
+    },
+    {
+      "headline": "2026 Election: City of Austin propositions on November ballot",
+      "domain": "fox7austin.com",
+      "url": "https://www.fox7austin.com/election/2026-election-city-austin-propositions-november-ballot",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Lists propositions on ballot, explainer"
+    },
+    {
+      "headline": "Austin propositions: What the 8 city charter measures would do",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Explains what eight charter measures would do"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Texan Explains ballot guide"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "What to know about Props A-J"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop G: citizen-petition measures would only go on even-year November ballots. The ballot says it as 'the next available November election date that occurs in an even-numbered year and that allows sufficient time' 😮‍💨",
+      "plain_english": "Proposition G changes the City Charter. It deals with elections that come from citizen petitions. These include initiative elections and petitioned charter amendment elections. Right now, citizen-led proposals are voted on either during the May or the November election, depending on when the petition is certified. Under Proposition G, they can only be held on a November election date in an even-numbered year. Those years coincide with midterm and presidential elections. It must be the next such date that allows sufficient time to comply with other requirements of law.",
+      "yes_means": "A YES vote means elections that come from citizen petitions are held only on regular, even-numbered November election dates. Some proposals would have to wait longer before voters decide on them.",
+      "no_means": "A NO vote keeps the current rule. Citizen-led proposals keep being voted on either during the May or the November election, depending on when the petition is certified.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a city constitution; changing it requires a public vote.",
+        "Votes on proposed city laws that residents put on the ballot by gathering petition signatures.",
+        "Votes on charter changes that residents, not the council, put on the ballot by petition.",
+        "Enough time to meet legal deadlines, like those for preparing and noticing an election."
+      ],
+      "fine_print": [
+        "Under the current charter, petitioned measures go to voters on the next legally allowed election date; Prop G would replace that wording.",
+        "One newspaper example: under Prop G's rule, the 2021 homeless camping ban vote would have been held 19 months later.",
+        "Even-year November elections coincide with midterm and presidential races, while odd-year elections can have lower turnout."
+      ],
+      "topic_whys": [
+        "It changes when residents' petition-driven measures and charter amendments can appear on Austin's ballot."
+      ],
+      "voice_summaries": [
+        "Says holding petition votes in higher-turnout presidential and midterm elections would make the process more democratic.",
+        "Says the change could delay votes on petitioned measures and limit direct democracy."
+      ],
+      "official_text": "Shall the City Charter be amended to provide that initiative elections and petitioned charter amendment elections must be held on the next available November election date that occurs in an even-numbered year and that allows sufficient time to comply with other requirements of law?"
+    },
+    "es": {
+      "tweet": "Prop G: las medidas por petición ciudadana solo irían en las boletas de noviembre de años pares. La boleta lo dice así: 'la próxima fecha disponible de elección de noviembre que ocurra en un año par y que permita tiempo suficiente' 😮‍💨",
+      "plain_english": "La Proposición G cambia la Carta Constitutiva de la Ciudad. Trata sobre las elecciones que surgen de peticiones ciudadanas. Estas incluyen las elecciones de iniciativa y las elecciones de enmiendas a la Carta por petición. Actualmente, las propuestas ciudadanas se votan en la elección de mayo o en la de noviembre, según cuándo se certifique la petición. Con la Proposición G, solo podrían realizarse en una fecha de elección de noviembre en un año par. Esos años coinciden con las elecciones de mitad de mandato y las presidenciales. Debe ser la próxima fecha de ese tipo que permita tiempo suficiente para cumplir con otros requisitos de la ley.",
+      "yes_means": "Un voto SÍ significa que las elecciones que surgen de peticiones ciudadanas se realizarán solo en las fechas regulares de elección de noviembre de años pares. Algunas propuestas tendrían que esperar más tiempo antes de que los votantes decidan sobre ellas.",
+      "no_means": "Un voto NO mantiene la regla actual. Las propuestas ciudadanas se seguirán votando en la elección de mayo o en la de noviembre, según cuándo se certifique la petición.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Las reglas fundamentales de Austin, como una constitución de la ciudad; cambiarlas requiere un voto público.",
+        "Votaciones sobre leyes municipales propuestas que los residentes ponen en la boleta al reunir firmas en una petición.",
+        "Votaciones sobre cambios a la Carta que los residentes, y no el concejo, ponen en la boleta mediante una petición.",
+        "Tiempo suficiente para cumplir con los plazos legales, como los de preparar y dar aviso de una elección."
+      ],
+      "fine_print": [
+        "Según la Carta actual, las medidas por petición se someten a votación en la próxima fecha de elección permitida por la ley; la Prop G reemplazaría esa redacción.",
+        "Un ejemplo de un periódico: con la regla de la Prop G, la votación de 2021 sobre la prohibición de acampar para personas sin hogar se habría realizado 19 meses después.",
+        "Las elecciones de noviembre de años pares coinciden con las contiendas de mitad de mandato y presidenciales, mientras que las elecciones de años impares pueden tener menor participación."
+      ],
+      "topic_whys": [
+        "Cambia cuándo las medidas y enmiendas a la Carta impulsadas por peticiones de los residentes pueden aparecer en la boleta de Austin."
+      ],
+      "voice_summaries": [
+        "Dice que realizar las votaciones por petición en las elecciones presidenciales y de mitad de mandato, con mayor participación, haría el proceso más democrático.",
+        "Dice que el cambio podría retrasar las votaciones sobre medidas por petición y limitar la democracia directa."
+      ],
+      "official_text": "¿Se deberá enmendar la Carta Constitutiva de la Ciudad para disponer que las elecciones de iniciativa y las elecciones de enmiendas a la Carta por petición deban realizarse en la próxima fecha disponible de elección de noviembre que ocurra en un año par y que permita tiempo suficiente para cumplir con otros requisitos de la ley?"
+    },
+    "zh": {
+      "tweet": "G号提案：公民请愿提出的议案将只能在偶数年的11月选举中投票。选票上的原话是“在偶数年举行、且留有充足时间的下一个可用的11月选举日” 😮‍💨",
+      "plain_english": "G号提案修改《城市宪章》。它涉及由公民请愿产生的选举，包括创制选举和经请愿提出的宪章修正案选举。目前，由公民发起的提案会在5月或11月的选举中投票，具体取决于请愿何时获得认证。根据G号提案，这些投票只能在偶数年的11月选举日举行。这些年份与中期选举和总统选举同时进行。必须是留有充足时间、能够符合其他法律要求的下一个此类日期。",
+      "yes_means": "投“赞成”票表示，由公民请愿产生的选举只能在偶数年11月的常规选举日举行。有些提案需要等待更长时间才能交由选民决定。",
+      "no_means": "投“反对”票表示保留现行规定。由公民发起的提案继续在5月或11月的选举中投票，具体取决于请愿何时获得认证。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本规章，类似于城市的宪法；修改它需要经过公众投票。",
+        "居民通过收集请愿签名而列入选票的拟议城市法律的投票。",
+        "由居民（而不是市议会）通过请愿列入选票的宪章修改投票。",
+        "有足够的时间来满足法律规定的期限，例如筹备选举和发布选举通知的期限。"
+      ],
+      "fine_print": [
+        "根据现行宪章，经请愿提出的议案会在下一个法律允许的选举日交由选民投票；G号提案将取代这一措辞。",
+        "一家报纸举例说：按照G号提案的规定，2021年关于禁止无家可归者露宿的投票将推迟19个月举行。",
+        "偶数年的11月选举与中期选举和总统选举同时进行，而奇数年的选举投票率可能较低。"
+      ],
+      "topic_whys": [
+        "它改变了居民通过请愿推动的议案和宪章修正案何时可以出现在奥斯汀的选票上。"
+      ],
+      "voice_summaries": [
+        "认为在投票率较高的总统选举和中期选举中进行请愿投票，会使这一程序更加民主。",
+        "认为这一改变可能会推迟对请愿议案的投票，并限制直接民主。"
+      ],
+      "official_text": "是否应修改《城市宪章》，规定创制选举和经请愿提出的宪章修正案选举必须在偶数年举行、且留有充足时间以符合其他法律要求的下一个可用的11月选举日举行？"
+    },
+    "ar": {
+      "tweet": "المقترح G: الإجراءات التي تأتي من عرائض المواطنين لن تُطرح إلا في انتخابات نوفمبر في السنوات الزوجية. وتقول ورقة الاقتراع ذلك بعبارة \"أقرب موعد متاح لانتخابات نوفمبر يقع في سنة زوجية ويتيح وقتًا كافيًا\" 😮‍💨",
+      "plain_english": "يُعدِّل المقترح G ميثاق المدينة. وهو يتعلق بالانتخابات التي تنتج عن عرائض المواطنين، ومنها انتخابات المبادرات وانتخابات تعديل الميثاق بناءً على عريضة. حاليًا، يُصوَّت على المقترحات التي يقودها المواطنون إما في انتخابات مايو أو في انتخابات نوفمبر، حسب موعد التصديق على العريضة. وبموجب المقترح G، لا يمكن إجراؤها إلا في موعد انتخابات نوفمبر في سنة زوجية، وهي السنوات التي تتزامن مع انتخابات التجديد النصفي والانتخابات الرئاسية. ويجب أن يكون الموعد هو أقرب موعد من هذا النوع يتيح وقتًا كافيًا للالتزام بالمتطلبات القانونية الأخرى.",
+      "yes_means": "التصويت بـ\"نعم\" يعني أن الانتخابات الناتجة عن عرائض المواطنين لن تُجرى إلا في مواعيد انتخابات نوفمبر المنتظمة في السنوات الزوجية. وقد تضطر بعض المقترحات إلى الانتظار مدة أطول قبل أن يقرر الناخبون بشأنها.",
+      "no_means": "التصويت بـ\"لا\" يُبقي على القاعدة الحالية. ويستمر التصويت على المقترحات التي يقودها المواطنون إما في انتخابات مايو أو في انتخابات نوفمبر، حسب موعد التصديق على العريضة.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة التأسيسية لمدينة أوستن، وهي بمثابة دستور للمدينة؛ ويتطلب تغييرها تصويتًا عامًا.",
+        "تصويت على قوانين مدينة مقترحة يطرحها السكان على ورقة الاقتراع عن طريق جمع التوقيعات على عريضة.",
+        "تصويت على تغييرات في الميثاق يطرحها السكان، وليس مجلس المدينة، على ورقة الاقتراع عن طريق عريضة.",
+        "وقت كافٍ للوفاء بالمواعيد النهائية القانونية، مثل مواعيد التحضير للانتخابات والإعلان عنها."
+      ],
+      "fine_print": [
+        "بموجب الميثاق الحالي، تُعرض الإجراءات المقدمة بعرائض على الناخبين في أقرب موعد انتخابي يسمح به القانون؛ وسيستبدل المقترح G هذه الصياغة.",
+        "مثال من إحدى الصحف: وفقًا لقاعدة المقترح G، كان التصويت على حظر تخييم المشردين عام 2021 سيُجرى بعد 19 شهرًا.",
+        "تتزامن انتخابات نوفمبر في السنوات الزوجية مع انتخابات التجديد النصفي والانتخابات الرئاسية، بينما قد تشهد الانتخابات في السنوات الفردية نسبة مشاركة أقل."
+      ],
+      "topic_whys": [
+        "يغيّر موعد ظهور الإجراءات وتعديلات الميثاق التي يطرحها السكان عبر العرائض على ورقة الاقتراع في أوستن."
+      ],
+      "voice_summaries": [
+        "يرى أن إجراء التصويت على العرائض في الانتخابات الرئاسية وانتخابات التجديد النصفي ذات المشاركة الأعلى سيجعل العملية أكثر ديمقراطية.",
+        "يرى أن هذا التغيير قد يؤخر التصويت على الإجراءات المقدمة بعرائض ويحدّ من الديمقراطية المباشرة."
+      ],
+      "official_text": "هل يجب تعديل ميثاق المدينة لينص على أن انتخابات المبادرات وانتخابات تعديل الميثاق المقدمة بعرائض يجب أن تُجرى في أقرب موعد متاح لانتخابات نوفمبر يقع في سنة زوجية ويتيح وقتًا كافيًا للالتزام بالمتطلبات القانونية الأخرى؟"
+    },
+    "vi": {
+      "tweet": "Dự luật G: các biện pháp do công dân kiến nghị sẽ chỉ được đưa ra bỏ phiếu vào tháng 11 của các năm chẵn. Lá phiếu ghi là 'ngày bầu cử tháng 11 kế tiếp có thể tổ chức, rơi vào năm chẵn và cho phép đủ thời gian' 😮‍💨",
+      "plain_english": "Dự luật G thay đổi Hiến chương Thành phố. Dự luật này liên quan đến các cuộc bầu cử xuất phát từ kiến nghị của công dân. Các cuộc bầu cử này bao gồm bầu cử sáng kiến luật và bầu cử sửa đổi hiến chương theo kiến nghị. Hiện nay, các đề xuất do công dân khởi xướng được bỏ phiếu vào kỳ bầu cử tháng 5 hoặc tháng 11, tùy theo thời điểm kiến nghị được chứng nhận. Theo Dự luật G, các cuộc bầu cử này chỉ có thể được tổ chức vào ngày bầu cử tháng 11 của năm chẵn. Những năm đó trùng với các kỳ bầu cử giữa nhiệm kỳ và bầu cử tổng thống. Đó phải là ngày kế tiếp như vậy cho phép đủ thời gian để tuân thủ các yêu cầu khác của luật pháp.",
+      "yes_means": "Bỏ phiếu THUẬN có nghĩa là các cuộc bầu cử xuất phát từ kiến nghị của công dân chỉ được tổ chức vào các ngày bầu cử thường kỳ tháng 11 của năm chẵn. Một số đề xuất sẽ phải chờ lâu hơn trước khi cử tri quyết định.",
+      "no_means": "Bỏ phiếu CHỐNG có nghĩa là giữ nguyên quy định hiện hành. Các đề xuất do công dân khởi xướng tiếp tục được bỏ phiếu vào kỳ bầu cử tháng 5 hoặc tháng 11, tùy theo thời điểm kiến nghị được chứng nhận.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp của thành phố; muốn thay đổi phải có cuộc bỏ phiếu của công chúng.",
+        "Các cuộc bỏ phiếu về luật thành phố được đề xuất mà cư dân đưa lên lá phiếu bằng cách thu thập chữ ký kiến nghị.",
+        "Các cuộc bỏ phiếu về thay đổi hiến chương do cư dân, chứ không phải hội đồng thành phố, đưa lên lá phiếu qua kiến nghị.",
+        "Đủ thời gian để đáp ứng các thời hạn pháp lý, chẳng hạn như thời hạn chuẩn bị và thông báo về một cuộc bầu cử."
+      ],
+      "fine_print": [
+        "Theo hiến chương hiện hành, các biện pháp theo kiến nghị được đưa ra cử tri vào ngày bầu cử kế tiếp mà luật cho phép; Dự luật G sẽ thay thế cách diễn đạt đó.",
+        "Một ví dụ từ báo chí: theo quy định của Dự luật G, cuộc bỏ phiếu năm 2021 về lệnh cấm người vô gia cư cắm trại sẽ được tổ chức muộn hơn 19 tháng.",
+        "Các kỳ bầu cử tháng 11 năm chẵn trùng với bầu cử giữa nhiệm kỳ và bầu cử tổng thống, trong khi các kỳ bầu cử năm lẻ có thể có tỷ lệ cử tri đi bầu thấp hơn."
+      ],
+      "topic_whys": [
+        "Dự luật này thay đổi thời điểm các biện pháp và sửa đổi hiến chương do cư dân kiến nghị có thể xuất hiện trên lá phiếu của Austin."
+      ],
+      "voice_summaries": [
+        "Cho rằng tổ chức bỏ phiếu về các kiến nghị trong các kỳ bầu cử tổng thống và giữa nhiệm kỳ, khi có nhiều cử tri đi bầu hơn, sẽ làm cho quy trình dân chủ hơn.",
+        "Cho rằng thay đổi này có thể trì hoãn việc bỏ phiếu về các biện pháp theo kiến nghị và hạn chế nền dân chủ trực tiếp."
+      ],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để quy định rằng các cuộc bầu cử sáng kiến luật và các cuộc bầu cử sửa đổi hiến chương theo kiến nghị phải được tổ chức vào ngày bầu cử tháng 11 kế tiếp có thể tổ chức, rơi vào năm chẵn và cho phép đủ thời gian để tuân thủ các yêu cầu khác của luật pháp hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+    "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+    "https://communityimpact.com/northwest-austin/election/austin-voters-reject-charter-amendment-for-3rd-party-audits",
+    "https://www.statesman.com/news/politics/elections/article/austin-election-voting-results-2026-live-updates-22502540.php",
+    "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://www.austinchronicle.com/wp-content/uploads/issues/2026-10-30/chronicle.pdf",
+    "https://www.austinchronicle.com/wp-content/uploads/issues/2026-10-23/chronicle.pdf"
+  ],
+  "generated_at": "2026-12-12T19:50:12+00:00"
+}

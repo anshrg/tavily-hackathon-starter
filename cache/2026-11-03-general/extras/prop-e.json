@@ -1,0 +1,219 @@
+{
+  "prop_id": "prop-e",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop E: should Austin's City Council be able to set its meeting rules, like public comment time, without passing an ordinance? The ballot version reads like a rule about how to make rules about rules 📜",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a city constitution; only voters can change it."
+    },
+    {
+      "term": "ordinance",
+      "meaning": "A formal city law passed by the City Council through an official process."
+    },
+    {
+      "term": "rules and order of business",
+      "meaning": "How council meetings run: agenda items, speaking time, and meeting procedures."
+    },
+    {
+      "term": "amended to delete language",
+      "meaning": "Changed by removing certain words from the charter."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "Under the current requirement, council rule ordinances must be signed by the mayor, mayor pro tem or two council members and take effect only 10 days after passage.",
+      "quote": "It would have deleted a requirement that makes the City Council determine meeting rules by creating an ordinance, which must be signed by the mayor, mayor pro tem or by two council members and do not become effective until 10 days after they are passed.",
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan"
+    },
+    {
+      "text": "Without the ordinance requirement, the council could change its meeting rules by a simple majority vote.",
+      "quote": "Prop E would strike that requirement, allowing the council to change its rules through a simple majority vote without going through an ordinance process.",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "title": "Austin has seven smaller charter amendments. Here's where we stand"
+    },
+    {
+      "text": "Under the ordinance process, rule changes are publicly posted before revision, with an opportunity for public input.",
+      "quote": "An ordinance can be revised only after the change is publicly posted and people have an opportunity to weigh in, ensuring the community can see what’s happening.",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "title": "Austin has seven smaller charter amendments. Here's where we stand"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes how the City Council sets the rules for its own meetings, including public comment time and agendas."
+    }
+  ],
+  "voices": [],
+  "headlines": [
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Explainer of city propositions on ballot"
+    },
+    {
+      "headline": "Austin has seven smaller charter amendments. Here's where we stand",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Editorial recommendations on charter amendments; E stance not shown"
+    },
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Breakdown of proposed charter amendments"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Plainly restates Prop E ballot question"
+    },
+    {
+      "headline": "Austin propositions: What the 8 city charter measures would do",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Describes E as giving council more control over agendas"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop E: should Austin's City Council be able to set its meeting rules, like public comment time, without passing an ordinance? The ballot version reads like a rule about how to make rules about rules 📜",
+      "plain_english": "Austin's City Charter is like the city's constitution. Proposition E would delete a requirement that makes the City Council determine its meeting rules by passing an ordinance. This would give the city more flexibility in changing things like public comment time and the meeting agenda.",
+      "yes_means": "The charter language requiring the City Council to determine its rules and order of business by ordinance is deleted. The city can determine its own rules and order of business.",
+      "no_means": "The charter keeps requiring Austin to have an ordinance setting the council's rules.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a city constitution; only voters can change it.",
+        "A formal city law passed by the City Council through an official process.",
+        "How council meetings run: agenda items, speaking time, and meeting procedures.",
+        "Changed by removing certain words from the charter."
+      ],
+      "fine_print": [
+        "Under the current requirement, council rule ordinances must be signed by the mayor, mayor pro tem or two council members and take effect only 10 days after passage.",
+        "Without the ordinance requirement, the council could change its meeting rules by a simple majority vote.",
+        "Under the ordinance process, rule changes are publicly posted before revision, with an opportunity for public input."
+      ],
+      "topic_whys": [
+        "It changes how the City Council sets the rules for its own meetings, including public comment time and agendas."
+      ],
+      "voice_summaries": [],
+      "official_text": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
+    },
+    "es": {
+      "tweet": "Prop E: ¿Debería el Concejo Municipal de Austin poder fijar sus reglas de reunión, como el tiempo para comentarios del público, sin aprobar una ordenanza? La versión de la boleta parece una regla sobre cómo hacer reglas sobre las reglas 📜",
+      "plain_english": "La Carta Municipal de Austin es como la constitución de la ciudad. La Proposición E eliminaría un requisito que obliga al Concejo Municipal a fijar sus reglas de reunión aprobando una ordenanza. Esto le daría a la ciudad más flexibilidad para cambiar cosas como el tiempo para comentarios del público y la agenda de las reuniones.",
+      "yes_means": "Se elimina el texto de la carta que exige que el Concejo Municipal fije sus reglas y su orden de asuntos mediante una ordenanza. La ciudad puede fijar sus propias reglas y su orden de asuntos.",
+      "no_means": "La carta sigue exigiendo que Austin tenga una ordenanza que fije las reglas del concejo.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El reglamento fundador de Austin, como una constitución de la ciudad; solo los votantes pueden cambiarlo.",
+        "Una ley formal de la ciudad aprobada por el Concejo Municipal mediante un proceso oficial.",
+        "Cómo funcionan las reuniones del concejo: los temas de la agenda, el tiempo para hablar y los procedimientos de la reunión.",
+        "Cambiada al quitar ciertas palabras de la carta."
+      ],
+      "fine_print": [
+        "Según el requisito actual, las ordenanzas sobre las reglas del concejo deben ser firmadas por el alcalde, el alcalde pro tempore o dos miembros del concejo, y entran en vigor solo 10 días después de su aprobación.",
+        "Sin el requisito de la ordenanza, el concejo podría cambiar sus reglas de reunión con un voto de mayoría simple.",
+        "Bajo el proceso de ordenanza, los cambios a las reglas se publican antes de su revisión, con la oportunidad de que el público opine."
+      ],
+      "topic_whys": [
+        "Cambia la forma en que el Concejo Municipal fija las reglas de sus propias reuniones, incluido el tiempo para comentarios del público y las agendas."
+      ],
+      "voice_summaries": [],
+      "official_text": "¿Se deberá enmendar la Carta Municipal para eliminar el texto que exige que el Concejo Municipal determine sus reglas y orden de asuntos mediante ordenanza?"
+    },
+    "zh": {
+      "tweet": "E号提案：奥斯汀市议会是否可以不通过法令，就自行制定会议规则（例如公众发言时间）？选票上的说法读起来就像一条关于如何制定规则的规则的规则 📜",
+      "plain_english": "奥斯汀《城市宪章》就像这座城市的宪法。E号提案将删除一项要求，即市议会必须通过法令来确定其会议规则。这将使市政府在更改公众发言时间和会议议程等事项时拥有更大的灵活性。",
+      "yes_means": "宪章中要求市议会通过法令确定其规则和议事程序的条文将被删除。市政府可以自行确定其规则和议事程序。",
+      "no_means": "宪章将继续要求奥斯汀通过法令来规定市议会的规则。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本规章，类似于城市宪法；只有选民才能修改。",
+        "由市议会通过正式程序通过的正式城市法律。",
+        "市议会会议的运作方式：议程事项、发言时间和会议程序。",
+        "通过删除宪章中的某些文字进行修改。"
+      ],
+      "fine_print": [
+        "根据现行要求，市议会规则法令必须由市长、临时市长或两名市议员签署，并且在通过10天后才能生效。",
+        "如果取消法令要求，市议会可以通过简单多数投票更改其会议规则。",
+        "在法令程序下，规则修改前会公开发布，并提供公众发表意见的机会。"
+      ],
+      "topic_whys": [
+        "它改变了市议会为自身会议制定规则的方式，包括公众发言时间和议程。"
+      ],
+      "voice_summaries": [],
+      "official_text": "是否应修订《城市宪章》，删除要求市议会通过法令确定其规则和议事程序的条文？"
+    },
+    "ar": {
+      "tweet": "المقترح E: هل يجب أن يتمكن مجلس مدينة أوستن من وضع قواعد اجتماعاته، مثل وقت التعليقات العامة، دون إصدار مرسوم؟ صيغة ورقة الاقتراع تبدو كقاعدة حول كيفية وضع قواعد عن القواعد 📜",
+      "plain_english": "ميثاق مدينة أوستن يشبه دستور المدينة. سيحذف المقترح E شرطًا يُلزم مجلس المدينة بتحديد قواعد اجتماعاته عن طريق إصدار مرسوم. وهذا سيمنح المدينة مرونة أكبر في تغيير أمور مثل وقت التعليقات العامة وجدول أعمال الاجتماعات.",
+      "yes_means": "تُحذف عبارة الميثاق التي تُلزم مجلس المدينة بتحديد قواعده وترتيب أعماله بمرسوم. ويمكن للمدينة تحديد قواعدها وترتيب أعمالها بنفسها.",
+      "no_means": "يظل الميثاق يُلزم أوستن بوجود مرسوم يحدد قواعد المجلس.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "كتاب القواعد التأسيسي لأوستن، يشبه دستور المدينة؛ ولا يمكن تغييره إلا بتصويت الناخبين.",
+        "قانون رسمي للمدينة يصدره مجلس المدينة من خلال إجراء رسمي.",
+        "طريقة سير اجتماعات المجلس: بنود جدول الأعمال، ووقت الكلام، وإجراءات الاجتماع.",
+        "تم تغييره بحذف كلمات معينة من الميثاق."
+      ],
+      "fine_print": [
+        "بموجب الشرط الحالي، يجب أن يوقّع على مراسيم قواعد المجلس العمدة، أو نائب العمدة، أو عضوان من أعضاء المجلس، ولا تدخل حيز التنفيذ إلا بعد 10 أيام من إقرارها.",
+        "بدون شرط المرسوم، يمكن للمجلس تغيير قواعد اجتماعاته بتصويت الأغلبية البسيطة.",
+        "بموجب إجراء المرسوم، تُنشر تغييرات القواعد علنًا قبل تعديلها، مع إتاحة الفرصة للجمهور لإبداء رأيه."
+      ],
+      "topic_whys": [
+        "يغيّر طريقة وضع مجلس المدينة لقواعد اجتماعاته، بما في ذلك وقت التعليقات العامة وجداول الأعمال."
+      ],
+      "voice_summaries": [],
+      "official_text": "هل يجب تعديل ميثاق المدينة لحذف العبارة التي تُلزم مجلس المدينة بتحديد قواعده وترتيب أعماله بمرسوم؟"
+    },
+    "vi": {
+      "tweet": "Dự luật E: Hội đồng Thành phố Austin có nên được tự đặt ra quy tắc họp, như thời gian phát biểu của công chúng, mà không cần thông qua một sắc lệnh không? Bản trên lá phiếu đọc giống như một quy tắc về cách đặt ra quy tắc về các quy tắc 📜",
+      "plain_english": "Hiến chương Thành phố Austin giống như hiến pháp của thành phố. Dự luật E sẽ xóa bỏ một yêu cầu buộc Hội đồng Thành phố phải quyết định các quy tắc họp của mình bằng cách thông qua một sắc lệnh. Điều này sẽ giúp thành phố linh hoạt hơn khi thay đổi những thứ như thời gian phát biểu của công chúng và chương trình nghị sự của cuộc họp.",
+      "yes_means": "Phần nội dung trong hiến chương yêu cầu Hội đồng Thành phố quyết định các quy tắc và trình tự công việc của mình bằng sắc lệnh sẽ bị xóa. Thành phố có thể tự quyết định các quy tắc và trình tự công việc của mình.",
+      "no_means": "Hiến chương tiếp tục yêu cầu Austin phải có một sắc lệnh quy định các quy tắc của hội đồng.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp của thành phố; chỉ cử tri mới có thể thay đổi.",
+        "Một đạo luật chính thức của thành phố do Hội đồng Thành phố thông qua theo một quy trình chính thức.",
+        "Cách các cuộc họp hội đồng được tiến hành: các mục trong chương trình nghị sự, thời gian phát biểu và thủ tục họp.",
+        "Được thay đổi bằng cách xóa một số từ ngữ khỏi hiến chương."
+      ],
+      "fine_print": [
+        "Theo yêu cầu hiện nay, các sắc lệnh về quy tắc của hội đồng phải được thị trưởng, phó thị trưởng (mayor pro tem) hoặc hai thành viên hội đồng ký, và chỉ có hiệu lực 10 ngày sau khi được thông qua.",
+        "Nếu không còn yêu cầu về sắc lệnh, hội đồng có thể thay đổi quy tắc họp của mình bằng một cuộc bỏ phiếu đa số đơn giản.",
+        "Theo quy trình sắc lệnh, các thay đổi về quy tắc được công bố công khai trước khi sửa đổi, và công chúng có cơ hội góp ý."
+      ],
+      "topic_whys": [
+        "Dự luật này thay đổi cách Hội đồng Thành phố đặt ra quy tắc cho chính các cuộc họp của mình, bao gồm thời gian phát biểu của công chúng và chương trình nghị sự."
+      ],
+      "voice_summaries": [],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để xóa bỏ nội dung yêu cầu Hội đồng Thành phố quyết định các quy tắc và trình tự công việc của mình bằng sắc lệnh không?"
+    }
+  },
+  "sources_searched": [
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://www.statesman.com/news/politics/elections/local/article/austin-prop-i-election-city-hall-trust-22497289.php",
+    "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://communityimpact.com/northwest-austin/election/austin-voters-reject-charter-amendment-for-3rd-party-audits",
+    "https://services.austintexas.gov/edims/document.cfm?id=481839"
+  ],
+  "generated_at": "2026-12-12T19:50:13+00:00"
+}

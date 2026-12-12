@@ -1,0 +1,237 @@
+{
+  "prop_id": "prop-d",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop D: should Austin's charter stop requiring City Council to meet at least weekly? Council now generally meets every other week. Ballot version: 'delete language providing that...', which is lawyer for 'drop the rule' 📅",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "The city's founding rulebook, like a constitution for Austin's government."
+    },
+    {
+      "term": "amended",
+      "meaning": "Officially changed."
+    },
+    {
+      "term": "delete language providing that",
+      "meaning": "Remove the sentence in the charter that says this."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "In practice, the council already cancels about half of its scheduled weekly meetings and meets roughly every other week.",
+      "quote": "In practice, City Council cancels about half of its scheduled meetings and [gathers every other week](https://services.austintexas.gov/edims/document.cfm?id=462100).",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "text": "The weeks without meetings give city staff time to prepare agendas and presentations.",
+      "quote": "The time in between allows for staff to prepare the agendas and presentations.",
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "text": "Each meeting is televised and requires dozens of staff to be on call for council members' questions.",
+      "quote": "The meetings are also televised and require dozens of staff to be on-call to answer questions council members may have.",
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes the City Charter rule on how often the Austin City Council must meet."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Chito Vela",
+      "role": "Austin City Council Member",
+      "stance": "supports",
+      "summary": "Said the change would better reflect how the council has conducted business for years.",
+      "quote": "Council Member Chito Vela said the proposal would better reflect how the council has conducted business for years.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "What Austin voters should know about Prop I",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Ballot explainer of Austin propositions package"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Plainly states Prop D deletes weekly meeting language"
+    },
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Breakdown of all 10 propositions"
+    },
+    {
+      "headline": "Austin propositions: What the 8 city charter measures would do",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Factual: council now meets every other week"
+    },
+    {
+      "headline": "Austin has seven smaller charter amendments. Here's where we stand",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "published": null,
+      "tone": "favorable",
+      "tone_reason": "Recommended FOR; calls requirement outdated relic"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "What to know about Propositions A-J"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop D: should Austin's charter stop requiring City Council to meet at least weekly? Council now generally meets every other week. Ballot version: 'delete language providing that...', which is lawyer for 'drop the rule' 📅",
+      "plain_english": "The City Charter is like the city's constitution. Right now, it says the Austin City Council must meet weekly. The council may cancel meetings as needed so administrative duties can take place between meetings. The council now generally meets every other week. Proposition D would delete the language in the charter that says the City Council must meet at least once a week.",
+      "yes_means": "A yes vote removes the City Charter requirement that the City Council meet at least weekly.",
+      "no_means": "A no vote keeps the City Charter rule that the City Council must meet weekly. The council can still cancel meetings as needed.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "The city's founding rulebook, like a constitution for Austin's government.",
+        "Officially changed.",
+        "Remove the sentence in the charter that says this."
+      ],
+      "fine_print": [
+        "In practice, the council already cancels about half of its scheduled weekly meetings and meets roughly every other week.",
+        "The weeks without meetings give city staff time to prepare agendas and presentations.",
+        "Each meeting is televised and requires dozens of staff to be on call for council members' questions."
+      ],
+      "topic_whys": [
+        "It changes the City Charter rule on how often the Austin City Council must meet."
+      ],
+      "voice_summaries": [
+        "Said the change would better reflect how the council has conducted business for years."
+      ],
+      "official_text": "Shall the City Charter be amended to delete language providing that the City Council shall meet at least once each week?"
+    },
+    "es": {
+      "tweet": "Prop D: ¿debe la carta constitutiva de Austin dejar de exigir que el Concejo Municipal se reúna al menos cada semana? Hoy el Concejo suele reunirse cada dos semanas. La boleta dice 'eliminar el texto que dispone que...', que en lenguaje de abogados significa 'quitar la regla' 📅",
+      "plain_english": "La Carta Constitutiva de la Ciudad (City Charter) es como la constitución de la ciudad. Ahora mismo, dice que el Concejo Municipal de Austin debe reunirse cada semana. El Concejo puede cancelar reuniones cuando sea necesario para que se hagan tareas administrativas entre reuniones. Hoy el Concejo generalmente se reúne cada dos semanas. La Proposición D eliminaría el texto de la carta que dice que el Concejo Municipal debe reunirse al menos una vez por semana.",
+      "yes_means": "Un voto a favor (SÍ) elimina el requisito de la Carta Constitutiva de la Ciudad de que el Concejo Municipal se reúna al menos cada semana.",
+      "no_means": "Un voto en contra (NO) mantiene la regla de la Carta Constitutiva de la Ciudad de que el Concejo Municipal debe reunirse cada semana. El Concejo aún puede cancelar reuniones cuando sea necesario.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El reglamento fundacional de la ciudad, como una constitución para el gobierno de Austin.",
+        "Cambiado oficialmente.",
+        "Quitar la oración de la carta constitutiva que dice esto."
+      ],
+      "fine_print": [
+        "En la práctica, el Concejo ya cancela cerca de la mitad de sus reuniones semanales programadas y se reúne aproximadamente cada dos semanas.",
+        "Las semanas sin reuniones le dan tiempo al personal de la ciudad para preparar agendas y presentaciones.",
+        "Cada reunión se transmite por televisión y requiere que docenas de empleados estén disponibles para responder preguntas de los miembros del Concejo."
+      ],
+      "topic_whys": [
+        "Cambia la regla de la Carta Constitutiva de la Ciudad sobre con qué frecuencia debe reunirse el Concejo Municipal de Austin."
+      ],
+      "voice_summaries": [
+        "Dijo que el cambio reflejaría mejor la forma en que el Concejo ha trabajado durante años."
+      ],
+      "official_text": "¿Se deberá enmendar la Carta Constitutiva de la Ciudad para eliminar el texto que dispone que el Concejo Municipal se reunirá al menos una vez cada semana?"
+    },
+    "zh": {
+      "tweet": "D号提案：奥斯汀市宪章是否应不再要求市议会至少每周开会一次？目前市议会通常每两周开会一次。选票上的写法是“删除规定……的条文”，用律师的话说就是“取消这条规定”📅",
+      "plain_english": "市宪章就像是城市的宪法。目前，市宪章规定奥斯汀市议会必须每周开会。市议会可以根据需要取消会议，以便在两次会议之间处理行政事务。目前市议会通常每两周开会一次。D号提案将删除市宪章中规定市议会必须至少每周开会一次的条文。",
+      "yes_means": "投“赞成”票将取消市宪章中要求市议会至少每周开会一次的规定。",
+      "no_means": "投“反对”票将保留市宪章中要求市议会必须每周开会的规定。市议会仍可根据需要取消会议。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "城市的基本规章，就像奥斯汀市政府的宪法。",
+        "正式修改。",
+        "删除市宪章中规定这一内容的句子。"
+      ],
+      "fine_print": [
+        "实际上，市议会已经取消了大约一半原定的每周会议，大约每两周开会一次。",
+        "没有会议的那几周让市政工作人员有时间准备议程和报告。",
+        "每次会议都会进行电视转播，并需要数十名工作人员随时待命，回答市议员的问题。"
+      ],
+      "topic_whys": [
+        "它修改了市宪章中关于奥斯汀市议会必须多久开会一次的规定。"
+      ],
+      "voice_summaries": [
+        "表示这项修改将更好地反映市议会多年来的实际运作方式。"
+      ],
+      "official_text": "是否应修改市宪章，删除规定市议会应至少每周开会一次的条文？"
+    },
+    "ar": {
+      "tweet": "المقترح D: هل يجب أن يتوقف ميثاق مدينة أوستن عن إلزام مجلس المدينة بالاجتماع مرة واحدة على الأقل كل أسبوع؟ يجتمع المجلس حاليًا عادةً كل أسبوعين. نص ورقة الاقتراع: «حذف العبارة التي تنص على أن...»، وهي صياغة قانونية تعني «إلغاء القاعدة» 📅",
+      "plain_english": "ميثاق المدينة يشبه دستور المدينة. حاليًا، ينص الميثاق على أن مجلس مدينة أوستن يجب أن يجتمع كل أسبوع. ويجوز للمجلس إلغاء الاجتماعات عند الحاجة حتى يمكن إنجاز المهام الإدارية بين الاجتماعات. ويجتمع المجلس حاليًا عادةً كل أسبوعين. سيحذف المقترح D العبارة الموجودة في الميثاق التي تنص على أن مجلس المدينة يجب أن يجتمع مرة واحدة على الأقل كل أسبوع.",
+      "yes_means": "التصويت بـ«نعم» يلغي شرط ميثاق المدينة الذي يُلزم مجلس المدينة بالاجتماع مرة واحدة على الأقل كل أسبوع.",
+      "no_means": "التصويت بـ«لا» يُبقي على قاعدة ميثاق المدينة التي تُلزم مجلس المدينة بالاجتماع كل أسبوع. ويظل بإمكان المجلس إلغاء الاجتماعات عند الحاجة.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "كتاب القواعد التأسيسي للمدينة، وهو بمثابة دستور لحكومة أوستن.",
+        "يُعدَّل رسميًا.",
+        "حذف الجملة الموجودة في الميثاق التي تنص على ذلك."
+      ],
+      "fine_print": [
+        "من الناحية العملية، يلغي المجلس بالفعل نحو نصف اجتماعاته الأسبوعية المقررة، ويجتمع تقريبًا كل أسبوعين.",
+        "تمنح الأسابيع التي لا تُعقد فيها اجتماعات موظفي المدينة وقتًا لإعداد جداول الأعمال والعروض التقديمية.",
+        "يُبث كل اجتماع على التلفزيون، ويتطلب أن يكون عشرات الموظفين على أهبة الاستعداد للرد على أسئلة أعضاء المجلس."
+      ],
+      "topic_whys": [
+        "يغيّر قاعدة ميثاق المدينة المتعلقة بعدد المرات التي يجب أن يجتمع فيها مجلس مدينة أوستن."
+      ],
+      "voice_summaries": [
+        "قال إن التغيير سيعكس بشكل أفضل الطريقة التي يدير بها المجلس أعماله منذ سنوات."
+      ],
+      "official_text": "هل يجب تعديل ميثاق المدينة لحذف العبارة التي تنص على أن مجلس المدينة يجب أن يجتمع مرة واحدة على الأقل كل أسبوع؟"
+    },
+    "vi": {
+      "tweet": "Dự luật D: Hiến chương thành phố Austin có nên bỏ quy định buộc Hội đồng Thành phố phải họp ít nhất mỗi tuần một lần không? Hiện nay Hội đồng thường họp hai tuần một lần. Câu chữ trên lá phiếu: 'xóa bỏ ngôn từ quy định rằng...', tức là cách nói của luật sư cho 'bỏ quy định này' 📅",
+      "plain_english": "Hiến chương Thành phố giống như hiến pháp của thành phố. Hiện nay, hiến chương quy định Hội đồng Thành phố Austin phải họp hằng tuần. Hội đồng có thể hủy các buổi họp khi cần để các công việc hành chính được thực hiện giữa các buổi họp. Hiện nay Hội đồng thường họp hai tuần một lần. Dự luật D sẽ xóa bỏ câu chữ trong hiến chương quy định rằng Hội đồng Thành phố phải họp ít nhất mỗi tuần một lần.",
+      "yes_means": "Bỏ phiếu CÓ là xóa bỏ quy định trong Hiến chương Thành phố buộc Hội đồng Thành phố phải họp ít nhất mỗi tuần một lần.",
+      "no_means": "Bỏ phiếu KHÔNG là giữ nguyên quy định trong Hiến chương Thành phố rằng Hội đồng Thành phố phải họp hằng tuần. Hội đồng vẫn có thể hủy các buổi họp khi cần.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của thành phố, giống như hiến pháp dành cho chính quyền Austin.",
+        "Được thay đổi một cách chính thức.",
+        "Xóa bỏ câu trong hiến chương có nội dung này."
+      ],
+      "fine_print": [
+        "Trên thực tế, Hội đồng đã hủy khoảng một nửa số buổi họp hằng tuần theo lịch và họp khoảng hai tuần một lần.",
+        "Những tuần không có họp giúp nhân viên thành phố có thời gian chuẩn bị chương trình nghị sự và các bài thuyết trình.",
+        "Mỗi buổi họp đều được truyền hình và cần hàng chục nhân viên túc trực để trả lời câu hỏi của các thành viên Hội đồng."
+      ],
+      "topic_whys": [
+        "Dự luật này thay đổi quy định trong Hiến chương Thành phố về việc Hội đồng Thành phố Austin phải họp thường xuyên đến mức nào."
+      ],
+      "voice_summaries": [
+        "Cho rằng thay đổi này sẽ phản ánh đúng hơn cách Hội đồng đã làm việc trong nhiều năm qua."
+      ],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để xóa bỏ ngôn từ quy định rằng Hội đồng Thành phố phải họp ít nhất mỗi tuần một lần hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://www.statesman.com/news/politics/elections/local/article/austin-prop-i-election-city-hall-trust-22497289.php",
+    "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php"
+  ],
+  "generated_at": "2026-12-12T19:50:10+00:00"
+}

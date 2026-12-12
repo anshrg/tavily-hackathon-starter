@@ -1,0 +1,230 @@
+{
+  "prop_id": "prop-h",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop H, translated from Charter-ese: who hires and fires Austin's city attorney? Right now it's the city manager; this change would make it the City Council. One sentence, two capitalized job titles, zero commas 📜",
+  "jargon": [
+    {
+      "term": "City Charter",
+      "meaning": "Austin's founding rulebook, like a city constitution; changing it requires a public vote."
+    },
+    {
+      "term": "amended",
+      "meaning": "Officially changed or rewritten."
+    },
+    {
+      "term": "City Attorney",
+      "meaning": "The city's top lawyer, who gives legal advice to and represents the city."
+    },
+    {
+      "term": "appoints and removes",
+      "meaning": "Hires and fires."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "The city attorney does not work only for the council; the office legally represents city departments, the city manager and the City Council.",
+      "quote": "The city attorney legally represents city departments, city manager and City Council.",
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan"
+    },
+    {
+      "text": "Under the current system, the city attorney is chosen by the city manager, T.C. Broadnax, not by elected officials.",
+      "quote": "The city attorney is currently appointed by City Manager T.C. Broadnax.",
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan"
+    },
+    {
+      "text": "The power being shifted currently sits with the city manager, the official who runs the city's day-to-day operations.",
+      "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations.",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "city_hall",
+      "why": "It changes Austin's government structure by shifting the power to hire and fire the city attorney from the city manager to the City Council."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Vanessa Fuentes",
+      "role": "Austin City Council Member",
+      "stance": "supports",
+      "summary": "Proposed the amendment in 2024, saying it aligns Austin with other big Texas cities and adds accountability.",
+      "quote": "So this really is ensuring that we're aligning our structure alongside other big cities in Texas, as well as ensuring that we have that more accountability in place for our community",
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Ballot explainer describing Prop H and current process"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "Explainer of city propositions package; snippet covers E and F"
+    },
+    {
+      "headline": "Austinites to vote on $295M bonds, city charter amendments",
+      "domain": "kxan.com",
+      "url": "https://www.kxan.com/news/your-local-election-hq/austinites-to-vote-on-295m-bonds-city-charter-amendments",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Plain description of Prop H and current charter"
+    },
+    {
+      "headline": "2026 Election: City of Austin propositions on November ballot",
+      "domain": "fox7austin.com",
+      "url": "https://www.fox7austin.com/election/2026-election-city-austin-propositions-november-ballot",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "General overview of ten city propositions"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop H, translated from Charter-ese: who hires and fires Austin's city attorney? Right now it's the city manager; this change would make it the City Council. One sentence, two capitalized job titles, zero commas 📜",
+      "plain_english": "Proposition H changes who hires and fires Austin's city attorney. The city attorney is the legal advisor and attorney for the city. Right now, the city manager has the power to hire and fire the city attorney. The city manager runs the city's day-to-day operations. Under this change, the City Council appoints or fires the city attorney. The Council can remove the city attorney by a majority vote of the entire council.",
+      "yes_means": "A yes vote changes the City Charter so that the City Council, not the city manager, appoints and removes the city attorney.",
+      "no_means": "A no vote opposes changing the City Charter to have the City Council appoint and remove the city attorney; that power currently belongs to the city manager.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Austin's founding rulebook, like a city constitution; changing it requires a public vote.",
+        "Officially changed or rewritten.",
+        "The city's top lawyer, who gives legal advice to and represents the city.",
+        "Hires and fires."
+      ],
+      "fine_print": [
+        "The city attorney does not work only for the council; the office legally represents city departments, the city manager and the City Council.",
+        "Under the current system, the city attorney is chosen by the city manager, T.C. Broadnax, not by elected officials.",
+        "The power being shifted currently sits with the city manager, the official who runs the city's day-to-day operations."
+      ],
+      "topic_whys": [
+        "It changes Austin's government structure by shifting the power to hire and fire the city attorney from the city manager to the City Council."
+      ],
+      "voice_summaries": [
+        "Proposed the amendment in 2024, saying it aligns Austin with other big Texas cities and adds accountability."
+      ],
+      "official_text": "Shall the City Charter be amended to provide that the City Council appoints and removes the City Attorney?"
+    },
+    "es": {
+      "tweet": "La Prop H, traducida del lenguaje de la Carta Municipal: ¿quién contrata y despide al abogado municipal de Austin? Hoy lo hace el administrador municipal; este cambio le daría ese poder al Concejo Municipal. Una oración, dos cargos con mayúscula, cero comas 📜",
+      "plain_english": "La Propuesta H cambia quién contrata y despide al abogado municipal de Austin. El abogado municipal es el asesor legal y abogado de la ciudad. Actualmente, el administrador municipal tiene el poder de contratar y despedir al abogado municipal. El administrador municipal dirige las operaciones diarias de la ciudad. Con este cambio, el Concejo Municipal nombraría o despediría al abogado municipal. El Concejo podría destituir al abogado municipal con el voto de la mayoría de todo el concejo.",
+      "yes_means": "Un voto a favor (SÍ) cambia la Carta Municipal para que el Concejo Municipal, y no el administrador municipal, nombre y destituya al abogado municipal.",
+      "no_means": "Un voto en contra (NO) se opone a cambiar la Carta Municipal para que el Concejo Municipal nombre y destituya al abogado municipal; ese poder actualmente le corresponde al administrador municipal.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "El reglamento fundamental de Austin, como una constitución de la ciudad; para cambiarlo se necesita un voto público.",
+        "Cambiado o reescrito oficialmente.",
+        "El abogado principal de la ciudad, que le da asesoría legal a la ciudad y la representa.",
+        "Contrata y despide."
+      ],
+      "fine_print": [
+        "El abogado municipal no trabaja solo para el concejo; la oficina representa legalmente a los departamentos de la ciudad, al administrador municipal y al Concejo Municipal.",
+        "Bajo el sistema actual, el abogado municipal es elegido por el administrador municipal, T.C. Broadnax, no por funcionarios electos.",
+        "El poder que se transferiría actualmente lo tiene el administrador municipal, el funcionario que dirige las operaciones diarias de la ciudad."
+      ],
+      "topic_whys": [
+        "Cambia la estructura del gobierno de Austin al transferir el poder de contratar y despedir al abogado municipal del administrador municipal al Concejo Municipal."
+      ],
+      "voice_summaries": [
+        "Propuso la enmienda en 2024, diciendo que pone a Austin a la par de otras grandes ciudades de Texas y aumenta la rendición de cuentas."
+      ],
+      "official_text": "¿Se deberá enmendar la Carta Municipal para disponer que el Concejo Municipal nombre y destituya al Abogado Municipal?"
+    },
+    "zh": {
+      "tweet": "H号提案，把《市宪章》的话翻译成白话：谁来聘用和解雇奥斯汀的市检察官？目前由市经理决定；这项修改将改由市议会决定。一句话，两个大写的职位名称，零个逗号 📜",
+      "plain_english": "H号提案改变由谁来聘用和解雇奥斯汀的市检察官。市检察官是市政府的法律顾问和律师。目前，市经理有权聘用和解雇市检察官。市经理负责管理市政府的日常运作。根据这项修改，将由市议会任命或解雇市检察官。市议会可以经全体议员过半数投票罢免市检察官。",
+      "yes_means": "投“赞成”票表示修改《市宪章》，改由市议会（而不是市经理）任命和罢免市检察官。",
+      "no_means": "投“反对”票表示反对修改《市宪章》让市议会任命和罢免市检察官；这项权力目前属于市经理。",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "奥斯汀的基本规章，类似城市的宪法；修改它需要经过公众投票。",
+        "正式修改或改写。",
+        "市政府的首席律师，为市政府提供法律意见并代表市政府。",
+        "聘用和解雇。"
+      ],
+      "fine_print": [
+        "市检察官并非只为市议会工作；该办公室在法律上代表各市政部门、市经理和市议会。",
+        "在现行制度下，市检察官由市经理 T.C. Broadnax 挑选，而不是由民选官员挑选。",
+        "将被转移的这项权力目前属于市经理，即负责管理市政府日常运作的官员。"
+      ],
+      "topic_whys": [
+        "它将聘用和解雇市检察官的权力从市经理转移到市议会，从而改变奥斯汀的政府结构。"
+      ],
+      "voice_summaries": [
+        "于2024年提出这项修正案，表示此举能让奥斯汀与德州其他大城市保持一致，并加强问责。"
+      ],
+      "official_text": "是否应修改《市宪章》，规定由市议会任命和罢免市检察官？"
+    },
+    "ar": {
+      "tweet": "المقترح H مترجَمًا من لغة الميثاق: من يعيّن المحامي العام لمدينة أوستن ومن يفصله؟ حاليًا هو مدير المدينة، وهذا التعديل سيجعله مجلس المدينة. جملة واحدة، ومسمّيان وظيفيان بأحرف كبيرة، ولا فاصلة واحدة 📜",
+      "plain_english": "يغيّر المقترح H الجهة التي تعيّن المحامي العام لمدينة أوستن وتفصله. المحامي العام للمدينة هو المستشار القانوني للمدينة ومحاميها. حاليًا، يملك مدير المدينة سلطة تعيين المحامي العام للمدينة وفصله. ومدير المدينة هو من يدير العمليات اليومية للمدينة. وبموجب هذا التعديل، يعيّن مجلس المدينة المحامي العام للمدينة أو يفصله. ويمكن للمجلس عزل المحامي العام للمدينة بأغلبية أصوات المجلس بكامل أعضائه.",
+      "yes_means": "التصويت بـ«نعم» يعدّل ميثاق المدينة بحيث يتولى مجلس المدينة، لا مدير المدينة، تعيين المحامي العام للمدينة وعزله.",
+      "no_means": "التصويت بـ«لا» يعني رفض تعديل ميثاق المدينة لجعل مجلس المدينة يعيّن المحامي العام للمدينة ويعزله؛ وهذه السلطة حاليًا بيد مدير المدينة.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "الوثيقة التأسيسية لمدينة أوستن، وهي بمثابة دستور للمدينة؛ ويتطلب تغييرها تصويتًا عامًا.",
+        "تم تغييره أو إعادة صياغته رسميًا.",
+        "كبير محامي المدينة، الذي يقدم لها المشورة القانونية ويمثلها.",
+        "يعيّن ويفصل."
+      ],
+      "fine_print": [
+        "لا يعمل المحامي العام للمدينة لصالح المجلس وحده؛ إذ يمثل مكتبه قانونيًا إدارات المدينة ومدير المدينة ومجلس المدينة.",
+        "في ظل النظام الحالي، يختار مدير المدينة T.C. Broadnax المحامي العام للمدينة، وليس المسؤولون المنتخبون.",
+        "السلطة المراد نقلها هي حاليًا بيد مدير المدينة، وهو المسؤول الذي يدير العمليات اليومية للمدينة."
+      ],
+      "topic_whys": [
+        "يغيّر هيكل حكومة أوستن بنقل سلطة تعيين المحامي العام للمدينة وفصله من مدير المدينة إلى مجلس المدينة."
+      ],
+      "voice_summaries": [
+        "اقترح التعديل في عام 2024، قائلًا إنه يجعل أوستن متوافقة مع مدن تكساس الكبرى الأخرى ويعزز المساءلة."
+      ],
+      "official_text": "هل يجب تعديل ميثاق المدينة للنص على أن يتولى مجلس المدينة تعيين المحامي العام للمدينة وعزله؟"
+    },
+    "vi": {
+      "tweet": "Dự luật H, dịch từ ngôn ngữ Hiến chương: ai thuê và sa thải luật sư thành phố Austin? Hiện nay là quản trị viên thành phố; thay đổi này sẽ giao quyền đó cho Hội đồng Thành phố. Một câu, hai chức danh viết hoa, không một dấu phẩy 📜",
+      "plain_english": "Dự luật H thay đổi người có quyền thuê và sa thải luật sư thành phố Austin. Luật sư thành phố là cố vấn pháp lý và luật sư đại diện cho thành phố. Hiện nay, quản trị viên thành phố có quyền thuê và sa thải luật sư thành phố. Quản trị viên thành phố điều hành các hoạt động hằng ngày của thành phố. Theo thay đổi này, Hội đồng Thành phố sẽ bổ nhiệm hoặc sa thải luật sư thành phố. Hội đồng có thể bãi nhiệm luật sư thành phố bằng đa số phiếu của toàn thể hội đồng.",
+      "yes_means": "Bỏ phiếu THUẬN là thay đổi Hiến chương Thành phố để Hội đồng Thành phố, thay vì quản trị viên thành phố, bổ nhiệm và bãi nhiệm luật sư thành phố.",
+      "no_means": "Bỏ phiếu CHỐNG là phản đối việc thay đổi Hiến chương Thành phố để Hội đồng Thành phố bổ nhiệm và bãi nhiệm luật sư thành phố; quyền này hiện thuộc về quản trị viên thành phố.",
+      "fiscal_impact": null,
+      "jargon_meanings": [
+        "Bộ quy tắc nền tảng của Austin, giống như hiến pháp của thành phố; muốn thay đổi phải có cuộc bỏ phiếu của công chúng.",
+        "Được chính thức thay đổi hoặc viết lại.",
+        "Luật sư hàng đầu của thành phố, người tư vấn pháp lý và đại diện cho thành phố.",
+        "Thuê và sa thải."
+      ],
+      "fine_print": [
+        "Luật sư thành phố không chỉ làm việc cho hội đồng; văn phòng này đại diện pháp lý cho các sở ban ngành của thành phố, quản trị viên thành phố và Hội đồng Thành phố.",
+        "Theo hệ thống hiện tại, luật sư thành phố do quản trị viên thành phố, ông T.C. Broadnax, lựa chọn, chứ không phải do các quan chức dân cử.",
+        "Quyền được chuyển giao hiện nằm trong tay quản trị viên thành phố, quan chức điều hành các hoạt động hằng ngày của thành phố."
+      ],
+      "topic_whys": [
+        "Dự luật này thay đổi cơ cấu chính quyền Austin bằng cách chuyển quyền thuê và sa thải luật sư thành phố từ quản trị viên thành phố sang Hội đồng Thành phố."
+      ],
+      "voice_summaries": [
+        "Đã đề xuất tu chính án này vào năm 2024, cho rằng nó giúp Austin tương đồng với các thành phố lớn khác ở Texas và tăng cường trách nhiệm giải trình."
+      ],
+      "official_text": "Có nên sửa đổi Hiến chương Thành phố để quy định rằng Hội đồng Thành phố bổ nhiệm và bãi nhiệm Luật sư Thành phố hay không?"
+    }
+  },
+  "sources_searched": [
+    "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+    "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+    "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement"
+  ],
+  "generated_at": "2026-12-12T19:50:10+00:00"
+}

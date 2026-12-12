@@ -1,0 +1,300 @@
+{
+  "prop_id": "prop-a",
+  "election_id": "2026-11-03-general",
+  "tweet": "Prop A: Austin may borrow $260M for parks, rec centers, pools and open space, repaid through taxes. The ballot says it as 'the levy of taxes sufficient to pay the principal of and interest on the bonds.' Pure poetry 🏊",
+  "jargon": [
+    {
+      "term": "issuance of bonds",
+      "meaning": "The city borrows money by selling bonds, then repays it over many years."
+    },
+    {
+      "term": "levy of taxes",
+      "meaning": "The city charges property taxes to raise the money."
+    },
+    {
+      "term": "principal of and interest on the bonds",
+      "meaning": "The amount borrowed plus the extra paid for borrowing it."
+    },
+    {
+      "term": "aquatic",
+      "meaning": "Related to water, here meaning city pools."
+    },
+    {
+      "term": "open space improvements",
+      "meaning": "Upgrades to undeveloped public land like greenbelts and trails."
+    }
+  ],
+  "fine_print": [
+    {
+      "text": "The full tax cost would not arrive right away. City estimates put the combined parks and library bonds at over $40 a year for a typical taxpayer once the debt is issued, likely around 2033.",
+      "quote": "City estimates show that if voters approve the bond, it would eventually cost the typical taxpayer more than $40 a year once the city issues the debt, likely around 2033.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    },
+    {
+      "text": "Part of the money would buy land, not just fix existing parks. Options include parkland in underserved areas, greenbelt expansions, land along the Colorado River, or a new Southeast Austin recreation center.",
+      "quote": "It would set aside money to acquire parkland in underserved areas, expand greenbelts to connect trails, buy land along the Colorado River or build a new recreation center in Southeast Austin.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    },
+    {
+      "text": "Bond money pays for construction and improvements. It does not cover the city's day-to-day operating costs.",
+      "quote": "They fund construction and improvements rather than the city’s day-to-day operations.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "parks_libraries",
+      "why": "The bond would pay for improvements to parks, recreation centers, pools, trails, and new parkland."
+    },
+    {
+      "topic": "affordability",
+      "why": "The ballot states it is a tax increase, with property taxes used to repay the bonds."
+    }
+  ],
+  "voices": [
+    {
+      "speaker": "Mike Siegel",
+      "role": "Austin City Council member",
+      "stance": "supports",
+      "summary": "Argued the bond is small enough not to burden taxpayers and that parks offer low-cost activity.",
+      "quote": "This bond proposal is small enough that it doesn’t require a major burden on taxpayers",
+      "url": "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+      "title": "Austin City Council signs off on $295 million bond proposal for parks and libraries | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Austin Parks Foundation (Alyssa Vargas)",
+      "role": "Parks advocacy organization",
+      "stance": "supports",
+      "summary": "Urged investment now, warning of at-risk pools and a large backlog of park needs.",
+      "quote": "Our system faces $1.8 billion in unmet needs, and they grow every month that we delay.",
+      "url": "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+      "title": "Austin City Council signs off on $295 million bond proposal for parks and libraries | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Kirk Watson",
+      "role": "Mayor of Austin",
+      "stance": "mixed",
+      "summary": "Voted against the bond package over affordability and bond-policy concerns, while saying he is not against parks or investment.",
+      "quote": "Not because I’m against parks, not because I’m against investment, but because I’m for disciplined government.",
+      "url": "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+      "title": "Austin City Council signs off on $295 million bond proposal for parks and libraries | KUT Radio, Austin's NPR Station"
+    },
+    {
+      "speaker": "Marc Duchen",
+      "role": "Austin City Council member",
+      "stance": "mixed",
+      "summary": "Voted against the package over frequent bond elections and project delays, then backed the parks bond in exchange for a six-year bond cycle resolution.",
+      "quote": "Duchen said he was able to secure support for the resolution in exchange for supporting the parks bond.",
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Austin 2026 ballot measures and propositions explained",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Explainer breakdown of all ten propositions"
+    },
+    {
+      "headline": "The Texan Explains: City of Austin propositions on November ballot",
+      "domain": "thedailytexan.com",
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "published": "2026-10-19",
+      "tone": "neutral",
+      "tone_reason": "'Texan Explains' ballot guide"
+    },
+    {
+      "headline": "Austin voters weigh $295 million in library, parks bonds",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+      "published": "2026-10-15",
+      "tone": "critical",
+      "tone_reason": "Notes Prop Q rejection, financial concerns, unspent bond dollars"
+    },
+    {
+      "headline": "Austin voters to decide Tuesday on $295M bond for parks and library ...",
+      "domain": "kvue.com",
+      "url": "https://www.kvue.com/article/news/local/proposition-a-b-austin-parks-and-libraries-295-million-bond-package-improvements/269-884bb760-89d4-4552-996b-76593fd4e953",
+      "published": null,
+      "tone": "neutral",
+      "tone_reason": "Plain preview of bond amounts"
+    },
+    {
+      "headline": "Supporting Prop A gives Austin ability to preserve land",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/opinion/letters/article/support-proposition-a-save-austin-parks-22487705.php",
+      "published": null,
+      "tone": "favorable",
+      "tone_reason": "Opinion urging support to preserve park land"
+    }
+  ],
+  "translations": {
+    "en": {
+      "tweet": "Prop A: Austin may borrow $260M for parks, rec centers, pools and open space, repaid through taxes. The ballot says it as 'the levy of taxes sufficient to pay the principal of and interest on the bonds.' Pure poetry 🏊",
+      "plain_english": "Proposition A asks whether the City of Austin may issue $260,000,000 in bonds for citywide park, recreation, aquatic, and open space improvements. The city would levy taxes to repay the bonds. Priority projects include building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan.",
+      "yes_means": "A YES vote lets the city issue $260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest.",
+      "no_means": "A NO vote means the city does not get permission to issue these $260 million in bonds for park, recreation, aquatic, and open space improvements.",
+      "fiscal_impact": "The city estimates $193,357,500 in interest, assuming a 6% rate, for a total of $453,357,500 in principal and interest. The city estimates the maximum annual tax increase on a residence homestead appraised at $100,000 would be $8.14, assuming a $20,000 homestead exemption.",
+      "jargon_meanings": [
+        "The city borrows money by selling bonds, then repays it over many years.",
+        "The city charges property taxes to raise the money.",
+        "The amount borrowed plus the extra paid for borrowing it.",
+        "Related to water, here meaning city pools.",
+        "Upgrades to undeveloped public land like greenbelts and trails."
+      ],
+      "fine_print": [
+        "The full tax cost would not arrive right away. City estimates put the combined parks and library bonds at over $40 a year for a typical taxpayer once the debt is issued, likely around 2033.",
+        "Part of the money would buy land, not just fix existing parks. Options include parkland in underserved areas, greenbelt expansions, land along the Colorado River, or a new Southeast Austin recreation center.",
+        "Bond money pays for construction and improvements. It does not cover the city's day-to-day operating costs."
+      ],
+      "topic_whys": [
+        "The bond would pay for improvements to parks, recreation centers, pools, trails, and new parkland.",
+        "The ballot states it is a tax increase, with property taxes used to repay the bonds."
+      ],
+      "voice_summaries": [
+        "Argued the bond is small enough not to burden taxpayers and that parks offer low-cost activity.",
+        "Urged investment now, warning of at-risk pools and a large backlog of park needs.",
+        "Voted against the bond package over affordability and bond-policy concerns, while saying he is not against parks or investment.",
+        "Voted against the package over frequent bond elections and project delays, then backed the parks bond in exchange for a six-year bond cycle resolution."
+      ],
+      "official_text": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds."
+    },
+    "es": {
+      "tweet": "Prop A: Austin podría pedir prestados $260M para parques, centros recreativos, piscinas y espacios abiertos, que se pagarían con impuestos. La boleta lo dice así: 'el cobro de impuestos suficientes para pagar el capital y los intereses de los bonos'. Pura poesía 🏊",
+      "plain_english": "La Proposición A pregunta si la Ciudad de Austin puede emitir $260,000,000 en bonos para mejoras de parques, recreación, instalaciones acuáticas y espacios abiertos en toda la ciudad. La ciudad cobraría impuestos para pagar los bonos. Los proyectos prioritarios incluyen mejoras a edificios en el Centro Recreativo Gus Garcia, el Auditorio Doris Miller y Mayfield Park; mejoras de infraestructura en Zilker Metro Park y otros parques; y mejoras en cuatro piscinas: Garrison, Big Stacy, Walnut Creek y Civitan.",
+      "yes_means": "Un voto a favor (SÍ) permite que la ciudad emita $260,000,000 en bonos para mejoras de parques, recreación, instalaciones acuáticas y espacios abiertos. También permite que la ciudad cobre impuestos para pagar los bonos con intereses.",
+      "no_means": "Un voto en contra (NO) significa que la ciudad no recibe permiso para emitir estos $260 millones en bonos para mejoras de parques, recreación, instalaciones acuáticas y espacios abiertos.",
+      "fiscal_impact": "La ciudad calcula $193,357,500 en intereses, suponiendo una tasa del 6%, para un total de $453,357,500 en capital e intereses. La ciudad calcula que el aumento anual máximo de impuestos para una vivienda principal (homestead) valuada en $100,000 sería de $8.14, suponiendo una exención de vivienda principal de $20,000.",
+      "jargon_meanings": [
+        "La ciudad pide dinero prestado vendiendo bonos y luego lo paga durante muchos años.",
+        "La ciudad cobra impuestos sobre la propiedad para obtener el dinero.",
+        "La cantidad prestada más el costo adicional que se paga por pedirla prestada.",
+        "Relacionado con el agua; aquí se refiere a las piscinas de la ciudad.",
+        "Mejoras a terrenos públicos sin desarrollar, como zonas verdes y senderos."
+      ],
+      "fine_print": [
+        "El costo total en impuestos no llegaría de inmediato. Según cálculos de la ciudad, los bonos de parques y bibliotecas juntos costarían más de $40 al año a un contribuyente típico una vez emitida la deuda, probablemente alrededor de 2033.",
+        "Parte del dinero se usaría para comprar terrenos, no solo para arreglar parques existentes. Las opciones incluyen terrenos para parques en zonas con pocos servicios, ampliaciones de zonas verdes, terrenos a lo largo del río Colorado o un nuevo centro recreativo en el sureste de Austin.",
+        "El dinero de los bonos paga construcción y mejoras. No cubre los gastos diarios de operación de la ciudad."
+      ],
+      "topic_whys": [
+        "El bono pagaría mejoras a parques, centros recreativos, piscinas, senderos y nuevos terrenos para parques.",
+        "La boleta indica que es un aumento de impuestos, y que se usarán impuestos sobre la propiedad para pagar los bonos."
+      ],
+      "voice_summaries": [
+        "Argumentó que el bono es lo bastante pequeño para no ser una carga para los contribuyentes y que los parques ofrecen actividades de bajo costo.",
+        "Pidió invertir ahora, advirtiendo sobre piscinas en riesgo y una gran acumulación de necesidades en los parques.",
+        "Votó en contra del paquete de bonos por preocupaciones sobre el costo de vida y la política de bonos, aunque dijo que no está en contra de los parques ni de la inversión.",
+        "Votó en contra del paquete por las elecciones de bonos frecuentes y los retrasos en proyectos, y luego apoyó el bono de parques a cambio de una resolución para un ciclo de bonos de seis años."
+      ],
+      "official_text": "ESTO ES UN AUMENTO DE IMPUESTOS; la emisión de bonos por la cantidad de $260,000,000 para mejoras de parques, recreación, instalaciones acuáticas y espacios abiertos en toda la ciudad, y el cobro de impuestos suficientes para pagar el capital y los intereses de los bonos."
+    },
+    "zh": {
+      "tweet": "A号提案：奥斯汀市可能借款2.6亿美元，用于公园、康乐中心、游泳池和开放空间，并通过税收偿还。选票上的说法是\"征收足以支付债券本金和利息的税款\"。真是一首诗 🏊",
+      "plain_english": "A号提案询问奥斯汀市是否可以发行260,000,000美元的债券，用于全市公园、康乐、水上设施和开放空间的改善。市政府将征税来偿还这些债券。优先项目包括：Gus Garcia康乐中心、Doris Miller礼堂和Mayfield公园的建筑改善；Zilker都会公园和其他公园的基础设施改善；以及四个游泳池的改善：Garrison、Big Stacy、Walnut Creek和Civitan。",
+      "yes_means": "投\"赞成\"票表示允许市政府发行260,000,000美元的债券，用于公园、康乐、水上设施和开放空间的改善。同时也允许市政府征税来偿还债券本金和利息。",
+      "no_means": "投\"反对\"票表示市政府不能获得许可，发行这笔2.6亿美元的债券用于公园、康乐、水上设施和开放空间的改善。",
+      "fiscal_impact": "市政府估计，按6%的利率计算，利息为193,357,500美元，本金和利息合计453,357,500美元。市政府估计，假设有20,000美元的自住房屋免税额，一栋估价100,000美元的自住房屋每年最多增税8.14美元。",
+      "jargon_meanings": [
+        "市政府通过出售债券来借钱，然后在多年内偿还。",
+        "市政府征收房产税来筹集资金。",
+        "借款金额加上为借款额外支付的费用。",
+        "与水有关，这里指市立游泳池。",
+        "对未开发公共土地的升级，例如绿带和步道。"
+      ],
+      "fine_print": [
+        "全部税务成本不会立即出现。根据市政府估计，债务全部发行后（可能在2033年左右），公园和图书馆债券合计将使一般纳税人每年多缴40多美元。",
+        "部分资金将用于购买土地，而不只是修缮现有公园。选项包括在服务不足地区购买公园用地、扩大绿带、购买科罗拉多河沿岸土地，或在奥斯汀东南部新建一个康乐中心。",
+        "债券资金用于建设和改善工程，不用于支付市政府的日常运营费用。"
+      ],
+      "topic_whys": [
+        "该债券将用于改善公园、康乐中心、游泳池、步道，以及购买新的公园用地。",
+        "选票上注明这是一项增税，将用房产税来偿还债券。"
+      ],
+      "voice_summaries": [
+        "认为这笔债券金额不大，不会给纳税人造成负担，而且公园提供低成本的活动。",
+        "呼吁现在就投资，警告一些游泳池面临风险，公园还有大量积压的需求。",
+        "出于负担能力和债券政策方面的顾虑，投票反对这套债券方案，但表示自己并不反对公园或投资。",
+        "因债券选举过于频繁和项目延误而投票反对这套方案，后来以通过一项六年债券周期决议为条件，支持了公园债券。"
+      ],
+      "official_text": "这是一项增税；发行金额为260,000,000美元的债券，用于全市公园、康乐、水上设施和开放空间的改善，并征收足以支付债券本金和利息的税款。"
+    },
+    "ar": {
+      "tweet": "المقترح A: قد تقترض أوستن 260 مليون دولار للحدائق ومراكز الترفيه والمسابح والمساحات المفتوحة، على أن تُسدَّد من الضرائب. وتصوغ ورقة الاقتراع ذلك هكذا: \"فرض ضرائب كافية لدفع أصل السندات وفوائدها\". شِعرٌ خالص 🏊",
+      "plain_english": "يسأل المقترح A عمّا إذا كان يجوز لمدينة أوستن إصدار سندات بقيمة 260,000,000 دولار لتحسين الحدائق والمرافق الترفيهية والمائية والمساحات المفتوحة في أنحاء المدينة. وستفرض المدينة ضرائب لسداد السندات. وتشمل المشاريع ذات الأولوية تحسين المباني في مركز Gus Garcia الترفيهي وقاعة Doris Miller وحديقة Mayfield، وتحسين البنية التحتية في حديقة Zilker Metro وحدائق أخرى، وتحسين أربعة مسابح هي: Garrison وBig Stacy وWalnut Creek وCivitan.",
+      "yes_means": "التصويت بـ\"نعم\" يسمح للمدينة بإصدار سندات بقيمة 260,000,000 دولار لتحسين الحدائق والمرافق الترفيهية والمائية والمساحات المفتوحة. كما يسمح لها بفرض ضرائب لسداد السندات مع فوائدها.",
+      "no_means": "التصويت بـ\"لا\" يعني أن المدينة لن تحصل على إذن بإصدار هذه السندات البالغة 260 مليون دولار لتحسين الحدائق والمرافق الترفيهية والمائية والمساحات المفتوحة.",
+      "fiscal_impact": "تقدّر المدينة الفوائد بمبلغ 193,357,500 دولار، بافتراض سعر فائدة 6%، ليصبح مجموع الأصل والفوائد 453,357,500 دولار. وتقدّر المدينة أن أقصى زيادة ضريبية سنوية على مسكن رئيسي مُقيَّم بـ100,000 دولار ستكون 8.14 دولار، بافتراض إعفاء للمسكن الرئيسي قدره 20,000 دولار.",
+      "jargon_meanings": [
+        "تقترض المدينة المال عن طريق بيع السندات، ثم تسدّده على مدى سنوات عديدة.",
+        "تفرض المدينة ضرائب على العقارات لجمع المال.",
+        "المبلغ المقترض مضافًا إليه ما يُدفع زيادةً مقابل الاقتراض.",
+        "ما يتعلق بالمياه، والمقصود هنا مسابح المدينة.",
+        "تحسينات على الأراضي العامة غير المطوَّرة مثل الأحزمة الخضراء والممرات."
+      ],
+      "fine_print": [
+        "لن تظهر التكلفة الضريبية الكاملة فورًا. فبحسب تقديرات المدينة، ستتجاوز تكلفة سندات الحدائق والمكتبات معًا 40 دولارًا سنويًا لدافع الضرائب العادي بعد إصدار الدين، ومن المرجّح أن يكون ذلك نحو عام 2033.",
+        "سيُستخدم جزء من المال لشراء أراضٍ، لا لإصلاح الحدائق القائمة فقط. ومن الخيارات: أراضٍ للحدائق في المناطق المحرومة من الخدمات، وتوسيع الأحزمة الخضراء، وأراضٍ على امتداد نهر كولورادو، أو مركز ترفيهي جديد في جنوب شرق أوستن.",
+        "تموّل أموال السندات أعمال البناء والتحسين، ولا تغطي تكاليف التشغيل اليومية للمدينة."
+      ],
+      "topic_whys": [
+        "ستموّل السندات تحسين الحدائق ومراكز الترفيه والمسابح والممرات، وشراء أراضٍ جديدة للحدائق.",
+        "تنصّ ورقة الاقتراع على أنها زيادة ضريبية، إذ ستُستخدم ضرائب العقارات لسداد السندات."
+      ],
+      "voice_summaries": [
+        "رأى أن السندات صغيرة بما يكفي كي لا تُثقل كاهل دافعي الضرائب، وأن الحدائق توفّر أنشطة منخفضة التكلفة.",
+        "دعا إلى الاستثمار الآن، محذّرًا من مسابح معرّضة للخطر ومن تراكم كبير في احتياجات الحدائق.",
+        "صوّت ضد حزمة السندات بسبب مخاوف تتعلق بالقدرة على تحمّل التكاليف وبسياسة السندات، مع تأكيده أنه ليس ضد الحدائق أو الاستثمار.",
+        "صوّت ضد الحزمة بسبب كثرة انتخابات السندات وتأخّر المشاريع، ثم أيّد سندات الحدائق مقابل قرار باعتماد دورة سندات كل ست سنوات."
+      ],
+      "official_text": "هذه زيادة ضريبية؛ إصدار سندات بقيمة 260,000,000 دولار لتحسين الحدائق والمرافق الترفيهية والمائية والمساحات المفتوحة في أنحاء المدينة، وفرض ضرائب كافية لدفع أصل السندات وفوائدها."
+    },
+    "vi": {
+      "tweet": "Dự luật A: Austin có thể vay 260 triệu đô la cho công viên, trung tâm giải trí, hồ bơi và không gian mở, được trả lại bằng tiền thuế. Lá phiếu diễn đạt điều này là 'việc đánh thuế đủ để trả tiền gốc và tiền lãi của trái phiếu.' Thật là thơ mộng 🏊",
+      "plain_english": "Dự luật A hỏi liệu Thành phố Austin có được phát hành 260.000.000 đô la trái phiếu để cải thiện công viên, khu giải trí, hồ bơi và không gian mở trên toàn thành phố hay không. Thành phố sẽ đánh thuế để trả lại các trái phiếu này. Các dự án ưu tiên bao gồm cải thiện tòa nhà tại Trung tâm Giải trí Gus Garcia, Thính phòng Doris Miller và Công viên Mayfield; cải thiện cơ sở hạ tầng tại Công viên Zilker Metro và các công viên khác; và cải thiện bốn hồ bơi: Garrison, Big Stacy, Walnut Creek và Civitan.",
+      "yes_means": "Bỏ phiếu THUẬN cho phép thành phố phát hành 260.000.000 đô la trái phiếu để cải thiện công viên, khu giải trí, hồ bơi và không gian mở. Điều này cũng cho phép thành phố đánh thuế để trả lại trái phiếu cùng tiền lãi.",
+      "no_means": "Bỏ phiếu CHỐNG có nghĩa là thành phố không được phép phát hành 260 triệu đô la trái phiếu này để cải thiện công viên, khu giải trí, hồ bơi và không gian mở.",
+      "fiscal_impact": "Thành phố ước tính tiền lãi là 193.357.500 đô la, với giả định lãi suất 6%, tổng cộng 453.357.500 đô la gồm tiền gốc và tiền lãi. Thành phố ước tính mức tăng thuế tối đa hằng năm đối với một nhà ở chính (homestead) được định giá 100.000 đô la sẽ là 8,14 đô la, với giả định được miễn giảm thuế nhà ở chính 20.000 đô la.",
+      "jargon_meanings": [
+        "Thành phố vay tiền bằng cách bán trái phiếu, sau đó trả lại trong nhiều năm.",
+        "Thành phố thu thuế bất động sản để có tiền.",
+        "Số tiền vay cộng với phần tiền trả thêm cho việc vay.",
+        "Liên quan đến nước, ở đây có nghĩa là các hồ bơi của thành phố.",
+        "Nâng cấp đất công chưa phát triển như các dải cây xanh và đường mòn."
+      ],
+      "fine_print": [
+        "Toàn bộ chi phí thuế sẽ không đến ngay lập tức. Theo ước tính của thành phố, tổng các trái phiếu cho công viên và thư viện sẽ tốn hơn 40 đô la mỗi năm cho một người đóng thuế thông thường khi khoản nợ được phát hành, có thể vào khoảng năm 2033.",
+        "Một phần tiền sẽ dùng để mua đất, không chỉ để sửa chữa các công viên hiện có. Các lựa chọn bao gồm đất công viên ở những khu vực thiếu dịch vụ, mở rộng các dải cây xanh, đất dọc sông Colorado, hoặc một trung tâm giải trí mới ở Đông Nam Austin.",
+        "Tiền trái phiếu dùng để xây dựng và cải thiện. Tiền này không chi trả cho chi phí hoạt động hằng ngày của thành phố."
+      ],
+      "topic_whys": [
+        "Trái phiếu sẽ chi trả cho việc cải thiện công viên, trung tâm giải trí, hồ bơi, đường mòn và đất công viên mới.",
+        "Lá phiếu ghi rõ đây là một khoản tăng thuế, với thuế bất động sản được dùng để trả lại trái phiếu."
+      ],
+      "voice_summaries": [
+        "Cho rằng khoản trái phiếu đủ nhỏ để không gây gánh nặng cho người đóng thuế và công viên mang lại các hoạt động chi phí thấp.",
+        "Kêu gọi đầu tư ngay bây giờ, cảnh báo về các hồ bơi đang gặp nguy cơ và nhiều nhu cầu tồn đọng của công viên.",
+        "Bỏ phiếu chống gói trái phiếu vì lo ngại về khả năng chi trả và chính sách trái phiếu, nhưng nói rằng ông không phản đối công viên hay việc đầu tư.",
+        "Bỏ phiếu chống gói trái phiếu vì các cuộc bầu cử trái phiếu diễn ra thường xuyên và các dự án bị chậm trễ, sau đó ủng hộ trái phiếu công viên để đổi lấy một nghị quyết về chu kỳ trái phiếu sáu năm."
+      ],
+      "official_text": "ĐÂY LÀ MỘT KHOẢN TĂNG THUẾ; việc phát hành trái phiếu với số tiền 260.000.000 đô la để cải thiện công viên, khu giải trí, hồ bơi và không gian mở trên toàn thành phố, và việc đánh thuế đủ để trả tiền gốc và tiền lãi của trái phiếu."
+    }
+  },
+  "sources_searched": [
+    "https://communityimpact.com/austin/east-austin/government/2026/05/20/as-austin-officials-debate-2026-bond-election-city-staff-suggest-2-year-delay",
+    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+    "https://www.kut.org/text/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+    "https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries",
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+    "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+    "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+    "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+  ],
+  "generated_at": "2026-12-12T19:50:28+00:00"
+}

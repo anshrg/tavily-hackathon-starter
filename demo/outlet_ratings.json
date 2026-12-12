@@ -1,0 +1,17 @@
+{
+  "_checked_on": "2026-12-12",
+  "_policy": "One rater wherever possible (Media Bias/Fact Check, pages fetched and read 2026-12-12). AllSides only where MBFC has no page. Never inferred.",
+  "kut.org": {"outlet": "KUT", "rating": "Left-Center", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/kut-npr-austin-bias-and-credibility/"},
+  "statesman.com": {"outlet": "Austin American-Statesman", "rating": "Left-Center", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/austin-american-statesman/"},
+  "communityimpact.com": {"outlet": "Community Impact", "rating": "Least Biased", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/community-impact/"},
+  "austinmonitor.com": {"outlet": "Austin Monitor", "rating": "Left-Center", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/austin-monitor-bias/"},
+  "texastribune.org": {"outlet": "The Texas Tribune", "rating": "Left-Center", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/texas-tribune/"},
+  "kxan.com": {"outlet": "KXAN", "rating": "Least Biased", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/kxan-austin-news-bias/"},
+  "kvue.com": {"outlet": "KVUE", "rating": "Least Biased", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/kvue-austin-news-bias/"},
+  "fox7austin.com": {"outlet": "FOX 7 Austin", "rating": "Least Biased", "rater": "Media Bias/Fact Check", "url": "https://mediabiasfactcheck.com/ktbc-fox-7-austin-bias/"},
+  "austinchronicle.com": {"outlet": "The Austin Chronicle", "rating": "Left", "rater": "AllSides", "url": "https://www.allsides.com/news-source/austin-chronicle-media-bias"},
+  "houstonchronicle.com": {"outlet": "Houston Chronicle", "rating": "Center", "rater": "AllSides", "url": "https://www.allsides.com/news-source/houston-chronicle-media-bias"},
+  "axios.com": {"outlet": "Axios", "rating": "Lean Left", "rater": "AllSides", "url": "https://www.allsides.com/news-source/axios-media-bias"},
+  "thedailytexan.com": {"outlet": "The Daily Texan", "rating": "not rated"},
+  "austin.culturemap.com": {"outlet": "CultureMap Austin", "rating": "not rated"}
+}
