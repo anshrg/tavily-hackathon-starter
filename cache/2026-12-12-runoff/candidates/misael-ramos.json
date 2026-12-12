@@ -1,0 +1,131 @@
+{
+  "id": "misael-ramos",
+  "name": "Misael Ramos",
+  "race_id": "council-d1",
+  "website": null,
+  "background": {
+    "status": "found",
+    "text": "Ramos is a candidate in the Austin City Council District 1 runoff. He points to seven years on the board of the Blackland Community Development Corporation, about three of them as chair, as housing experience.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/news/article/austin-district-1-70-vote-runoff-22521294.php",
+        "title": "Austin District 1 runoff: Goodwin and Ramos separated by 70 votes",
+        "quote": "Ramos pointed to his seven years serving on the board of the Blackland Community Development Corporation, including about three years as chair"
+      }
+    ]
+  },
+  "stances": [
+    {
+      "issue": "housing",
+      "position": {
+        "status": "found",
+        "text": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says he will advocate for an equity overlay amendment in HOME, forgivable loans for ADUs, and social housing tools.",
+        "citations": [
+          {
+            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
+            "quote": "Be intentional about building deeply affordable housing, and make it cheaper for affordable housing developers to develop in our city."
+          },
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "This will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing that stabilizes costs for all residents."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "homelessness",
+      "position": {
+        "status": "found",
+        "text": "Ramos says the city must fully invest in social services under Austin Public Health as preventative measures to keep community members from falling into homelessness.",
+        "citations": [
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "we must fully invest in the network of social services under Austin Public Health, from vaccines to nutrition, that act as preventative measures to keep members of our community from falling into homelessness, illness, or violent criminal activity."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "transit",
+      "position": {
+        "status": "found",
+        "text": "Ramos says he supports Project Connect and wants District 1 to be part of planning for rapid transit. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect.",
+        "citations": [
+          {
+            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
+            "quote": "Yeah, I support Project Connect."
+          },
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "I will advocate for greater transit equity, including better east-west bus connections and more anti-displacement dollars in future phases of Project Connect."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "public_safety",
+      "position": {
+        "status": "found",
+        "text": "Ramos's campaign materials say he has long advocated for police accountability and public safety strategies informed by community, and that he will continue supporting these policies if elected.",
+        "citations": [
+          {
+            "url": "https://ballotpedia.org/Misael_Ramos",
+            "title": "Misael Ramos",
+            "quote": "As a community organizer, Misael has long advocated for police accountability and public safety strategies informed by community."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "affordability",
+      "position": {
+        "status": "found",
+        "text": "Ramos says he wants to bring down costs for working families. His campaign says Austin should spend less on private consultants and contracts and more on public resources and services.",
+        "citations": [
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "We need to bring down costs for working families and restore their voices to City Hall."
+          },
+          {
+            "url": "https://ballotpedia.org/Misael_Ramos",
+            "title": "Misael Ramos",
+            "quote": "Austin needs to spend less on private consultants & bloated contracts, and more on public resources and services."
+          }
+        ]
+      }
+    }
+  ],
+  "endorsements": {
+    "status": "found",
+    "text": "Ramos has been endorsed by the national and Austin chapters of the Democratic Socialists of America, along with several progressive activists. The Austin Chronicle endorsed him in the runoff.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/news/article/austin-district-1-70-vote-runoff-22521294.php",
+        "title": "Austin District 1 runoff: Goodwin and Ramos separated by 70 votes",
+        "quote": "Ramos has drawn support from the left, including endorsements from the national and Austin chapters of the Democratic Socialists of America, along with several progressive activists."
+      },
+      {
+        "url": "https://www.austinchronicle.com/news/chronicle-endorsements-for-the-december-12-runoff-election",
+        "title": "Chronicle Endorsements for the December 12 Runoff Election • The Austin Chronicle",
+        "quote": "Council, District 1: Misael Ramos"
+      }
+    ]
+  },
+  "sources_searched": [
+    "\"Misael Ramos\" Austin Austin City Council, District 1 candidate background biography",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 endorsements endorsed by",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 housing zoning land development code position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 homelessness position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 public safety police position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 taxes budget affordability position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 campaign website"
+  ],
+  "generated_at": "2026-12-12T19:16:07+00:00"
+}

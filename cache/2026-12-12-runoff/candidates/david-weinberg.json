@@ -1,0 +1,126 @@
+{
+  "id": "david-weinberg",
+  "name": "David Weinberg",
+  "race_id": "council-d5",
+  "website": null,
+  "background": {
+    "status": "found",
+    "text": "Weinberg is 48 and has lived in District 5 for 17 years. According to his LinkedIn page, he was executive director of the Texas League of Conservation Voters for six years and has worked as a political and public affairs consultant for more than a decade.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-11-30/dogs-head-affordability-define-austin-district-5-runoff-between-ryan-alter-and-david-weinberg",
+        "title": "Austin City Council District 5 runoff election 2026 | KUT Radio, Austin's NPR Station",
+        "quote": "Weinberg,48, has lived in District 5 for 17 years."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-11-30/dogs-head-affordability-define-austin-district-5-runoff-between-ryan-alter-and-david-weinberg",
+        "title": "Austin City Council District 5 runoff election 2026 | KUT Radio, Austin's NPR Station",
+        "quote": "He was the executive director of the Texas League of Conservation Voters for six years and has worked as a political and public affairs consultant for more than a decade"
+      }
+    ]
+  },
+  "stances": [
+    {
+      "issue": "housing",
+      "position": {
+        "status": "found",
+        "text": "Weinberg describes the city's work on affordable housing and development as \"a mixed bag.\" He says the city needs to do more to provide affordable housing for working families while preserving neighborhood character.",
+        "citations": [
+          {
+            "url": "https://communityimpact.com/southwest-austin-dripping-springs/election/meet-the-austin-city-council-district-5-runoff-candidates",
+            "title": "Meet the candidates running for Austin City Council District 5 | Southwest Austin - Dripping Springs | Community Impact",
+            "quote": "A mixed bag. We need to do more to provide true affordable housing for working families while preserving the character of neighborhoods."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "homelessness",
+      "position": {
+        "status": "found",
+        "text": "Weinberg says important work is being done to move people out of homelessness but more is needed. He says placing homeless resource centers in one Council district has been a failure and that services should be distributed across the city.",
+        "citations": [
+          {
+            "url": "https://communityimpact.com/southwest-austin-dripping-springs/election/meet-the-austin-city-council-district-5-runoff-candidates",
+            "title": "Meet the candidates running for Austin City Council District 5 | Southwest Austin - Dripping Springs | Community Impact",
+            "quote": "Strategies such as placing homeless resource centers in one Council district has been a failure. Services need to be distributed across the city."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "transit",
+      "position": {
+        "status": "found",
+        "text": "Weinberg says he would work to expand and improve bus service and safety, expand microtransit options, and address traffic flow and signal problems in the district.",
+        "citations": [
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "For transportation I would work to expand and improve bus service and safety, expand microtransit options, and work on traffic problems in the district involving traffic flow and signals."
+          }
+        ]
+      }
+    },
+    {
+      "issue": "public_safety",
+      "position": {
+        "status": "found",
+        "text": "Weinberg says he would seek a better and more engaged community relationship with APD, pursue different models of addressing homelessness, and possibly bring back park police for Zilker Park and other green spaces.",
+        "citations": [
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "On public safety I would seek to have a better and more engaged community relationship with APD"
+          }
+        ]
+      }
+    },
+    {
+      "issue": "affordability",
+      "position": {
+        "status": "found",
+        "text": "Weinberg says he would ease the burden of property taxes, seek more state funding, and make city government more efficient. He says trust must be restored before any future tax increases are proposed and calls for an audit of city spending.",
+        "citations": [
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "ease the burden of property taxes and seek more state funding"
+          },
+          {
+            "url": "https://communityimpact.com/southwest-austin-dripping-springs/election/meet-the-austin-city-council-district-5-runoff-candidates",
+            "title": "Meet the candidates running for Austin City Council District 5 | Southwest Austin - Dripping Springs | Community Impact",
+            "quote": "This needs to be restored before any future tax increases are proposed. We need a real audit of city spending and find ways to do more with less."
+          }
+        ]
+      }
+    }
+  ],
+  "endorsements": {
+    "status": "found",
+    "text": "Liz Brink, who finished third in the general election, endorsed Weinberg. The Statesman reports his other endorsements include the League of Independent Voters of Texas, Austin Environmental Democrats, Zilker Neighborhood Association, Forward Party Texas and Asian American Political Action Committee.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Austin City Council runoffs: Who has endorsed whom?",
+        "quote": "Liz Brink, a union electrician who finished third with 16.02%, endorsed Weinberg this week."
+      },
+      {
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Austin City Council runoffs: Who has endorsed whom?",
+        "quote": "Weinberg’s other endorsements include the League of Independent Voters of Texas, Austin Environmental Democrats, Zilker Neighborhood Association, Forward Party Texas and Asian American Political Action Committee, his social media shows."
+      }
+    ]
+  },
+  "sources_searched": [
+    "\"David Weinberg\" Austin Austin City Council, District 5 candidate background biography",
+    "\"David Weinberg\" Austin Austin City Council, District 5 endorsements endorsed by",
+    "\"David Weinberg\" Austin Austin City Council, District 5 housing zoning land development code position",
+    "\"David Weinberg\" Austin Austin City Council, District 5 homelessness position",
+    "\"David Weinberg\" Austin Austin City Council, District 5 transit Project Connect light rail position",
+    "\"David Weinberg\" Austin Austin City Council, District 5 public safety police position",
+    "\"David Weinberg\" Austin Austin City Council, District 5 taxes budget affordability position",
+    "\"David Weinberg\" Austin Austin City Council, District 5 campaign website"
+  ],
+  "generated_at": "2026-12-12T19:18:40+00:00"
+}
