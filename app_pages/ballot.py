@@ -1,6 +1,10 @@
 """Ballot page (owner: C). Reads only from cache/ via pipeline.schema. Entry point: app.py"""
 
+import base64
+import json
 from datetime import date
+from html import escape
+from pathlib import Path
 from urllib.parse import urlparse
 
 import streamlit as st
@@ -17,11 +21,26 @@ try:  # address -> council district (optional; the district dropdown works witho
 except ImportError:
     council_district = None
 
+ROOT = Path(__file__).resolve().parent.parent
 NOT_FOUND = f":gray-badge[{ui('not_found')}]"
 
 st.title(ui("ballot_title"))
 st.markdown(ui("ballot_tagline"))
 st.page_link("app_pages/decoded.py", label=ui("personalize_cta"), icon=":material/person_pin:")  # owner: Z
+
+
+# Candidate cards: round photos, clear names; scoped to race containers (.st-key-race_*).
+st.html("""<style>
+.cand-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.25rem; }
+.cand-head img, .cand-head .initials { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex: none;
+  box-shadow: 0 0 0 3px rgba(224, 112, 58, 0.55); }
+.cand-head .initials { display: grid; place-items: center; background: rgba(224, 112, 58, 0.18);
+  font-family: "Fraunces", serif; font-size: 1.8rem; font-weight: 600; }
+.cand-name { font-family: "Fraunces", serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
+.cand-site a { font-size: 0.9rem; color: #F0956A; text-decoration: none; }
+[class*="st-key-race_"] [data-testid="stTab"] p { font-size: 0.95rem; }
+[class*="st-key-race_"] [data-testid="stTabs"] { margin-top: -0.5rem; }
+</style>""")
 
 
 # ---------- small rendering helpers ----------
@@ -31,16 +50,12 @@ def domain(url: str) -> str:
 
 
 def sources(ct: CitedText) -> None:
-    """Compact source links under a claim, with the verbatim supporting quotes in a popover."""
+    """One small 'Sources' button under a claim; the links and verbatim quotes open in a popover."""
     if not ct.citations:
         return
-    first: dict[str, str] = {}  # one entry per site; every quote is still listed in the popover
-    for c in ct.citations:
-        first.setdefault(domain(c.url), c.url)
-    links = " · ".join(f"{kind_badge(u)} [{d}]({u})" for d, u in first.items())
-    left, right = st.columns([4, 1])
-    left.caption(f"{ui('sources')}: {links}")
-    with right.popover(ui("quotes"), icon=":material/format_quote:", width="stretch"):
+    sites = list(dict.fromkeys(domain(c.url) for c in ct.citations))
+    more = f" +{len(sites) - 2}" if len(sites) > 2 else ""
+    with st.popover(f"{ui('sources')}: {', '.join(sites[:2])}{more}", icon=":material/format_quote:", type="tertiary"):
         for c in ct.citations:
             st.markdown(f"> {md(c.quote)}")
             st.caption(f"{kind_badge(c.url)} [{md(c.title or domain(c.url))}]({c.url})")
@@ -99,49 +114,80 @@ def pick_races(races: list[Race]) -> list[Race]:
     return mine
 
 
+PHOTOS = json.loads((ROOT / "data" / "candidate_photos.json").read_text(encoding="utf-8"))
+
+
+def photo_uri(cid: str) -> str | None:
+    entry = PHOTOS.get(cid)
+    path = ROOT / "static" / entry["file"] if entry else None
+    return "data:image/jpeg;base64," + base64.b64encode(path.read_bytes()).decode() if path and path.exists() else None
+
+
+def initials(name: str) -> str:
+    parts = [w for w in name.replace(".", "").split() if len(w) > 1]
+    return (parts[0][0] + parts[-1][0]).upper() if parts else "?"
+
+
+def candidate_header(c, uri: str | None) -> None:
+    """Photo (or initials, if any candidate in the race lacks a photo) + name + campaign site."""
+    img = (f'<img src="{uri}" alt="{escape(c.name)}">' if uri
+           else f'<span class="initials">{escape(initials(c.name))}</span>')
+    site = (f'<a href="{escape(c.website)}" target="_blank">{escape(domain(c.website))}</a>' if c.website else "")
+    st.html(f'<div class="cand-head">{img}<div><div class="cand-name">{escape(c.name)}</div>'
+            f'<div class="cand-site">{site}</div></div></div>')
+
+
 def race_section(eid: str, race: Race) -> None:
-    with st.container(border=True):
+    with st.container(border=True, key=f"race_{race.id}"):
         _race_body(eid, race)
 
 
 def _race_body(eid: str, race: Race) -> None:
-    st.subheader(tr(race.office), icon=":material/account_balance:")
-    if race.source:
-        st.caption(f"{ui('ballot_source')}: [{race.source.title or domain(race.source.url)}]({race.source.url})")
+    st.subheader(tr(race.office), icon=":material/account_balance:", anchor=race.id)
     cands = [c for cid in race.candidate_ids if (c := load_candidate(eid, cid))]
+    if race.source:
+        st.caption(f"{len(cands) or len(race.candidate_names)} candidates, listed alphabetically · "
+                   f"{ui('ballot_source')}: [{race.source.title or domain(race.source.url)}]({race.source.url})")
     if not cands:
         if race.candidate_names:
             cols = st.columns(len(race.candidate_names))
             for col, name in zip(cols, race.candidate_names):
                 col.markdown(f"#### {name}")
-            st.caption("Candidates listed alphabetically by last name. Cited positions are being researched.")
+            st.caption("Cited positions are being researched.")
         else:
             st.info("No candidate records yet.")
         return
-    cols = st.columns(len(cands))
+    # Same treatment for everyone in a race: photos only if every candidate has one, else initials for all.
+    uris = {c.id: photo_uri(c.id) for c in cands}
+    if not all(uris.values()):
+        uris = dict.fromkeys(uris)
+
+    # 1. Who's running: photo, name, short background.
+    cols = st.columns(len(cands), gap="large")
     for col, c in zip(cols, cands):
         with col:
-            st.markdown(f"#### {c.name}")
-            if c.website:
-                st.caption(f"[:material/language: {ui('campaign_site')}]({c.website})")
+            candidate_header(c, uris[c.id])
             cited(c.background)
-    for issue in ISSUES:
-        st.markdown(f":orange-badge[{ui(issue)}]")
-        cols = st.columns(len(cands))
-        for col, c in zip(cols, cands):
-            pos = next(s.position for s in c.stances if s.issue == issue)
-            with col:
-                cited(pos)
-    st.markdown(f":orange-badge[{ui('endorsements')}]")
-    cols = st.columns(len(cands))
-    for col, c in zip(cols, cands):
-        with col:
-            cited(c.endorsements)
+
+    # 2. Where they stand: one topic at a time, side by side, in the same order for every race.
+    st.markdown(f"**:material/compare_arrows: Where they stand**")
+    topics = list(ISSUES) + ["endorsements"]
+    for tab, key in zip(st.tabs([ui(k) for k in topics]), topics):
+        with tab:
+            cols = st.columns(len(cands), gap="large")
+            for col, c in zip(cols, cands):
+                ct = c.endorsements if key == "endorsements" else next(s.position for s in c.stances if s.issue == key)
+                with col:
+                    st.markdown(f"**{c.name.split()[-1]}**")
+                    cited(ct)
+
     with st.expander(ui("how_researched"), icon=":material/travel_explore:"):
         for c in cands:
             st.markdown(f"**{c.name}** · generated {c.generated_at}")
             for s in c.sources_searched:
                 st.caption(f"[{s}]({s})" if s.startswith("http") else s)
+            if c.id in PHOTOS and uris[c.id]:
+                st.caption(f"Photo found with Tavily image search · published at [{domain(PHOTOS[c.id]['source'])}]({PHOTOS[c.id]['source']})")
 
 
 def proposition_section(eid: str, pid: str) -> None:

@@ -1,0 +1,9 @@
+{
+  "_note": "Candidate headshots found with Tavily search (include_images) on 2026-12-12, saved to static/candidates/<id>.jpg (square crop only; Neha Shah's is cropped out of a campaign graphic to drop the slogan). 'source' is where the image was published.",
+  "amber-k-goodwin": {"file": "candidates/amber-k-goodwin.jpg", "source": "https://ballotpedia.org/Amber_Goodwin"},
+  "david-weinberg": {"file": "candidates/david-weinberg.jpg", "source": "https://ballotpedia.org/David_Weinberg"},
+  "jose-velasquez": {"file": "candidates/jose-velasquez.jpg", "source": "https://ballotready.org"},
+  "misael-ramos": {"file": "candidates/misael-ramos.jpg", "source": "https://ballotpedia.org/Misael_Ramos"},
+  "neha-shah": {"file": "candidates/neha-shah.jpg", "source": "https://secure.actblue.com"},
+  "ryan-alter": {"file": "candidates/ryan-alter.jpg", "source": "https://www.austintexas.gov/department/city-council/district-5"}
+}
