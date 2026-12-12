@@ -11,6 +11,10 @@
         "amber-k-goodwin",
         "misael-ramos"
       ],
+      "candidate_names": [
+        "Amber K. Goodwin",
+        "Misael Ramos"
+      ],
       "source": {
         "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",
         "title": "City of Austin Notice of Runoff Election (Ordinance 20261117-004)",
@@ -24,6 +28,10 @@
         "neha-shah",
         "jose-velasquez"
       ],
+      "candidate_names": [
+        "Neha Shah",
+        "José Velásquez"
+      ],
       "source": {
         "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",
         "title": "City of Austin Notice of Runoff Election (Ordinance 20261117-004)",
@@ -36,6 +44,10 @@
       "candidate_ids": [
         "ryan-alter",
         "david-weinberg"
+      ],
+      "candidate_names": [
+        "Ryan Alter",
+        "David Weinberg"
       ],
       "source": {
         "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",

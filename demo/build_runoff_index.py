@@ -29,6 +29,7 @@ def main() -> None:
         races=[
             Race(id=f"council-d{d}", office=f"Austin City Council, District {d}",
                  candidate_ids=[slug(n) for n in sorted(names, key=lambda n: n.split()[-1])],
+                 candidate_names=sorted(names, key=lambda n: n.split()[-1]),
                  source=NOTICE)
             for d, names in RACES.items()
         ],

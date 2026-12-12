@@ -74,6 +74,8 @@ class Race(BaseModel):
     id: str = Field(description="e.g. 'council-d7', 'mayor'")
     office: str = Field(description="e.g. 'Austin City Council, District 7'")
     candidate_ids: list[str]
+    candidate_names: list[str] = Field([], description="Display names, same order as candidate_ids "
+                                       "(so the UI can show the matchup before candidate records exist)")
     source: Citation | None = None
 
 
