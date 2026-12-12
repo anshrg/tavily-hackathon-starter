@@ -45,13 +45,13 @@ def poll_countdown(election_date: str, hours: str) -> None:
     opens, closes = (datetime.combine(now.date(), t, AUSTIN) for t in times)
     close_label = closes.strftime("%I:%M %p").lstrip("0").replace(":00", "")
     if now < opens:
-        st.markdown(f"### :material/schedule: Polls open in {until(opens - now)}")
+        st.markdown(f"### :material/schedule: {ui('polls_open_in', d=until(opens - now))}")
     elif now < closes:
-        st.markdown(f"### :material/timer: Polls close in {until(closes - now)}")
-        st.caption(f"In line by {close_label}? Stay in line: you can still vote.")
+        st.markdown(f"### :material/timer: {ui('polls_close_in', d=until(closes - now))}")
+        st.caption(ui("in_line", t=close_label))
     else:
-        st.markdown("### :material/schedule: Polls are closed")
-        st.caption(f"If you were in line by {close_label}, stay in line: you can still vote.")
+        st.markdown(f"### :material/schedule: {ui('polls_closed')}")
+        st.caption(ui("in_line_closed", t=close_label))
 
 # Background photo on the hero card, embedded as a data URI so it needs no static-file serving.
 # CSS is scoped to this container's key (.st-key-hero).

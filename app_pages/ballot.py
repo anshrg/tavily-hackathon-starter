@@ -174,8 +174,19 @@ def proposition_section(eid: str, pid: str) -> None:
 elections = [e for e in list_elections() if e != "sample"] or list_elections()
 names = {e: load_election(e).name for e in elections}
 default = next((i for i, e in enumerate(elections) if e >= date.today().isoformat()), 0)
-eid = st.selectbox(ui("election"), elections, index=default, format_func=names.get)
+if st.session_state.get("ballot_eid") not in elections:
+    st.session_state["ballot_eid"] = elections[default]
+eid = st.selectbox(ui("election"), elections, format_func=names.get, key="ballot_eid")
 election = load_election(eid)
+# Today's runoff has no propositions; point to the most recent election that does (owner: Z).
+with_props = [e for e in elections if load_election(e).proposition_ids]
+if not election.proposition_ids and with_props:
+    other = with_props[-1]
+    hint, go_btn = st.columns([3, 1], vertical_alignment="center")
+    hint.info(ui("props_elsewhere", n=len(load_election(other).proposition_ids), name=names[other]),
+              icon=":material/gavel:")
+    go_btn.button(ui("show_props"), icon=":material/arrow_forward:", type="primary", width="stretch",
+                  on_click=lambda: st.session_state.update(ballot_eid=other))
 st.caption(f":material/calendar_month: {election.date} · {ui('official_info')}: "
            f"[{domain(election.official_url)}]({election.official_url})")
 voting_box(election)

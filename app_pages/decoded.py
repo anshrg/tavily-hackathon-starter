@@ -353,6 +353,9 @@ SUM_T = {
     "n_props": {"en": "{n} of {total} propositions touch your topics", "es": "{n} de {total} propuestas tocan sus temas",
                 "zh": "{total}项提案中有{n}项与您的话题相关", "ar": "{n} من {total} مقترحات تتعلق بمواضيعك",
                 "vi": "{n} trên {total} dự luật liên quan chủ đề của bạn"},
+    "jump": {"en": "Jump to", "es": "Ir a", "zh": "跳转到", "ar": "انتقل إلى", "vi": "Đi tới"},
+    "live_turnout_link": {"en": "Live turnout", "es": "Participación en vivo", "zh": "实时投票率", "ar": "المشاركة مباشرة",
+                          "vi": "Tỷ lệ đi bầu trực tiếp"},
     "cost_line": {"en": "Est. max yearly cost of each bond for your home", "es": "Costo anual máx. estimado de cada bono para su vivienda",
                   "zh": "每项债券对您房屋的估计最高年费用", "ar": "أقصى تكلفة سنوية تقديرية لكل سند على منزلك",
                   "vi": "Chi phí tối đa mỗi năm của từng trái phiếu cho nhà bạn"},
@@ -398,6 +401,8 @@ with st.container(border=True):
             if costs:
                 st.markdown(f":material/payments: **{t('cost_line', lang)}:** "
                             + " · ".join(f"[{short(pr.title)}](#decoded-{pid}) **${c:,.2f}**" for pid, pr, c in costs))
+    st.caption(f":material/south: {t('jump', lang)}: [{t('your_race', lang)}](#your-race) · "
+               f"[{t('props_for_you', lang)}](#props-for-you) · [{t('live_turnout_link', lang)}](#live-turnout)")
 
 # ---------- today's runoff ----------
 
@@ -495,6 +500,7 @@ def turnout_panel(reid: str, date: str) -> None:
     data, is_live = _turnout(reid, date)
     if not data or not data.get("registered"):
         return
+    st.html('<div id="live-turnout"></div>')
     total, reg = data["total"], data["registered"]
     pct = 100 * total / reg
     with st.container(border=True):
@@ -549,7 +555,7 @@ def turnout_panel(reid: str, date: str) -> None:
 
 def render_runoff(reid: str) -> None:
     rel = load_election(reid)
-    st.subheader(t("your_race", lang), icon=":material/how_to_vote:")
+    st.subheader(t("your_race", lang), icon=":material/how_to_vote:", anchor="your-race")
     if not my_district:
         st.info(t("pick_district", lang), icon=":material/home_pin:")
         return
@@ -653,7 +659,7 @@ for reid in runoff_eids[-1:]:
     turnout_panel(reid, load_election(reid).date)
 
 st.space("small")
-st.subheader(t("props_for_you", lang), icon=":material/gavel:")
+st.subheader(t("props_for_you", lang), icon=":material/gavel:", anchor="props-for-you")
 st.caption(t("props_for_you_note", lang))
 if True:
     props = [(p, load_extras(eid, pid)) for pid in (election.proposition_ids if election else [])

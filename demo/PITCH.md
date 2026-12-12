@@ -1,4 +1,4 @@
-# Pitch + live demo: the "Decoded" page (owner: Z)
+# Pitch + live demo: language, "Decoded, for you" and live turnout (owner: Z)
 
 Adds to `demo/DEMO.md`. Every number below has a source; say them exactly as written.
 
@@ -25,37 +25,39 @@ Sources, if a judge asks:
 | Travis County ballots are "furnished to voters in English and Spanish" | [Travis County election order](https://votetravis.gov/wp-content/uploads/Order-Regarding-Constitutional-Amendment-Election.pdf) |
 | ~30% of Austinites speak a language other than English at home | Census QuickFacts (29.8%, ACS 2019-23). **Check live before quoting.** |
 
-## Live turnout (15 s, on the "Today's runoff" tab: open with this)
+## Demo flow (90 s)
 
-Point at the **LIVE** badge: "This is Travis County's own turnout feed, refreshing every two minutes."
-Read the big number, then the dots: "Out of every 100 registered voters, about 5 have voted. **About
-1 in 21 people is deciding these seats for everyone.**" Hover the hour-by-hour chart: "and here's
-today, hour by hour." Source: Travis County Elections' unofficial turnout widget
-(updates.electionlink.net/widgets/travistx/2026-12-12/). It covers the whole county runoff, including
-Pflugerville and Manor, so don't call it "Austin-only". If the county site is down, the panel shows the
-last saved snapshot and says so.
+1. **Language, any page (10 s).** Top right of every page: click **Español**, then **العربية**. The
+   whole app switches, including the ballot wording, YES/NO, and every candidate position, and Arabic
+   goes right-to-left. "Spanish, Chinese, Arabic, Vietnamese: the City's own top-priority languages.
+   The county prints two." Switch back to English.
+2. **Your ballot (10 s).** It opens on today's runoff. Point at the blue box: "Looking for the
+   propositions?" and click **Show the propositions**. Open Prop C: read the official wording (one
+   101-word sentence), then the plain-English column next to it.
+3. **Decoded, for you (40 s).** Fill in "About you" live, one click at a time, and point at the
+   summary card right under it each time:
+   - **District 5** → "On your ballot today: Alter vs. Weinberg."
+   - **I own** ($450,000) → "Prop A costs this home up to **$36.63 a year**, Prop B **$4.95**." That's the
+     City's own per-$100,000 figure, scaled, with the source linked.
+   - **Taxes** → "3 of 10 propositions touch your topic." Scroll down: the race now shows only each
+     candidate's taxes position. "Tell it what you care about; it never tells you how to vote."
+   - **"Stays on this page and is never saved."**
+4. **What leaders are saying + In the news (15 s).** Still in District 5: four on-record backers per
+   candidate, each with the quote, then real headlines with each outlet's MBFC/AllSides rating. "A
+   count of statements, not a poll. We show you the lean; we don't pick a side." On Prop I (the audit
+   measure) both sides are on record; on Props A and B the Mayor shows as *mixed*, because a vote to put
+   something on the ballot doesn't count as a position.
+5. **Tweet card (5 s).** Read Prop A's out loud. It gets the laugh *and* says what the measure does. "The
+   joke is only ever about the wording, never about the measure."
+6. **Live turnout (15 s, end on this).** Click **Live turnout** in the jump links. Point at the **LIVE**
+   badge: "Travis County's own turnout feed, refreshing every two minutes." Read the big number, then the
+   dots: "Out of every 100 registered voters, about 5 have voted. **About 1 in 21 people is deciding
+   these seats for everyone.** Polls close at 7."
 
-## Decoded page, live (60 s): `Decoded` tab in the top nav
-
-1. **"Why this is hard" box.** "We measured it: the official wording reads at **grade 20**. That's
-   past a college degree. Our plain English reads at **grade 10**. The longest single sentence on
-   the ballot is **101 words**."
-2. **Tweet card on Prop B.** Read it out loud. It gets the laugh *and* says what the measure does. "If
-   the ballot were written like a post, people would read it. The joke is only ever about the
-   wording, never about the measure."
-3. **Click Español, then العربية.** The whole page flips, including the ballot wording and YES/NO,
-   and Arabic goes right-to-left. "Spanish, Chinese, Arabic, Vietnamese: the City's own top-priority
-   languages. The county prints two."
-4. **Toggle Personalize → pick "Parks, libraries".** Matching measures jump to the top with *why* they
-   matter to you. "Tell it what you care about; it never tells you how to vote."
-5. **Scroll to "What leaders are saying"** on **Prop I** (the audit measure, the most contested): Save
-   Austin Now and Bill Aleshire for it; Council Member Fuentes, Greg Casar, Mayor Watson and the
-   "Don't DOGE Our Austin" campaign against, each with their actual quote. "That's a count of on-record
-   statements, both sides, not a poll. And a vote to put something on the ballot doesn't count as a
-   position: on Props A and B the Mayor shows as *mixed*, because he praised the projects but
-   questioned the timing."
-6. **"In the news":** real headlines, a framing label, and each outlet's rating from Media Bias/Fact Check,
-   linked. "We show you the lean; we don't pick a side."
+Turnout notes: it's Travis County Elections' unofficial widget
+(updates.electionlink.net/widgets/travistx/2026-12-12/), read directly by our code, not by Tavily or
+Claude. It covers the whole county runoff, including Pflugerville and Manor, so don't call it
+"Austin-only". If the county site is down, the panel shows the last saved snapshot and says so.
 
 ## The live Claude + Tavily moment (10 s, required)
 
@@ -70,6 +72,15 @@ Full rebuild for one measure (about 70 s, too slow for stage, but good for Q&A):
 `uv run python -m demo.decoder_extras --only prop-b`
 
 ## Judge Q&A for this page
+
+- **"What is Tavily actually doing?"** Finding and reading the sources: the City's fiscal notes (where the
+  $8.14 per $100,000 comes from), ordinances, candidate questionnaires, campaign sites and local news,
+  76+ pages so far. It returns each page's full text, which is what lets our code check every quote word
+  for word. Open "How we decoded this" on any item to see every search, page and quote check.
+- **"Is the turnout from Tavily?"** No: it's the county's official live feed, read directly. Tavily and
+  Claude do the decoding; the feed shows how few people are deciding today.
+- **"What happens to my address?"** It goes to the U.S. Census geocoder to get map coordinates, which we
+  match against the City's council district map. We don't store it anywhere (only in memory, for the session).
 
 - **"Is the humor neutral?"** The prompt allows jokes only about the *wording*. Facts come only from the
   already-verified record. No hints about which vote is better, no results.
