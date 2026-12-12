@@ -37,7 +37,8 @@ little coverage and many people don't know they have one. And the ballot itself 
 **1:30 – How it works, and why you can trust it (25s)**
 - "Tavily searches official City and County sites and local news, and reads the full pages.
   Claude explains them using only those pages and has to quote them. Then our code checks every
-  quote against the page we fetched and drops anything that doesn't match."
+  quote against the page we fetched and drops anything that doesn't match. Finally, a second Claude
+  pass acts as a fact-checker and removes any sentence its own quotes don't back up."
 - (Optional, if there's time) run `uv run python -m pipeline.propositions --only prop-b` live:
   the terminal shows the sources it searches, and in about 30 seconds the field counts come back.
 
@@ -57,7 +58,12 @@ little coverage and many people don't know they have one. And the ballot itself 
   the same output format. There is no field for scores or recommendations. Candidates are listed
   alphabetically. A claim without a source shows "not found".
 - **"What about hallucinations?"** Claude may only use the pages we fetched, and must quote them.
-  Code (not the model) then checks each quote against the page and throws out anything that doesn't match.
+  Code (not the model) then checks each quote against the page and throws out anything that doesn't match,
+  and a second fact-checking pass strips any sentence the quotes don't support. We also had an
+  independent agent audit all 10 propositions against the sources, and fixed what it found.
+- **"Why are some endorsements missing?"** We deliberately leave out newspaper editorial endorsements
+  and voter-guide picks. Their coverage is uneven, so including them would make some measures look
+  one-sided. Supporters and opponents list only organizations, campaigns and officials on record.
 - **"Why not just ask a chatbot?"** It doesn't know about today's runoff, it can't cite official documents, and
   nothing checks its quotes. Tavily gives live, official sources; the verification step makes the output trustworthy.
 - **"Does it scale beyond today?"** Yes: one command per election (`--election-id … --name … --date …`),

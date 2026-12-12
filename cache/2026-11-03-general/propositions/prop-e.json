@@ -1,43 +1,53 @@
 {
   "id": "prop-e",
   "election_id": "2026-11-03-general",
-  "title": "Proposition E: Council rules and order of business set without ordinance",
+  "title": "Proposition E: How City Council sets its rules and order of business",
   "official_text": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?",
   "plain_english": {
     "status": "found",
-    "text": "The city charter is Austin's basic rulebook. Right now it says the City Council must set its meeting rules and order of business through an ordinance, which is a formal city law. These rules cover things like how items get on the agenda and how long the public can speak. Proposition E would remove that requirement, giving the council more freedom to change those rules. According to unofficial results, voters rejected Proposition E.",
+    "text": "Austin's City Charter is like the city's constitution. Right now, it requires the City Council to determine its rules and order of business by ordinance. Proposition E asks whether to delete that language from the Charter. Doing so would give the city more flexibility in changing things like public comment time and the meeting agenda.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda."
+        "quote": "The city charter is like its constitution."
       },
       {
-        "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
-        "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
-        "quote": "Voters did not approve Propositions D and E, which would’ve deleted language in the Charter providing that the City Council shall meet at least once each week and language requiring the Council to determine its rules and order of business by ordinance."
+        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "title": "Travis County Joint General and Special Elections November 3, 2026",
+        "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda."
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "The charter would no longer require the council to set its meeting rules by ordinance. The council could change its rules, such as public speaking time and agenda procedures, by a simple majority vote without the ordinance process.",
+    "text": "The Charter language requiring the City Council to determine its rules and order of business by ordinance is deleted. This gives the city more flexibility in changing things like public comment time and the meeting agenda.",
     "citations": [
       {
-        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
-        "title": "Austin has seven smaller charter amendments. Here's where we stand",
-        "quote": "Prop E would strike that requirement, allowing the council to change its rules through a simple majority vote without going through an ordinance process."
+        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "title": "Travis County Joint General and Special Elections November 3, 2026",
+        "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda."
       }
     ]
   },
   "no_means": {
     "status": "found",
-    "text": "The charter keeps requiring the council to set its meeting rules by ordinance. Under that process, an ordinance must be signed by the mayor, the mayor pro tem, or two council members, and it does not take effect until 10 days after it passes.",
+    "text": "The Charter stays the same. The City Council must keep determining its meeting rules by ordinance. Such ordinances must be signed by the mayor, mayor pro tem or two council members, and do not become effective until 10 days after they are passed.",
     "citations": [
       {
-        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
-        "title": "Austin has seven smaller charter amendments. Here's where we stand",
-        "quote": "The charter requires Austin to have such an ordinance."
+        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "title": "Travis County Joint General and Special Elections November 3, 2026",
+        "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
       },
       {
         "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
@@ -57,15 +67,9 @@
     "citations": []
   },
   "opponents": {
-    "status": "found",
-    "text": "The American-Statesman Editorial Board recommended voting against Proposition E.",
-    "citations": [
-      {
-        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
-        "title": "Austin has seven smaller charter amendments. Here's where we stand",
-        "quote": "Proposition E: Recommended AGAINST"
-      }
-    ]
+    "status": "not_found",
+    "text": null,
+    "citations": []
   },
-  "generated_at": "2026-12-12T18:53:19+00:00"
+  "generated_at": "2026-12-12T19:08:04+00:00"
 }

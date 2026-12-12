@@ -1,11 +1,11 @@
 {
   "id": "prop-i",
   "election_id": "2026-11-03-general",
-  "title": "Proposition I: Independent affordability and efficiency audit",
+  "title": "Proposition I: Independent affordability and efficiency review",
   "official_text": "Shall the City Charter be amended to require an Independent Affordability and Efficiency Initiative on a regular basis and before any tax rate increase election and requiring the independent contractor to identify annual and multi-year savings that exceed the cost of the contractor’s service?",
   "plain_english": {
     "status": "found",
-    "text": "Prop I was a citizen-petition change to the City Charter, which works like Austin's constitution. It would require the city to hire an outside company to audit its operations at least every five years and before any election to raise the tax rate. The company would have to find savings worth more than what the city pays it. Because it would be in the charter, only voters could change it later. Unofficial results show voters rejected it.",
+    "text": "Proposition I would amend Austin's city charter to require an independent affordability and efficiency initiative every five years and before any tax rate increase election. The company chosen to complete the audit must find cost-saving measures that exceed the price of the contract. Any changes would have to go before voters again.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -13,16 +13,31 @@
         "quote": "The prop would require the city to have an independent audit every five years."
       },
       {
-        "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
-        "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
-        "quote": "Unofficial election results show Proposition I has failed."
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "The company chosen to complete the audit must find cost-saving measures that exceed the price of the contract."
+      },
+      {
+        "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+        "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+        "quote": "If approved, Prop I would have amended the city charter to require an independent affordability and efficiency initiative every five years and before any tax rate increase election."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "Any changes would have to go before voters again."
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "The charter would require an outside audit at least every five years and before any tax rate increase election. The audit company would have to find yearly and multi-year savings larger than its own fee. These rules could only be changed by another public vote. The existing audit would not be automatically canceled.",
+    "text": "The city charter is changed to require an independent affordability and efficiency initiative every five years and before any tax rate increase election. The outside company must find cost-saving measures greater than the price of its contract. Any later changes would have to go before voters. The wording does not automatically force the current audit to be repealed.",
     "citations": [
+      {
+        "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+        "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+        "quote": "If approved, Prop I would have amended the city charter to require an independent affordability and efficiency initiative every five years and before any tax rate increase election."
+      },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
@@ -31,18 +46,28 @@
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "If passed, the language in Prop I would be locked into the city charter."
+        "quote": "Any changes would have to go before voters again."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "The proposal language does not automatically force the current audit to be repealed."
       }
     ]
   },
   "no_means": {
     "status": "found",
-    "text": "No audit requirement is added to the charter. The city keeps its current audit, done by an outside company called Public Works under a city ordinance. The City Council can change or end that ordinance on its own.",
+    "text": "The Austin City Council has already voted to conduct an independent, comprehensive efficiency review of all city departments, created by a council ordinance. An ordinance can be adjusted more easily by City Council members than a charter rule.",
     "citations": [
       {
-        "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "KUT Radio, Austin's NPR Station",
-        "quote": "already has an outside company called Public Works that audits the city’s departments to find cost-saving measures."
+        "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+        "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+        "quote": "Last August, the Austin City Council voted to conduct an independent, comprehensive efficiency review of all city departments."
+      },
+      {
+        "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+        "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+        "quote": "That review was created as a result of an ordinance passed by the council."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -52,35 +77,34 @@
     ]
   },
   "fiscal_impact": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "supporters": {
     "status": "found",
-    "text": "The sources give no official dollar estimate of the cost. The measure requires the audit company to find savings greater than the cost of its contract. The city had already set aside money in its 2026-2027 budget to hire a firm for its own audit.",
+    "text": "The push to put the measure on the ballot was led by Save Austin Now, a political action committee co-founded by Matt Mackowiak. Bill Aleshire, an Austin lawyer and former Travis County judge, wrote the proposition. More than 21,000 registered voters in Austin signed a petition to put it on the ballot.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "The company chosen to complete the audit must find cost-saving measures that exceed the price of the contract."
-      }
-    ]
-  },
-  "supporters": {
-    "status": "found",
-    "text": "Save Austin Now, a political action committee co-founded by Matt Mackowiak, led the petition. Austin lawyer and former Travis County judge Bill Aleshire wrote the proposition. More than 21,000 voters signed the petition.",
-    "citations": [
-      {
-        "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
-        "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
-        "quote": "Its backers, the leaders of the political action committee Save Austin Now, conceded Tuesday night that it would not pass."
+        "quote": "The push to put Prop I before voters was led by [Save Austin Now](https://www.saveaustinnow.com/), a political action committee co-founded by Matt Mackowiak, the former Travis County Republican Party chair."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
         "quote": "If Prop I passes, Bill Aleshire, an Austin lawyer and former Travis County judge who authored the proposition, said it would replace the audit already being done by the city."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "More than 21,000 registered voters in Austin signed a petition to put the measure on the ballot."
       }
     ]
   },
   "opponents": {
     "status": "found",
-    "text": "Mayor Kirk Watson, City Council Members Vanessa Fuentes, Mike Siegel, Zo Qadri, Ryan Alter, José Velásquez and Chito Vela, and U.S. Rep. Greg Casar opposed it.",
+    "text": "Opponents include Mayor Kirk Watson, City Council Members Vanessa Fuentes, Mike Siegel, Zo Qadri, Ryan Alter, José Velásquez and Chito Vela, and U.S. Rep. Greg Casar.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
@@ -89,5 +113,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-12T18:54:37+00:00"
+  "generated_at": "2026-12-12T19:05:26+00:00"
 }

@@ -6,6 +6,8 @@ Pipeline, per election:
   3. explain   Claude turns the sources into the Proposition schema, quoting its sources verbatim.
   4. verify    every quote is checked against the page text we actually fetched; unverifiable
                citations are dropped, and a field left with no citation becomes "not_found".
+               The official ballot wording must appear in full, verbatim, in a fetched source.
+  5. check     a second Claude pass removes any claim its field's verified quotes don't support.
 
 Run:
     uv run python -m pipeline.propositions                      # all props, default election
@@ -75,6 +77,22 @@ class Field_(BaseModel):
     quotes: list[Quote]
 
 
+class SupportCheck(BaseModel):
+    plain_english: str | None
+    yes_means: str | None
+    no_means: str | None
+    fiscal_impact: str | None
+    supporters: str | None
+    opponents: str | None
+
+
+CHECK_SYSTEM = """You are a strict fact-checker. For each field you get a plain-English TEXT and the
+QUOTES that are its only evidence. Return the text with every claim the quotes do not directly
+support removed (numbers, names, dates and effects must match the quotes exactly). Keep the plain,
+neutral wording; do not add anything. If nothing remains, return null. Remove any mention of
+election results."""
+
+
 class PropDraft(BaseModel):
     official_text: str | None = Field(description="Ballot wording copied verbatim, or null if not in the sources")
     official_text_source_index: int | None
@@ -90,14 +108,22 @@ SYSTEM = """You explain local ballot propositions to ordinary Austin voters, str
 
 Rules:
 - Use ONLY the numbered SOURCES provided. Never use outside knowledge, never guess.
-- Every non-null field must be backed by 1-2 quotes copied EXACTLY (character for character) from a
+- Every non-null field must be backed by 1-4 quotes copied EXACTLY (character for character) from a
   source, with that source's index. Quotes are short: one sentence or clause.
+- Figures in tables: quote the row label, then " … ", then the figure, e.g.
+  "estimated interest for the debt obligations … $1,000,000".
+- Every number, dollar amount, name and specific fact in a field's text must appear in that field's
+  own quotes. If you cannot quote it, leave it out.
+- Describe the proposition as it appears on the ballot, in the present tense. Never mention election
+  results, vote counts, or whether it passed or failed.
 - If the sources do not say something, set text to null and quotes to [].
 - Plain English: short sentences, everyday words, about an 8th-grade reading level. No jargon
   without explanation. State money in dollars.
 - yes_means / no_means describe the concrete effect of each vote, not reasons to vote either way.
-- supporters / opponents: name the groups or officials on record, as the sources state them.
-  Do not characterize their motives.
+- supporters / opponents: name organizations, campaigns or officials on record, as the sources
+  state them. Do NOT include newspaper editorial-board endorsements or voter-guide picks (coverage
+  of those is uneven, which would make some propositions look one-sided). Do not characterize motives.
+- official_text: copy the complete ballot wording exactly as printed, start to finish, or null.
 - Never recommend a vote or say which side is better."""
 
 
@@ -106,7 +132,28 @@ Rules:
 def _norm(s: str) -> str:
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = re.sub(r"[*_`#>\[\]]", "", s)  # markdown noise
+    s = s.replace("|", " ")  # table cell borders
     return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def quote_in(quote: str, page: str, window: int = 1500) -> bool:
+    """True if the quote is on the page. A quote may join nearby pieces with '…' (table label … figure)."""
+    parts = [_norm(x) for x in re.split(r"…|\.\.\.", quote) if x.strip()]
+    if not parts or len(parts[0]) < 15:
+        return False
+    pos = page.find(parts[0])
+    while pos != -1:
+        end, ok = pos + len(parts[0]), True
+        for part in parts[1:]:
+            nxt = page.find(part, end)
+            if nxt == -1 or nxt - end > window:
+                ok = False
+                break
+            end = nxt + len(part)
+        if ok:
+            return True
+        pos = page.find(parts[0], pos + 1)
+    return False
 
 
 def search(tv: TavilyClient, query: str, domains: list[str], n: int) -> list[dict]:
@@ -115,10 +162,11 @@ def search(tv: TavilyClient, query: str, domains: list[str], n: int) -> list[dic
     return [x for x in r.get("results", []) if x.get("raw_content") or x.get("content")]
 
 
-def ask(client: anthropic.Anthropic, user: str, out: type[BaseModel]) -> BaseModel:
+def ask(client: anthropic.Anthropic, user: str, out: type[BaseModel], system: str = SYSTEM,
+        effort: str = "medium") -> BaseModel:
     resp = client.messages.parse(
-        model=MODEL, max_tokens=16000, system=SYSTEM,
-        output_config={"effort": "medium"},
+        model=MODEL, max_tokens=16000, system=system,
+        output_config={"effort": effort},
         messages=[{"role": "user", "content": user}], output_format=out,
     )
     if resp.stop_reason == "refusal":
@@ -159,23 +207,36 @@ def explain(client: anthropic.Anthropic, election: dict, p: PropListing, sources
     def verify(f: Field_) -> CitedText:
         cites = []
         for q in f.quotes:
-            if 0 <= q.source_index < len(sources) and len(q.quote) > 15 and _norm(q.quote) in normed[q.source_index]:
+            if 0 <= q.source_index < len(sources) and quote_in(q.quote, normed[q.source_index]):
                 s = sources[q.source_index]
                 cites.append(Citation(url=s["url"], title=s.get("title", ""), quote=q.quote))
         if f.text and cites:
             return CitedText(status="found", text=f.text, citations=cites)
         return CitedText()  # no verifiable source -> not_found, by design
 
+    names = ["plain_english", "yes_means", "no_means", "fiscal_impact", "supporters", "opponents"]
+    fields = {n: verify(getattr(d, n)) for n in names}
+
+    # Second pass: drop any claim in the text that its own verified quotes don't support.
+    found = {n: f for n, f in fields.items() if f.status == "found"}
+    if found:
+        listing = "\n\n".join(f"## {n}\nTEXT: {f.text}\nQUOTES:\n" + "\n".join(f"- {c.quote}" for c in f.citations)
+                              for n, f in found.items())
+        chk: SupportCheck = ask(client, listing + "\n\nFields not listed above: return null.",
+                                SupportCheck, system=CHECK_SYSTEM, effort="low")
+        for n, f in found.items():
+            new = getattr(chk, n)
+            fields[n] = CitedText(status="found", text=new, citations=f.citations) if new else CitedText()
+
     official = "Official ballot wording not found in sources."
     i = d.official_text_source_index
-    if d.official_text and i is not None and 0 <= i < len(sources) and _norm(d.official_text)[:200] in normed[i]:
+    if d.official_text and i is not None and 0 <= i < len(sources) and _norm(d.official_text) in normed[i]:
         official = d.official_text
 
     return Proposition(
         id=f"prop-{slug(p.letter)}", election_id=election["id"],
         title=f"Proposition {p.letter}: {p.title}", official_text=official,
-        plain_english=verify(d.plain_english), yes_means=verify(d.yes_means), no_means=verify(d.no_means),
-        fiscal_impact=verify(d.fiscal_impact), supporters=verify(d.supporters), opponents=verify(d.opponents),
+        **fields,
         generated_at=now(),
     )
 

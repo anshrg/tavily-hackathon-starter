@@ -1,43 +1,43 @@
 {
   "id": "prop-d",
   "election_id": "2026-11-03-general",
-  "title": "Proposition D: Remove weekly City Council meeting requirement",
+  "title": "Proposition D: Removing weekly City Council meeting requirement",
   "official_text": "Shall the City Charter be amended to delete language providing that the City Council shall meet at least once each week?",
   "plain_english": {
     "status": "found",
-    "text": "Austin's City Charter, which works like the city's constitution, says the City Council must meet at least once a week. In practice, the council meets about every other week and cancels the other scheduled meetings. Proposition D would remove the weekly meeting rule from the charter. Unofficial results after the November 3, 2026 election showed Proposition D failed.",
+    "text": "Proposition D would delete language in Austin's City Charter that says the City Council must meet at least once a week. Right now, the Council meets every other week and cancels the required meetings set for the other weeks.",
     "citations": [
+      {
+        "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+        "title": "The Texan Explains: City of Austin propositions on November ballot – The Daily Texan",
+        "quote": "Proposition D would delete language in the city charter that says the City Council must meet at least once a week."
+      },
       {
         "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
         "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
         "quote": "The City Council currently meets every other week and cancels the required meetings scheduled on other weeks."
-      },
-      {
-        "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
-        "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
-        "quote": "Unofficial results show Prop D, which would have removed a requirement for council to meet weekly, has failed."
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "A YES vote would delete the charter language that says the City Council must meet at least once each week.",
+    "text": "The charter language saying the City Council must meet at least once each week is deleted.",
     "citations": [
       {
-        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
-        "title": "Travis County Joint General and Special Elections November 3, 2026",
-        "quote": "Shall the City Charter be amended to delete language providing that the City Council shall meet at least once each week?"
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+        "quote": "Proposition D: Shall the City Charter be amended to delete language providing that the City Council shall meet at least once each week?"
       }
     ]
   },
   "no_means": {
     "status": "found",
-    "text": "A NO vote keeps the charter rule that the City Council must meet weekly. The council can still cancel meetings as needed.",
+    "text": "The charter keeps its language saying the City Council must meet at least once a week.",
     "citations": [
       {
-        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "Austin City Council is required by city charter to meet weekly, but council is allowed to cancel meetings as needed to allow administrative duties to take place in between meetings."
+        "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+        "title": "The Texan Explains: City of Austin propositions on November ballot – The Daily Texan",
+        "quote": "Proposition D would delete language in the city charter that says the City Council must meet at least once a week."
       }
     ]
   },
@@ -47,25 +47,14 @@
     "citations": []
   },
   "supporters": {
-    "status": "found",
-    "text": "Council Member Chito Vela spoke in favor. The Austin American-Statesman Editorial Board recommended a vote FOR.",
-    "citations": [
-      {
-        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "Council Member Chito Vela said the proposal would better reflect how the council has conducted business for years."
-      },
-      {
-        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
-        "title": "Austin has seven smaller charter amendments. Here's where we stand",
-        "quote": "Proposition D: Recommended FOR"
-      }
-    ]
+    "status": "not_found",
+    "text": null,
+    "citations": []
   },
   "opponents": {
     "status": "not_found",
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T18:53:03+00:00"
+  "generated_at": "2026-12-12T19:07:22+00:00"
 }

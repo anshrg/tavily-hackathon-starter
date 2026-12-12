@@ -5,28 +5,22 @@
   "official_text": "Shall the City Charter be amended to provide that initiative elections and petitioned charter amendment elections must be held on the next available November election date that occurs in an even-numbered year and that allows sufficient time to comply with other requirements of law?",
   "plain_english": {
     "status": "found",
-    "text": "Austin residents can sign petitions to put a proposed city law or a change to the City Charter (the city's constitution) on the ballot. Prop G would change when those votes happen. They would have to be held in November of an even-numbered year. Those are the years with presidential or midterm elections.",
+    "text": "Proposition G changes when Austin votes on measures that come from citizen petitions. Right now, these measures go on either the May or the November ballot, depending on when the petition is certified. Under Prop G, they would go only on a ballot in an even-numbered year. Those are the years with midterm and presidential elections. Elections in odd-numbered years can have lower turnout. Some petition measures would have to wait longer before voters decide on them.",
     "citations": [
       {
-        "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
-        "title": "The Texan Explains: City of Austin propositions on November ballot",
-        "quote": "Proposition G requires elections that come from citizen petitions to be held only on regular, even-numbered November election dates."
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "Currently, citizen-led proposals are voted on either during the May or November election, depending on when the petition has been certified."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
         "quote": "Prop G would require these proposals to be voted on during even-numbered years, which would coincide with midterm and presidential elections."
-      }
-    ]
-  },
-  "yes_means": {
-    "status": "found",
-    "text": "Measures put on the ballot by citizen petition would go to voters at the next November election in an even-numbered year that leaves enough time to meet other legal rules. Some of these measures would wait longer before voters decide on them.",
-    "citations": [
+      },
       {
-        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
-        "title": "Travis County Joint General and Special Elections November 3, 2026",
-        "quote": "Shall the City Charter be amended to provide that initiative elections and petitioned charter amendment elections must be held on the next available November election date that occurs in an even-numbered year and that allows sufficient time to comply with other requirements of law?"
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "Elections in odd-numbered years can have lower voter turnout."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -35,9 +29,25 @@
       }
     ]
   },
+  "yes_means": {
+    "status": "found",
+    "text": "The City Charter is changed so that elections on citizen-petition measures and petitioned charter amendments happen only on the next November election date in an even-numbered year. That date must also leave enough time to meet other legal requirements.",
+    "citations": [
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+        "quote": "Proposition G: Shall the City Charter be amended to provide that initiative elections and petitioned charter amendment elections must be held on the next available November election date that occurs in an even-numbered year and that allows sufficient time to comply with other requirements of law?"
+      },
+      {
+        "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+        "title": "The Texan Explains: City of Austin propositions on November ballot",
+        "quote": "Proposition G requires elections that come from citizen petitions to be held only on regular, even-numbered November election dates."
+      }
+    ]
+  },
   "no_means": {
     "status": "found",
-    "text": "The current rule stays. Measures put on the ballot by citizen petition would keep going to voters at the next available May or November election, based on when the petition is certified.",
+    "text": "Citizen-petition measures keep going on either the May or the November ballot, depending on when the petition is certified.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -61,5 +71,5 @@
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T18:53:53+00:00"
+  "generated_at": "2026-12-12T19:08:47+00:00"
 }

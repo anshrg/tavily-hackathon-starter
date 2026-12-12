@@ -1,66 +1,107 @@
 {
   "id": "prop-a",
   "election_id": "2026-11-03-general",
-  "title": "Proposition A: Parks and recreation bond ($260 million)",
+  "title": "Proposition A: Parks, recreation, aquatics and open space bond",
   "official_text": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
   "plain_english": {
     "status": "found",
-    "text": "Proposition A asks whether the City of Austin may borrow up to $260 million by selling bonds. A bond is a loan the city pays back over time with interest. The money would go to parks, recreation centers, pools, trails, and open space. Named projects include the Gus Garcia Recreation Center, Doris Miller Auditorium, Zilker Metro Park, and Garrison Municipal Pool. Some money would also buy new parkland, with priority for areas that lack parks. The city would raise property taxes to repay the loan.",
+    "text": "Proposition A asks whether the City of Austin may borrow up to $260,000,000 by selling general obligation bonds. The city repays this kind of bond with property taxes. Named projects include work at four city pools: Garrison, Big Stacy, Walnut Creek and Civitan. Some money would also go to buying new parkland, with priority for infill parks in park-deficient areas, plus greenbelts and greenways for increased trail connectivity.",
     "citations": [
       {
-        "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
-        "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
-        "quote": "Proposition A is a tax increase to raise $260 million for park buildings and facilities, parkland improvements, park infrastructure, public pools and trail connectivity."
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "general obligation bonds of the City in the aggregate principal amount of not more than $260,000,000"
+      },
+      {
+        "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+        "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+        "quote": "General obligation bonds let the city borrow money for major, long-term infrastructure projects and repay the debt through property taxes."
+      },
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "(iv) aquatic improvements at Garrison Municipal Pool, Big Stacy Neighborhood Pool, Walnut Creek Municipal Pool, and Civitan Neighborhood Pool"
+      },
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "and (v) funding for parkland acquisition, with priority given to infill parks in park-deficient areas, greenbelts and greenways for increased trail connectivity"
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "The city may sell up to $260 million in bonds for park, recreation, pool, and open space projects. The city may also collect property taxes to repay the bonds and interest.",
-    "citations": [
-      {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
-        "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
-        "quote": "A **\"yes\"** vote supported authorizing the city to issue $260 million in bonds with bond revenue dedicated to improvements of park, recreation, aquatic, and open spaces."
-      }
-    ]
-  },
-  "no_means": {
-    "status": "found",
-    "text": "The city may not sell these $260 million in bonds for park, recreation, pool, and open space projects, and would not raise taxes to repay them.",
-    "citations": [
-      {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
-        "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
-        "quote": "A **\"no\"** vote opposed authorizing the city to issue $260 million in bonds with bond revenue dedicated to improvements of park, recreation, aquatic, and open spaces."
-      }
-    ]
-  },
-  "fiscal_impact": {
-    "status": "found",
-    "text": "The ballot says this is a tax increase. The city estimates about $193,357,500 in interest, for a total of about $453,357,500 to repay, assuming a 6% interest rate. The city estimates the most a homeowner with a $100,000 home (after a $20,000 homestead exemption) would pay is about $8.14 more per year. The maximum interest rate allowed is 6%.",
+    "text": "A \"for\" vote means the City Council may sell $260,000,000 in bonds for citywide park, recreation, aquatic and open space improvements. It also means taxes may be charged high enough to pay back the bonds and interest.",
     "citations": [
       {
         "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
         "title": "notice - English",
-        "quote": "estimated maximum annual increase in the amount of taxes on a residence homestead with an appraised value of $100,000 to repay the debt obligations to be authorized, if approved"
+        "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "fiscal_impact": {
+    "status": "found",
+    "text": "The bonds would borrow $260,000,000. Assuming a 6% interest rate, the estimated interest is $193,357,500. The estimated maximum annual tax increase on a homestead with an appraised value of $100,000 is $8.14. That figure assumes a $20,000 homestead exemption.",
+    "citations": [
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "principal of debt obligations to be authorized … $260,000,000"
       },
       {
-        "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
-        "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
-        "quote": "The maximum interest rate for any series of bonds authorized at the Election is 6.00% (expressed as a net effective interest rate)."
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "estimated interest for the debt obligations to be authorized presuming an interest rate of 6% … $193,357,500"
+      },
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "estimated maximum annual increase in the amount of taxes on a residence homestead with an appraised value of $100,000 to repay the debt obligations to be authorized, if approved … $8.14"
+      },
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "This figure assumes application of a homestead exemption of $20,000."
       }
     ]
   },
   "supporters": {
-    "status": "not_found",
-    "text": null,
-    "citations": []
+    "status": "found",
+    "text": "Council Member Marc Duchen said he secured support for a resolution in exchange for supporting the parks bond.",
+    "citations": [
+      {
+        "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+        "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+        "quote": "Duchen said he was able to secure support for the resolution in exchange for supporting the parks bond."
+      }
+    ]
   },
   "opponents": {
-    "status": "not_found",
-    "text": null,
-    "citations": []
+    "status": "found",
+    "text": "Council members José Velásquez and Marc Duchen cited concerns that the added tax burden would make Austin less affordable.",
+    "citations": [
+      {
+        "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+        "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+        "quote": "Watson went on to"
+      },
+      {
+        "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+        "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+        "quote": "in August alongside council members José Velásquez and Marc Duchen."
+      },
+      {
+        "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+        "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+        "quote": "All three cited concerns that the added tax burden would make Austin less affordable."
+      }
+    ]
   },
-  "generated_at": "2026-12-12T18:52:00+00:00"
+  "generated_at": "2026-12-12T19:11:15+00:00"
 }
