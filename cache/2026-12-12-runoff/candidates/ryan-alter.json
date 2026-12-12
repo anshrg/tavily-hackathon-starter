@@ -5,7 +5,7 @@
   "website": null,
   "background": {
     "status": "found",
-    "text": "Ryan Alter is the incumbent Austin City Council member for District 5, in office since January 2023, and is on the December 12, 2026 runoff ballot. He is a former Capitol staffer and Harvard Law School graduate.",
+    "text": "Ryan Alter is a member of the Austin City Council representing District 5. He is a former Capitol staffer and Harvard Law School graduate.",
     "citations": [
       {
         "url": "https://ballotpedia.org/Ryan_Alter",
@@ -24,7 +24,7 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Alter says his top accomplishments in office include lowering housing costs. He says he wants to keep lowering housing costs.",
+        "text": "Alter says his top accomplishments in office include lowering housing costs.",
         "citations": [
           {
             "url": "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php",
@@ -38,7 +38,7 @@
       "issue": "homelessness",
       "position": {
         "status": "found",
-        "text": "Alter's campaign themes say he would bring 400+ shelter beds online over the next four years and deliver supportive housing units in the pipeline.",
+        "text": "Alter's campaign themes say he would bring 400+ shelter beds online over the next four years and deliver the hundreds of supportive housing units in the pipeline.",
         "citations": [
           {
             "url": "https://ballotpedia.org/Ryan_Alter",
@@ -57,7 +57,7 @@
       "issue": "transit",
       "position": {
         "status": "found",
-        "text": "Alter says he would prioritize transportation projects that reduce commute times and improve neighborhood infrastructure.",
+        "text": "Alter says he would prioritize projects that reduce commute times and improve neighborhood infrastructure.",
         "citations": [
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
@@ -71,7 +71,7 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Alter says Flock cameras should not be used in Austin. His campaign themes also cite expanding the Emergency Medical Crisis Outreach Team to 24/7.",
+        "text": "Alter says Flock cameras should not be used in Austin. His campaign themes also cite having expanded the Emergency Medical Crisis Outreach Team to 24/7.",
         "citations": [
           {
             "url": "https://www.kut.org/text/austin/2026-10-13/austin-tx-district-5-city-council-race-november-election",
@@ -90,7 +90,7 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Alter says he is not looking to raise taxes again, after acknowledging he misread residents' financial strain when he supported Prop Q. His campaign themes cite nearly doubling the senior homestead exemption.",
+        "text": "Alter says he is not looking to raise taxes again. His campaign themes cite nearly doubling the senior homestead exemption.",
         "citations": [
           {
             "url": "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php",
@@ -108,29 +108,25 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "According to his website, Alter's outside endorsements include James Talarico, Vikki Goodwin and Nathan Johnson, the city workers' union and the Austin Emergency Medical Services Association. The Austin American-Statesman editorial board also recommended him for a second term.",
+    "text": "Endorsed by Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers’ union and Austin Emergency Medical Services Association, according to his website.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
-        "title": "Austin City Council runoffs: Who has endorsed whom?",
-        "quote": "endorsements include Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson"
-      },
-      {
-        "url": "https://www.statesman.com/opinion/editorials/article/endorsements-austin-city-council-runoffs-22548751.php",
-        "title": "Austin City Council runoffs: Who the Statesman endorsed and why",
-        "quote": "We recommend Alter for a second term over political consultant David Weinberg."
+        "title": "Statesman: Austin City Council runoff endorsements",
+        "quote": "Alter’s outside endorsements include Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers’ union and Austin Emergency Medical Services Association, according to his website."
       }
     ]
   },
   "sources_searched": [
+    "\"Ryan Alter\" Austin Austin City Council, District 5 campaign website",
     "\"Ryan Alter\" Austin Austin City Council, District 5 candidate background biography",
     "\"Ryan Alter\" Austin Austin City Council, District 5 endorsements endorsed by",
-    "\"Ryan Alter\" Austin Austin City Council, District 5 housing zoning land development code position",
     "\"Ryan Alter\" Austin Austin City Council, District 5 homelessness position",
-    "\"Ryan Alter\" Austin Austin City Council, District 5 transit Project Connect light rail position",
+    "\"Ryan Alter\" Austin Austin City Council, District 5 housing zoning land development code position",
     "\"Ryan Alter\" Austin Austin City Council, District 5 public safety police position",
     "\"Ryan Alter\" Austin Austin City Council, District 5 taxes budget affordability position",
-    "\"Ryan Alter\" Austin Austin City Council, District 5 campaign website"
+    "\"Ryan Alter\" Austin Austin City Council, District 5 transit Project Connect light rail position",
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
   "generated_at": "2026-12-12T19:18:00+00:00"
 }

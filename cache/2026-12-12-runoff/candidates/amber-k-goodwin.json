@@ -5,8 +5,13 @@
   "website": null,
   "background": {
     "status": "found",
-    "text": "Goodwin was a Travis County assistant district attorney from 2022 to 2026. She says she chaired Austin's first Gun Violence Task Force and founded the nonprofit Community Justice.",
+    "text": "Former Travis County assistant district attorney. Goodwin was a Travis County assistant district attorney from 2022 to 2026. She says she chaired Austin's first Gun Violence Task Force.",
     "citations": [
+      {
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Statesman: Austin City Council runoff endorsements",
+        "quote": "East Austin’s District 1 runoff will pit Amber Goodwin, a former Travis County assistant district attorney, against Misael Ramos, a business analyst and former state employee."
+      },
       {
         "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
         "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
@@ -24,7 +29,7 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Goodwin says she would champion policies that expand and diversify housing options. Her campaign site lists support for land use and zoning reforms, density bonus programs that deliver deeply affordable homes, and strengthening the Community Land Trust.",
+        "text": "Her campaign site lists support for land use and zoning reforms and density bonus programs that deliver deeply affordable homes for working families.",
         "citations": [
           {
             "url": "https://ballotpedia.org/Amber_Goodwin",
@@ -38,7 +43,7 @@
       "issue": "homelessness",
       "position": {
         "status": "found",
-        "text": "Goodwin says she wants to work with county partners on mental health services for people who are unhoused. She also says she wants to build a community health hub.",
+        "text": "Goodwin says she wants mental health services for people who are unhoused. She also says she wants to build a community health hub.",
         "citations": [
           {
             "url": "https://www.austinchronicle.com/news/district-1-six-candidates-race-to-represent-east-austin",
@@ -56,15 +61,9 @@
     {
       "issue": "transit",
       "position": {
-        "status": "found",
-        "text": "In a KUT candidate Q&A, Goodwin answered yes when asked whether she supports the Project Connect transit expansion.",
-        "citations": [
-          {
-            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
-            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
-            "quote": "Do you support the Project Connect transit expansion?"
-          }
-        ]
+        "status": "not_found",
+        "text": null,
+        "citations": []
       }
     },
     {
@@ -85,7 +84,7 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Goodwin says she would bring community partners together to take a holistic approach to affordability. She says she would improve permitting, support land use and zoning reforms, and strengthen Austin's Community Land Trust.",
+        "text": "Goodwin says she would bring community partners together to take a holistic approach to affordability. She says she would strengthen Austin's Community Land Trust to make homeownership more attainable for first-time buyers.",
         "citations": [
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
@@ -103,29 +102,25 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "The Statesman reports Goodwin is endorsed by several council members, U.S. Rep. Greg Casar, the city workers' union and the Austin Central Labor Council. The Statesman editorial board also endorsed her in the runoff.",
+    "text": "Endorsed by Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, according to her website.",
     "citations": [
       {
-        "url": "https://www.statesman.com/news/politics/elections/local/article/austin-council-district-1-election-2026-22433655.php",
-        "title": "Austin District 1 election: Meet the six council candidates",
-        "quote": "She is endorsed by Council Members Krista Laine, Zo Qadri and José Velásquez, U.S. Rep. Greg Casar, the city workers’ union and the Austin Central Labor Council."
-      },
-      {
-        "url": "https://www.statesman.com/opinion/editorials/article/endorsements-austin-city-council-runoffs-22548751.php",
-        "title": "Austin City Council runoffs: Who the Statesman endorsed and why",
-        "quote": "## District 1: Amber Goodwin"
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Statesman: Austin City Council runoff endorsements",
+        "quote": "Goodwin’s endorsements included Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, her website shows."
       }
     ]
   },
   "sources_searched": [
+    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 campaign website",
     "\"Amber K. Goodwin\" Austin Austin City Council, District 1 candidate background biography",
     "\"Amber K. Goodwin\" Austin Austin City Council, District 1 endorsements endorsed by",
-    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 housing zoning land development code position",
     "\"Amber K. Goodwin\" Austin Austin City Council, District 1 homelessness position",
-    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 housing zoning land development code position",
     "\"Amber K. Goodwin\" Austin Austin City Council, District 1 public safety police position",
     "\"Amber K. Goodwin\" Austin Austin City Council, District 1 taxes budget affordability position",
-    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 campaign website"
+    "\"Amber K. Goodwin\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
   "generated_at": "2026-12-12T19:15:33+00:00"
 }

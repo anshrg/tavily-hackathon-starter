@@ -5,8 +5,13 @@
   "website": null,
   "background": {
     "status": "found",
-    "text": "Ramos is a candidate in the Austin City Council District 1 runoff. He points to seven years on the board of the Blackland Community Development Corporation, about three of them as chair, as housing experience.",
+    "text": "Business analyst and former state employee. Ramos is a candidate in the Austin City Council District 1 runoff. He points to seven years on the board of the Blackland Community Development Corporation, about three of them as chair.",
     "citations": [
+      {
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Statesman: Austin City Council runoff endorsements",
+        "quote": "East Austin’s District 1 runoff will pit Amber Goodwin, a former Travis County assistant district attorney, against Misael Ramos, a business analyst and former state employee."
+      },
       {
         "url": "https://www.statesman.com/news/article/austin-district-1-70-vote-runoff-22521294.php",
         "title": "Austin District 1 runoff: Goodwin and Ramos separated by 70 votes",
@@ -19,7 +24,7 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says he will advocate for an equity overlay amendment in HOME, forgivable loans for ADUs, and social housing tools.",
+        "text": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says this will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing.",
         "citations": [
           {
             "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
@@ -52,7 +57,7 @@
       "issue": "transit",
       "position": {
         "status": "found",
-        "text": "Ramos says he supports Project Connect and wants District 1 to be part of planning for rapid transit. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect.",
+        "text": "Ramos says he supports Project Connect. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect.",
         "citations": [
           {
             "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
@@ -71,7 +76,7 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Ramos's campaign materials say he has long advocated for police accountability and public safety strategies informed by community, and that he will continue supporting these policies if elected.",
+        "text": "Ramos's campaign materials say he has long advocated for police accountability and public safety strategies informed by community.",
         "citations": [
           {
             "url": "https://ballotpedia.org/Misael_Ramos",
@@ -103,29 +108,25 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "Ramos has been endorsed by the national and Austin chapters of the Democratic Socialists of America, along with several progressive activists. The Austin Chronicle endorsed him in the runoff.",
+    "text": "Endorsed by the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter.",
     "citations": [
       {
-        "url": "https://www.statesman.com/news/article/austin-district-1-70-vote-runoff-22521294.php",
-        "title": "Austin District 1 runoff: Goodwin and Ramos separated by 70 votes",
-        "quote": "Ramos has drawn support from the left, including endorsements from the national and Austin chapters of the Democratic Socialists of America, along with several progressive activists."
-      },
-      {
-        "url": "https://www.austinchronicle.com/news/chronicle-endorsements-for-the-december-12-runoff-election",
-        "title": "Chronicle Endorsements for the December 12 Runoff Election • The Austin Chronicle",
-        "quote": "Council, District 1: Misael Ramos"
+        "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+        "title": "Statesman: Austin City Council runoff endorsements",
+        "quote": "Ramos’ endorsements included the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter, his website shows."
       }
     ]
   },
   "sources_searched": [
+    "\"Misael Ramos\" Austin Austin City Council, District 1 campaign website",
     "\"Misael Ramos\" Austin Austin City Council, District 1 candidate background biography",
     "\"Misael Ramos\" Austin Austin City Council, District 1 endorsements endorsed by",
-    "\"Misael Ramos\" Austin Austin City Council, District 1 housing zoning land development code position",
     "\"Misael Ramos\" Austin Austin City Council, District 1 homelessness position",
-    "\"Misael Ramos\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "\"Misael Ramos\" Austin Austin City Council, District 1 housing zoning land development code position",
     "\"Misael Ramos\" Austin Austin City Council, District 1 public safety police position",
     "\"Misael Ramos\" Austin Austin City Council, District 1 taxes budget affordability position",
-    "\"Misael Ramos\" Austin Austin City Council, District 1 campaign website"
+    "\"Misael Ramos\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
   "generated_at": "2026-12-12T19:16:07+00:00"
 }
