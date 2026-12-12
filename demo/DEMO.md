@@ -24,7 +24,12 @@ little coverage and many people don't know they have one. And the ballot itself 
 → show Prop A's official wording ("THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000…").
 
 **0:15 – Today's ballot (45s)**
-- Select **City of Austin Council Runoff, Dec 12, 2026**. Show the three races.
+- The app opens on **today's runoff**. Point at the green "Voting today?" box: hours, any polling
+  site, and what ID to bring.
+- Type an address into **What's on my ballot?**: `5800 Manchaca Rd, Austin, TX 78745` → District 5
+  → only that race. Then try City Hall, `301 W 2nd St, Austin, TX 78701` → "District 9 has no council
+  race on this ballot" (useful: most Austinites don't have a runoff today).
+  Other demo addresses: D1 `1100 E 7th St, Austin, TX 78702` · D3 `2400 E Cesar Chavez St, Austin, TX 78702`.
 - Scroll one race (D3 or D5): two candidates side by side on the *same* five issues. Point at one
   "Not found in public sources" cell: "If we can't source it, we say so. We never guess."
 - Click a **Sources** link, then the **Quotes** button: "Every claim links to the exact sentence it came from."

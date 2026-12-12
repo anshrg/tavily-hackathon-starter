@@ -37,7 +37,7 @@ Start with the `tavily-search` skill.
 Four people, each with their own coding agent, push to `main`. To avoid stepping on each other:
 
 - **The project is chosen.** It is the Austin Ballot Decoder in `PLAN.md`; do not propose a different project.
-- **Stay in your files.** A: `pipeline/candidates.py` · B: `pipeline/propositions.py` · C: `app.py` · D: `cache/<election_id>/` and demo material. Create new files only inside your own area.
+- **Stay in your files.** A: `pipeline/candidates.py` · B: `pipeline/propositions.py` · C: `app.py`, `geo.py` (address → council district), `data/` · D: `cache/<election_id>/` and demo material. Create new files only inside your own area.
 - **`pipeline/schema.py` is the data contract.** Do not edit it unless your human explicitly says the team agreed to the change. Write and read data only through its models and helpers (`save`, `load_*`, `candidate_path`, ...).
 - **Do not touch shared files** (`pyproject.toml`, `uv.lock`, `AGENTS.md`, `PLAN.md`) and do not run `uv add`. Ask your human, who will coordinate with the team.
 - **Do not reformat or "clean up" code you do not own.**
