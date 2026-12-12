@@ -1,13 +1,55 @@
 """Landing page (owner: C)."""
 
 import base64
-from datetime import date
+import math
+import re
+from datetime import datetime, time, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import streamlit as st
 
 from pipeline.schema import list_elections, load_election
 from ui_shared import PHOTO_CREDIT, VOTING_INFO
+
+# Polls run on Austin time; the server may not (Streamlit Cloud runs on UTC).
+AUSTIN = ZoneInfo("America/Chicago")
+
+
+def austin_now() -> datetime:
+    return datetime.now(AUSTIN)
+
+
+def poll_times(hours: str) -> tuple[time, time] | None:
+    """'7 AM – 7 PM' -> (07:00, 19:00). None if the hours string can't be read."""
+    found = re.findall(r"(\d{1,2})(?::(\d{2}))?\s*([AP])M", hours, re.IGNORECASE)
+    if len(found) != 2:
+        return None
+    return tuple(time(int(h) % 12 + (12 if ap.upper() == "P" else 0), int(m or 0)) for h, m, ap in found)
+
+
+def until(delta: timedelta) -> str:
+    mins = math.ceil(delta.total_seconds() / 60)
+    h, m = divmod(mins, 60)
+    return f"{h}h {m:02d}m" if h else f"{m} min"
+
+
+@st.fragment(run_every="60s")
+def poll_countdown(election_date: str, hours: str) -> None:
+    """Election-day countdown to polls opening/closing; reruns itself every minute."""
+    times, now = poll_times(hours), austin_now()
+    if not times or now.date().isoformat() != election_date:
+        return
+    opens, closes = (datetime.combine(now.date(), t, AUSTIN) for t in times)
+    close_label = closes.strftime("%I:%M %p").lstrip("0").replace(":00", "")
+    if now < opens:
+        st.markdown(f"### :material/schedule: Polls open in {until(opens - now)}")
+    elif now < closes:
+        st.markdown(f"### :material/timer: Polls close in {until(closes - now)}")
+        st.caption(f"In line by {close_label}? Stay in line: you can still vote.")
+    else:
+        st.markdown("### :material/schedule: Polls are closed")
+        st.caption(f"If you were in line by {close_label}, stay in line: you can still vote.")
 
 # Background photo on the hero card, embedded as a data URI so it needs no static-file serving.
 # CSS is scoped to this container's key (.st-key-hero).
@@ -30,16 +72,19 @@ st.html("""
 """.replace("PHOTO_URI", photo_uri))
 
 # Today's (or the next) election, for the "polls are open" line.
-upcoming = [e for e in list_elections() if e != "sample" and e >= date.today().isoformat()]
+today = austin_now().date().isoformat()
+upcoming = [e for e in list_elections() if e != "sample" and e >= today]
 next_election = load_election(upcoming[0]) if upcoming else None
 
 with st.container(key="hero", gap="medium"):
     if next_election and next_election.id in VOTING_INFO:
         info = VOTING_INFO[next_election.id]
-        is_today = next_election.date == date.today().isoformat()
+        is_today = next_election.date == today
         when = "Today" if is_today else next_election.date
         st.markdown(f":orange-badge[:material/how_to_vote: {when}: {next_election.name.split(',')[0]}"
                     f"{' · polls open ' + info['hours'] if is_today else ''}]")
+        if is_today:
+            poll_countdown(next_election.date, info["hours"])
     st.title("Know what's on your Austin ballot.")
     st.markdown("Every race and proposition in plain English. Every claim cited to its source. "
                 "Nothing ranked, nothing recommended.")
