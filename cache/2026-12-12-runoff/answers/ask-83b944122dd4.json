@@ -1,0 +1,59 @@
+{
+ "answer": "Here's what each candidate says about public safety, by district:\n\n- **Goodwin (D1):** She would invest in community-led public health approaches to safety, including prevention, housing stability and mental health services, and would protect and grow the Austin Office of Violence Prevention. :blue-badge[1]\n- **Ramos (D1):** He will promote community-oriented solutions to reduce violent crime and support funding parity across public safety departments. :blue-badge[2]\n- **Shah (D3):** She says public safety means community investment rather than just bigger police budgets, and says she would freeze the APD budget. :blue-badge[3]\n- **Velásquez (D3):** He would invest in first responders while expanding violence prevention, mental health resources, youth programs and community-based solutions. He supported a \\$25 million police budget increase in August. :blue-badge[4]\n- **Alter (D5):** He says he has helped send clinicians instead of police to mental health crises, filled first responder vacancies and cut emergency response times. :blue-badge[5]\n- **Weinberg (D5):** He would seek a more engaged community relationship with APD and possibly bring back park police for Zilker Park and other green spaces. :blue-badge[6]",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Amber K. Goodwin (Austin City Council, District 1) · Public safety & policing",
+   "quote": "Goodwin says she would invest in community-led public health approaches to safety, including prevention, housing stability and mental health services to address root causes, while protecting due process and civil liberties. She says she would protect and grow the Austin Office of Violence Prevention.",
+   "urls": [
+    "https://onyourballot.vote411.org/race-detail.do?id=73033523"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Misael Ramos (Austin City Council, District 1) · Public safety & policing",
+   "quote": "Ramos says he will promote community-oriented solutions to reduce violent crime and support funding parity across public safety departments.",
+   "urls": [
+    "https://onyourballot.vote411.org/race-detail.do?id=73033523"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Neha Shah (Austin City Council, District 3) · Public safety & policing",
+   "quote": "Shah says public safety means community investment rather than just bigger police budgets, and says she would freeze the APD budget.",
+   "urls": [
+    "https://onyourballot.vote411.org/m/race-detail.do?id=73033536"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "José Velásquez (Austin City Council, District 3) · Public safety & policing",
+   "quote": "Velásquez says he would invest in first responders while expanding violence prevention, mental health resources, youth programs and community-based solutions. He supported a $25 million police budget increase in August.",
+   "urls": [
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
+   ]
+  },
+  {
+   "n": 5,
+   "label": "Ryan Alter (Austin City Council, District 5) · Public safety & policing",
+   "quote": "Alter says he has helped send clinicians instead of police to mental health crises, filled first responder vacancies and cut emergency response times. He supports matching each call to the right responder instead of treating every emergency the same.",
+   "urls": [
+    "https://onyourballot.vote411.org/race-detail.do?id=73033539"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "David Weinberg (Austin City Council, District 5) · Public safety & policing",
+   "quote": "Weinberg says he would seek a better and more engaged community relationship with APD and possibly bring back park police for Zilker Park and other green spaces.",
+   "urls": [
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 41 cited records",
+ "question": "What do the candidates say about public safety?",
+ "scope": "all",
+ "kind": "ask",
+ "seconds": 5.47880482673645,
+ "generated_at": "2026-12-12T20:28:51+00:00"
+}

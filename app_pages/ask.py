@@ -14,6 +14,7 @@ import hashlib
 import json
 import re
 import time
+import traceback
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
@@ -336,16 +337,20 @@ def run(kind: str, eid: str, election: Election, scope: str, scope_label: str, q
                 save_answer(path, rec)
                 status.update(label=f"Live · answered in {rec['seconds']:.1f} s", state="complete")
             except Exception as exc:  # network, rate limit, bad key: fall back to the saved answer
+                traceback.print_exc()  # full details in the terminal running streamlit
+                error = f"{type(exc).__name__}: {str(exc)[:300]}"
                 saved = load_answer(path)
                 status.update(label=f"Live call failed ({type(exc).__name__})"
                                     + (": showing the saved answer" if saved else ""), state="error")
+                status.code(error, language=None)
                 rec = saved and {**saved, "saved_at": saved["generated_at"]}
         placeholder.empty()
         if rec:
             show_answer(rec, expanded=True)
             st.session_state.ask_history.append({"q": question, "rec": rec})
         elif not offline:
-            st.warning("Couldn't reach Claude or Tavily, and there's no saved answer for this question yet.")
+            st.warning("Couldn't reach Claude or Tavily, and there's no saved answer for this question yet. "
+                       f"Error: `{error}`")
 
 
 # ---------- page ----------
