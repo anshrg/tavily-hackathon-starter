@@ -11,6 +11,8 @@ Run:
     uv run python -m pipeline.propositions                      # all props, default election
     uv run python -m pipeline.propositions --only prop-a        # one prop
     uv run python -m pipeline.propositions --list               # just discover
+    uv run python -m pipeline.propositions --election-id 2027-05-01-special \
+        --name "City of Austin Special Election, May 1, 2027" --date 2027-05-01   # any ballot
 Results land in cache/<election_id>/propositions/<prop_id>.json (see pipeline/schema.py).
 """
 
@@ -192,9 +194,21 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--only", help="Only this proposition id, e.g. prop-a")
     ap.add_argument("--list", action="store_true", help="Only discover and print the propositions")
+    ap.add_argument("--election-id", help="e.g. 2027-05-01-special (default: Nov 2026 general)")
+    ap.add_argument("--name", help="Election name, e.g. 'City of Austin Special Election, May 1, 2027'")
+    ap.add_argument("--date", help="ISO date of the election")
+    ap.add_argument("--query", help="Search query to find this ballot's propositions")
+    ap.add_argument("--official-url", default="https://votetravis.gov")
     args = ap.parse_args()
     load_dotenv(find_dotenv())
-    tv, client, election = TavilyClient(), anthropic.Anthropic(), DEFAULT_ELECTION
+    election = DEFAULT_ELECTION
+    if args.election_id:
+        if not (args.name and args.date):
+            sys.exit("--election-id needs --name and --date too")
+        election = {"id": args.election_id, "name": args.name, "date": args.date,
+                    "official_url": args.official_url,
+                    "query": args.query or f"{args.name} ballot propositions list"}
+    tv, client = TavilyClient(), anthropic.Anthropic()
 
     console.print(f"[bold]Discovering propositions:[/] {election['name']}")
     props = discover(tv, client, election)
