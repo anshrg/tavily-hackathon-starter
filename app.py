@@ -11,4 +11,5 @@ home = st.Page("app_pages/home.py", title="Home", icon=":material/home:", defaul
 ballot = st.Page("app_pages/ballot.py", title="Your ballot", icon=":material/how_to_vote:")
 decoded = st.Page("app_pages/decoded.py", title="Decoded", icon=":material/translate:")  # owner: Z
 ask = st.Page("app_pages/ask.py", title="Ask your ballot", icon=":material/forum:")  # owner: X
-st.navigation([home, ballot, decoded, ask], position="top").run()
+how = st.Page("app_pages/how.py", title="How it works", icon=":material/account_tree:")  # owner: Y
+st.navigation([home, ballot, decoded, ask, how], position="top").run()

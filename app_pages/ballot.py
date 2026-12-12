@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 import streamlit as st
 
 from ui_shared import VOTING_INFO
+from provenance_ui import kind_badge, load_provenance, md, render_provenance
 from pipeline.schema import (
     ISSUES, CitedText, Election, Race, list_elections, load_candidate, load_election, load_proposition,
 )
@@ -31,17 +32,20 @@ def sources(ct: CitedText) -> None:
     """Compact source links under a claim, with the verbatim supporting quotes in a popover."""
     if not ct.citations:
         return
-    links = " · ".join(f"[{domain(c.url)}]({c.url})" for c in ct.citations)
+    first: dict[str, str] = {}  # one entry per site; every quote is still listed in the popover
+    for c in ct.citations:
+        first.setdefault(domain(c.url), c.url)
+    links = " · ".join(f"{kind_badge(u)} [{d}]({u})" for d, u in first.items())
     left, right = st.columns([4, 1])
     left.caption(f"Sources: {links}")
     with right.popover("Quotes", icon=":material/format_quote:", width="stretch"):
         for c in ct.citations:
-            st.markdown(f"> {c.quote}")
-            st.caption(f"[{c.title or domain(c.url)}]({c.url})")
+            st.markdown(f"> {md(c.quote)}")
+            st.caption(f"{kind_badge(c.url)} [{md(c.title or domain(c.url))}]({c.url})")
 
 
 def cited(ct: CitedText, label: str | None = None) -> None:
-    body = ct.text or NOT_FOUND
+    body = md(ct.text) if ct.text else NOT_FOUND
     st.markdown(f"{label} {body}" if label else body)
     sources(ct)
 
@@ -147,7 +151,7 @@ def proposition_section(eid: str, pid: str) -> None:
         left, right = st.columns(2, gap="large")
         with left:
             st.caption(":material/description: Official ballot wording")
-            st.markdown(f"_{p.official_text}_")
+            st.markdown(f"_{md(p.official_text)}_")
         with right:
             st.caption(":material/translate: In plain English")
             cited(p.plain_english)
@@ -156,6 +160,10 @@ def proposition_section(eid: str, pid: str) -> None:
             cited(p.fiscal_impact, ":gray-badge[:material/payments: Cost]")
             cited(p.supporters, ":gray-badge[Supporters]")
             cited(p.opponents, ":gray-badge[Opponents]")
+        if prov := load_provenance(eid, pid):
+            with st.expander("How we decoded this: every Tavily search, page and quote check",
+                             icon=":material/travel_explore:"):
+                render_provenance(prov)
 
 
 # ---------- page ----------
