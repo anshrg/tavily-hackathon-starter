@@ -1,0 +1,35 @@
+{
+ "answer": "If Proposition B fails, the City Council does not get permission to sell these \\$35,000,000 in library bonds. :blue-badge[1]\n\nFor context, the bonds would have paid for library work, with priority given to two projects: the renovation, rehabilitation, and expansion of the existing Hampton Branch at Oak Hill library (\\$20 million) and (2) a future Colony Park Branch Library (\\$15 million). :blue-badge[2] A YES vote also allows the city to collect property taxes high enough to pay back the bonds and their interest. :blue-badge[3]\n\nOur records don't say what the city would do about these library projects if the measure fails. For more details, you can check votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Proposition B: Library facilities bond · A NO vote means",
+   "quote": "A NO vote means the City Council does not get permission to sell these $35,000,000 in library bonds.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Proposition B: Library facilities bond · In plain English",
+   "quote": "“Proposition B includes a $35 million proposal for (1) the renovation, rehabilitation, and expansion of the existing Hampton Branch at Oak Hill library ($20 million) and (2) a future Colony Park Branch Library ($15 million).”",
+   "urls": [
+    "https://www.austintexas.gov/Bond2026"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Proposition B: Library facilities bond · A YES vote means",
+   "quote": "A YES vote allows the City Council to sell up to $35,000,000 in bonds for library facilities. It also allows the city to collect property taxes high enough to pay back the bonds and their interest.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 5 cited records",
+ "question": "What happens if Proposition B fails?",
+ "scope": "prop-b",
+ "kind": "ask",
+ "seconds": 2.986585855484009,
+ "generated_at": "2026-12-12T19:50:30+00:00"
+}

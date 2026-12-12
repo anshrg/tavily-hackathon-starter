@@ -1,0 +1,35 @@
+{
+ "answer": "If Proposition A fails, the city does not get permission to issue these \\$260 million in bonds for park, recreation, aquatic, and open space improvements. :blue-badge[1] That also means the city would not get approval to levy taxes to pay back the bonds with interest. :blue-badge[2]\n\nThe bonds would have given priority to projects such as building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan. :blue-badge[3]\n\nOur records don't say whether these projects could be paid for another way if the measure fails. For more details, check votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Proposition A: Parks and recreation bond · A NO vote means",
+   "quote": "A NO vote means the city does not get permission to issue these $260 million in bonds for park, recreation, aquatic, and open space improvements.",
+   "urls": [
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Proposition A: Parks and recreation bond · A YES vote means",
+   "quote": "A YES vote lets the city issue $260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Proposition A: Parks and recreation bond · In plain English",
+   "quote": "Proposition A asks whether the City of Austin may issue $260,000,000 in bonds for citywide park, recreation, aquatic, and open space improvements. The city would levy taxes to repay the bonds. Priority projects include building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 5 cited records",
+ "question": "What happens if Proposition A fails?",
+ "scope": "prop-a",
+ "kind": "ask",
+ "seconds": 2.9104089736938477,
+ "generated_at": "2026-12-12T19:50:41+00:00"
+}

@@ -176,7 +176,7 @@ def suggestions(election: Election, scope: str, label: str) -> list[str]:
     if scope.startswith("prop-"):
         short = label.split(":")[0]
         return [f"What does a YES vote on {short} do, and what would it cost me?",
-                f"Who supports and who opposes {short}?"]
+                f"What happens if {short} fails?"]
     if election.races:
         return ["Which candidates talk about Project Connect or light rail?",
                 "What do the candidates say about housing costs?",
