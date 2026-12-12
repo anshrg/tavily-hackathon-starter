@@ -337,6 +337,68 @@ with st.container(border=True):
                                format_func=lambda k: topic_label(k, lang), key="topics") or []
     st.caption(t("never_rec", lang))
 
+
+# ---------- instant summary: shows the effect of "About you" right under it ----------
+
+SUM_T = {
+    "showing": {"en": "Showing", "es": "Mostrando", "zh": "当前显示", "ar": "المعروض", "vi": "Đang hiển thị"},
+    "nothing_yet": {"en": "Pick your district, your home or a topic above, and this page narrows to you.",
+                    "es": "Elija su distrito, su vivienda o un tema arriba y esta página se ajusta a usted.",
+                    "zh": "在上方选择您的选区、住房或话题，本页会只显示与您相关的内容。",
+                    "ar": "اختر دائرتك أو منزلك أو موضوعاً أعلاه، وستعرض الصفحة ما يخصك.",
+                    "vi": "Chọn quận, nhà hoặc chủ đề ở trên, trang sẽ thu gọn theo bạn."},
+    "your_home": {"en": "your ${v:,} home", "es": "su vivienda de ${v:,}", "zh": "您价值${v:,}的房屋",
+                  "ar": "منزلك بقيمة ${v:,}", "vi": "nhà ${v:,} của bạn"},
+    "renter": {"en": "renter", "es": "inquilino", "zh": "租房者", "ar": "مستأجر", "vi": "người thuê nhà"},
+    "n_props": {"en": "{n} of {total} propositions touch your topics", "es": "{n} de {total} propuestas tocan sus temas",
+                "zh": "{total}项提案中有{n}项与您的话题相关", "ar": "{n} من {total} مقترحات تتعلق بمواضيعك",
+                "vi": "{n} trên {total} dự luật liên quan chủ đề của bạn"},
+    "cost_line": {"en": "Est. max yearly cost of each bond for your home", "es": "Costo anual máx. estimado de cada bono para su vivienda",
+                  "zh": "每项债券对您房屋的估计最高年费用", "ar": "أقصى تكلفة سنوية تقديرية لكل سند على منزلك",
+                  "vi": "Chi phí tối đa mỗi năm của từng trái phiếu cho nhà bạn"},
+}
+for k, v in SUM_T.items():
+    T[k] = v
+
+
+def short(title: str) -> str:
+    return title.split(":")[0]
+
+
+with st.container(border=True):
+    bits = []
+    if my_district:
+        bits.append(f"District {my_district}")
+    bits += [topic_label(k, lang) for k in mine]
+    if home_value:
+        bits.append(t("your_home", lang, v=home_value))
+    elif tenure == "rent":
+        bits.append(t("renter", lang))
+    if not bits:
+        st.markdown(f":material/arrow_upward: {t('nothing_yet', lang)}")
+    else:
+        st.markdown(f"**:material/filter_alt: {t('showing', lang)}:** " + " · ".join(f":blue-badge[{b}]" for b in bits))
+    if my_district and runoff_eids:
+        rel_ = load_election(runoff_eids[-1])
+        race_ = next((r for r in rel_.races if r.id == f"council-d{my_district}"), None)
+        if race_:
+            st.markdown(f":material/how_to_vote: **{t('race_today', lang)}:** "
+                        f"[{race_.office}: {' vs. '.join(race_.candidate_names)}](#decoded-{race_.id})")
+        else:
+            st.markdown(f":material/info: {t('no_race', lang, d=my_district)}")
+    if eid and (mine or home_value):
+        plist = [(pid, pr) for pid in election.proposition_ids if (pr := load_proposition(eid, pid))]
+        if mine:
+            hits = [(pid, pr) for pid, pr in plist
+                    if (x_ := load_extras(eid, pid)) and any(tn.topic in mine for tn in x_.topics)]
+            st.markdown(f":material/favorite: **{t('n_props', lang, n=len(hits), total=len(plist))}**"
+                        + (": " + " · ".join(f"[{short(pr.title)}](#decoded-{pid})" for pid, pr in hits) if hits else ""))
+        if home_value:
+            costs = [(pid, pr, f[0] * home_value / 100_000) for pid, pr in plist if (f := per_100k(pr))]
+            if costs:
+                st.markdown(f":material/payments: **{t('cost_line', lang)}:** "
+                            + " · ".join(f"[{short(pr.title)}](#decoded-{pid}) **${c:,.2f}**" for pid, pr, c in costs))
+
 # ---------- today's runoff ----------
 
 RUNOFF_T = {
@@ -587,8 +649,8 @@ def render_runoff(reid: str) -> None:
 
 
 for reid in runoff_eids[-1:]:
-    turnout_panel(reid, load_election(reid).date)
     render_runoff(reid)
+    turnout_panel(reid, load_election(reid).date)
 
 st.space("small")
 st.subheader(t("props_for_you", lang), icon=":material/gavel:")
