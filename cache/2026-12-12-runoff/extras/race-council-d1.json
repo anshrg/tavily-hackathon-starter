@@ -1,0 +1,296 @@
+{
+  "race_id": "council-d1",
+  "election_id": "2026-12-12-runoff",
+  "voices": [
+    {
+      "speaker": "Joaquin Castro",
+      "role": "U.S. Representative",
+      "candidate": "Amber K. Goodwin",
+      "stance": "supports",
+      "summary": "U.S. Rep. Joaquin Castro is listed among Goodwin's endorsements on her campaign website.",
+      "quote": "Goodwin’s endorsements included Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Greg Casar",
+      "role": "U.S. Representative",
+      "candidate": "Amber K. Goodwin",
+      "stance": "supports",
+      "summary": "U.S. Rep. Greg Casar is listed among Goodwin's endorsements on her campaign website.",
+      "quote": "Goodwin’s endorsements included Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "City workers' union",
+      "role": "Labor union",
+      "candidate": "Amber K. Goodwin",
+      "stance": "supports",
+      "summary": "The city workers' union is listed among Goodwin's endorsements on her campaign website.",
+      "quote": "Goodwin’s endorsements included Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Giffords PAC",
+      "role": "Gun violence prevention political action committee",
+      "candidate": "Amber K. Goodwin",
+      "stance": "supports",
+      "summary": "Giffords PAC is listed among Goodwin's endorsements on her campaign website.",
+      "quote": "Goodwin’s endorsements included Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "National Democratic Socialists of America",
+      "role": "Political organization",
+      "candidate": "Misael Ramos",
+      "stance": "supports",
+      "summary": "The National Democratic Socialists of America is listed among Ramos' endorsements on his campaign website.",
+      "quote": "Ramos’ endorsements included the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Austin Sierra Club",
+      "role": "Environmental advocacy group",
+      "candidate": "Misael Ramos",
+      "stance": "supports",
+      "summary": "The Austin Sierra Club is listed among Ramos' endorsements on his campaign website.",
+      "quote": "Ramos’ endorsements included the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Sunrise Movement ATX",
+      "role": "Climate advocacy group",
+      "candidate": "Misael Ramos",
+      "stance": "supports",
+      "summary": "Sunrise Movement ATX is listed among Ramos' endorsements on his campaign website.",
+      "quote": "Ramos’ endorsements included the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Candace Hunter",
+      "role": "AISD Board Trustee",
+      "candidate": "Misael Ramos",
+      "stance": "supports",
+      "summary": "AISD Board Trustee Candace Hunter is listed among Ramos' endorsements on his campaign website.",
+      "quote": "Ramos’ endorsements included the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Runoff to decide Austin City Council Districts 1, 3 and 5",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026",
+      "published": "2026-12-12",
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "Runoff election-day guide covering District 1"
+    },
+    {
+      "headline": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "Q&A comparing all runoff candidates' answers"
+    }
+  ],
+  "translations": {
+    "en": {
+      "office": "Austin City Council, District 1",
+      "candidates": [
+        {
+          "id": "amber-k-goodwin",
+          "background": "Former Travis County assistant district attorney. Goodwin was a Travis County assistant district attorney from 2022 to 2026. She says she chaired Austin's first Gun Violence Task Force.",
+          "housing": "Her campaign site lists support for land use and zoning reforms and density bonus programs that deliver deeply affordable homes for working families.",
+          "homelessness": "Goodwin says she wants mental health services for people who are unhoused. She also says she wants to build a community health hub.",
+          "transit": null,
+          "public_safety": "Goodwin says she would create a public-safety dashboard to show how the city spends public money and track crime rates against city investments.",
+          "affordability": "Goodwin says she would bring community partners together to take a holistic approach to affordability. She says she would strengthen Austin's Community Land Trust to make homeownership more attainable for first-time buyers.",
+          "endorsements": "Endorsed by Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, according to her website."
+        },
+        {
+          "id": "misael-ramos",
+          "background": "Business analyst and former state employee. Ramos is a candidate in the Austin City Council District 1 runoff. He points to seven years on the board of the Blackland Community Development Corporation, about three of them as chair.",
+          "housing": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says this will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing.",
+          "homelessness": "Ramos says the city must fully invest in social services under Austin Public Health as preventative measures to keep community members from falling into homelessness.",
+          "transit": "Ramos says he supports Project Connect. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect.",
+          "public_safety": "Ramos's campaign materials say he has long advocated for police accountability and public safety strategies informed by community.",
+          "affordability": "Ramos says he wants to bring down costs for working families. His campaign says Austin should spend less on private consultants and contracts and more on public resources and services.",
+          "endorsements": "Endorsed by the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter."
+        }
+      ],
+      "voice_summaries": [
+        "U.S. Rep. Joaquin Castro is listed among Goodwin's endorsements on her campaign website.",
+        "U.S. Rep. Greg Casar is listed among Goodwin's endorsements on her campaign website.",
+        "The city workers' union is listed among Goodwin's endorsements on her campaign website.",
+        "Giffords PAC is listed among Goodwin's endorsements on her campaign website.",
+        "The National Democratic Socialists of America is listed among Ramos' endorsements on his campaign website.",
+        "The Austin Sierra Club is listed among Ramos' endorsements on his campaign website.",
+        "Sunrise Movement ATX is listed among Ramos' endorsements on his campaign website.",
+        "AISD Board Trustee Candace Hunter is listed among Ramos' endorsements on his campaign website."
+      ]
+    },
+    "es": {
+      "office": "Concejo Municipal de Austin, Distrito 1",
+      "candidates": [
+        {
+          "id": "amber-k-goodwin",
+          "background": "Exfiscal auxiliar de distrito del condado de Travis. Goodwin fue fiscal auxiliar de distrito del condado de Travis de 2022 a 2026. Dice que presidió el primer Grupo de Trabajo sobre la Violencia con Armas de Fuego de Austin.",
+          "housing": "Su sitio web de campaña indica que apoya reformas al uso de suelo y la zonificación, y programas de bonificación de densidad que ofrezcan viviendas muy asequibles para familias trabajadoras.",
+          "homelessness": "Goodwin dice que quiere servicios de salud mental para las personas sin hogar. También dice que quiere construir un centro de salud comunitario.",
+          "transit": null,
+          "public_safety": "Goodwin dice que crearía un tablero de datos de seguridad pública para mostrar cómo la ciudad gasta el dinero público y comparar las tasas de delitos con las inversiones de la ciudad.",
+          "affordability": "Goodwin dice que reuniría a socios comunitarios para abordar la asequibilidad de manera integral. Dice que fortalecería el Fideicomiso Comunitario de Tierras de Austin para que comprar una vivienda sea más alcanzable para quienes compran por primera vez.",
+          "endorsements": "Respaldada por Castro, Casar, el sindicato de trabajadores de la ciudad, Giffords PAC y la Junta de Agentes Inmobiliarios de Austin (Austin Board of Realtors), según su sitio web."
+        },
+        {
+          "id": "misael-ramos",
+          "background": "Analista de negocios y exempleado estatal. Ramos es candidato en la segunda vuelta para el Distrito 1 del Concejo Municipal de Austin. Destaca siete años en la junta directiva de Blackland Community Development Corporation, unos tres de ellos como presidente.",
+          "housing": "Ramos dice que la ciudad debe esforzarse a propósito en construir viviendas muy asequibles y hacer que construir sea más barato para quienes desarrollan viviendas asequibles. Dice que esto incluirá abogar por una enmienda de superposición de equidad en HOME, préstamos perdonables para unidades de vivienda accesorias (ADU) y crear herramientas para la vivienda social.",
+          "homelessness": "Ramos dice que la ciudad debe invertir plenamente en los servicios sociales de Austin Public Health como medidas preventivas para evitar que miembros de la comunidad se queden sin hogar.",
+          "transit": "Ramos dice que apoya Project Connect. Dice que abogará por mejores conexiones de autobús de este a oeste y por más fondos contra el desplazamiento en las futuras fases de Project Connect.",
+          "public_safety": "Los materiales de campaña de Ramos dicen que desde hace mucho tiempo ha abogado por la rendición de cuentas de la policía y por estrategias de seguridad pública basadas en la opinión de la comunidad.",
+          "affordability": "Ramos dice que quiere bajar los costos para las familias trabajadoras. Su campaña dice que Austin debería gastar menos en consultores y contratos privados y más en recursos y servicios públicos.",
+          "endorsements": "Respaldado por los Socialistas Democráticos de América (National Democratic Socialists of America), Austin Sierra Club, Sunrise Movement ATX, el reverendo Darryl Horton y la miembro de la Junta Directiva de AISD Candace Hunter."
+        }
+      ],
+      "voice_summaries": [
+        "El representante federal Joaquin Castro aparece entre los respaldos de Goodwin en su sitio web de campaña.",
+        "El representante federal Greg Casar aparece entre los respaldos de Goodwin en su sitio web de campaña.",
+        "El sindicato de trabajadores de la ciudad aparece entre los respaldos de Goodwin en su sitio web de campaña.",
+        "Giffords PAC aparece entre los respaldos de Goodwin en su sitio web de campaña.",
+        "Los Socialistas Democráticos de América (National Democratic Socialists of America) aparecen entre los respaldos de Ramos en su sitio web de campaña.",
+        "Austin Sierra Club aparece entre los respaldos de Ramos en su sitio web de campaña.",
+        "Sunrise Movement ATX aparece entre los respaldos de Ramos en su sitio web de campaña.",
+        "La miembro de la Junta Directiva de AISD Candace Hunter aparece entre los respaldos de Ramos en su sitio web de campaña."
+      ]
+    },
+    "zh": {
+      "office": "奥斯汀市议会第1区",
+      "candidates": [
+        {
+          "id": "amber-k-goodwin",
+          "background": "前特拉维斯县助理地区检察官。Goodwin于2022年至2026年担任特拉维斯县助理地区检察官。她表示自己曾担任奥斯汀首个枪支暴力工作组的主席。",
+          "housing": "她的竞选网站列出，她支持土地使用和分区改革，以及能为工薪家庭提供深度可负担住房的密度奖励计划。",
+          "homelessness": "Goodwin表示，她希望为无家可归者提供心理健康服务。她还表示希望建立一个社区健康中心。",
+          "transit": null,
+          "public_safety": "Goodwin表示，她将建立一个公共安全数据面板，展示市政府如何使用公共资金，并将犯罪率与市政府的投入进行对比跟踪。",
+          "affordability": "Goodwin表示，她将召集社区合作伙伴，以全面的方式解决生活负担问题。她表示将加强奥斯汀社区土地信托，让首次购房者更容易拥有住房。",
+          "endorsements": "据她的网站显示，获得Castro、Casar、市政员工工会、Giffords PAC和奥斯汀房地产经纪人协会的支持。"
+        },
+        {
+          "id": "misael-ramos",
+          "background": "商业分析师，前州政府雇员。Ramos是奥斯汀市议会第1区决选的候选人。他提到自己曾在Blackland社区发展公司董事会任职七年，其中约三年担任主席。",
+          "housing": "Ramos表示，市政府应有计划地建设深度可负担住房，并降低可负担住房开发商的建设成本。他表示，这将包括倡导在HOME计划中加入公平叠加修正案、为附属住宅单元（ADU）提供可免除贷款，以及开发社会住房工具。",
+          "homelessness": "Ramos表示，市政府必须全力投资奥斯汀公共卫生局下属的社会服务，作为预防措施，防止社区居民陷入无家可归的境地。",
+          "transit": "Ramos表示他支持Project Connect。他表示将倡导改善东西向公交连接，并在Project Connect未来阶段争取更多防止居民被迫迁离的资金。",
+          "public_safety": "Ramos的竞选材料称，他长期倡导警察问责，以及以社区意见为基础的公共安全策略。",
+          "affordability": "Ramos表示，他希望为工薪家庭降低生活成本。他的竞选团队表示，奥斯汀应减少在私人顾问和合同上的支出，增加对公共资源和服务的投入。",
+          "endorsements": "获得美国民主社会主义者全国组织、奥斯汀塞拉俱乐部、Sunrise Movement ATX、Darryl Horton牧师和奥斯汀独立学区（AISD）董事会成员Candace Hunter的支持。"
+        }
+      ],
+      "voice_summaries": [
+        "美国众议员Joaquin Castro被列入Goodwin竞选网站上的支持者名单。",
+        "美国众议员Greg Casar被列入Goodwin竞选网站上的支持者名单。",
+        "市政员工工会被列入Goodwin竞选网站上的支持者名单。",
+        "Giffords PAC被列入Goodwin竞选网站上的支持者名单。",
+        "美国民主社会主义者全国组织被列入Ramos竞选网站上的支持者名单。",
+        "奥斯汀塞拉俱乐部被列入Ramos竞选网站上的支持者名单。",
+        "Sunrise Movement ATX被列入Ramos竞选网站上的支持者名单。",
+        "奥斯汀独立学区（AISD）董事会成员Candace Hunter被列入Ramos竞选网站上的支持者名单。"
+      ]
+    },
+    "ar": {
+      "office": "مجلس مدينة أوستن، الدائرة 1",
+      "candidates": [
+        {
+          "id": "amber-k-goodwin",
+          "background": "مساعدة سابقة للمدعي العام في مقاطعة ترافيس. عملت غودوين مساعدةً للمدعي العام في مقاطعة ترافيس من عام 2022 إلى عام 2026. وتقول إنها ترأست أول فريق عمل لمكافحة العنف المسلح في أوستن.",
+          "housing": "يذكر موقع حملتها دعمها لإصلاحات استخدام الأراضي وتقسيم المناطق، ولبرامج حوافز الكثافة السكنية التي توفر منازل ميسورة التكلفة جدًا للأسر العاملة.",
+          "homelessness": "تقول غودوين إنها تريد توفير خدمات الصحة النفسية للأشخاص الذين لا مأوى لهم. وتقول أيضًا إنها تريد إنشاء مركز صحي مجتمعي.",
+          "transit": null,
+          "public_safety": "تقول غودوين إنها ستنشئ لوحة بيانات للسلامة العامة توضح كيف تنفق المدينة المال العام، وتتابع معدلات الجريمة مقارنةً باستثمارات المدينة.",
+          "affordability": "تقول غودوين إنها ستجمع الشركاء المجتمعيين معًا لاتباع نهج شامل في معالجة غلاء المعيشة. وتقول إنها ستعزز صندوق الأراضي المجتمعي في أوستن لجعل تملّك المنازل أسهل منالًا لمن يشترون لأول مرة.",
+          "endorsements": "حصلت على تأييد كاسترو، وكاسار، ونقابة عمال المدينة، ولجنة العمل السياسي Giffords PAC، ومجلس الوسطاء العقاريين في أوستن، وفقًا لموقعها الإلكتروني."
+        },
+        {
+          "id": "misael-ramos",
+          "background": "محلل أعمال وموظف حكومي سابق في الولاية. راموس مرشح في جولة الإعادة لانتخابات مجلس مدينة أوستن عن الدائرة 1. ويشير إلى أنه قضى سبع سنوات في مجلس إدارة مؤسسة بلاكلاند للتنمية المجتمعية، منها نحو ثلاث سنوات رئيسًا للمجلس.",
+          "housing": "يقول راموس إن على المدينة أن تعمل بشكل مقصود على بناء مساكن ميسورة التكلفة جدًا، وأن تخفّض تكاليف البناء على مطوري المساكن الميسورة. ويقول إن ذلك سيشمل الدعوة إلى تعديل يضيف طبقة للعدالة (equity overlay) في برنامج HOME، وتقديم قروض قابلة للإعفاء لبناء الوحدات السكنية الملحقة (ADUs)، وتطوير أدوات للإسكان الاجتماعي.",
+          "homelessness": "يقول راموس إن على المدينة أن تستثمر بالكامل في الخدمات الاجتماعية التابعة لهيئة الصحة العامة في أوستن كإجراءات وقائية تمنع أفراد المجتمع من الوقوع في التشرد.",
+          "transit": "يقول راموس إنه يدعم مشروع Project Connect. ويقول إنه سيدعو إلى تحسين خطوط الحافلات بين الشرق والغرب، وإلى زيادة التمويل المخصص لمنع تهجير السكان في المراحل المقبلة من المشروع.",
+          "public_safety": "تقول مواد حملة راموس إنه دعا منذ فترة طويلة إلى محاسبة الشرطة وإلى استراتيجيات للسلامة العامة تستند إلى آراء المجتمع.",
+          "affordability": "يقول راموس إنه يريد خفض التكاليف على الأسر العاملة. وتقول حملته إن على أوستن أن تنفق أقل على المستشارين والعقود الخاصة، وأكثر على الموارد والخدمات العامة.",
+          "endorsements": "حصل على تأييد منظمة الاشتراكيين الديمقراطيين الأمريكيين الوطنية، ونادي سييرا في أوستن، وحركة Sunrise Movement ATX، والقس داريل هورتون، وعضوة مجلس أمناء منطقة أوستن التعليمية المستقلة (AISD) كانديس هانتر."
+        }
+      ],
+      "voice_summaries": [
+        "النائب الأمريكي خواكين كاسترو مذكور ضمن مؤيدي غودوين على موقع حملتها الإلكتروني.",
+        "النائب الأمريكي غريغ كاسار مذكور ضمن مؤيدي غودوين على موقع حملتها الإلكتروني.",
+        "نقابة عمال المدينة مذكورة ضمن مؤيدي غودوين على موقع حملتها الإلكتروني.",
+        "لجنة العمل السياسي Giffords PAC مذكورة ضمن مؤيدي غودوين على موقع حملتها الإلكتروني.",
+        "منظمة الاشتراكيين الديمقراطيين الأمريكيين الوطنية مذكورة ضمن مؤيدي راموس على موقع حملته الإلكتروني.",
+        "نادي سييرا في أوستن مذكور ضمن مؤيدي راموس على موقع حملته الإلكتروني.",
+        "حركة Sunrise Movement ATX مذكورة ضمن مؤيدي راموس على موقع حملته الإلكتروني.",
+        "عضوة مجلس أمناء منطقة أوستن التعليمية المستقلة (AISD) كانديس هانتر مذكورة ضمن مؤيدي راموس على موقع حملته الإلكتروني."
+      ]
+    },
+    "vi": {
+      "office": "Hội đồng Thành phố Austin, Khu vực 1",
+      "candidates": [
+        {
+          "id": "amber-k-goodwin",
+          "background": "Cựu phó biện lý quận Travis. Goodwin là phó biện lý quận Travis từ năm 2022 đến năm 2026. Bà cho biết bà từng làm chủ tịch Lực lượng Đặc nhiệm về Bạo lực Súng đạn đầu tiên của Austin.",
+          "housing": "Trang web vận động tranh cử của bà nêu rõ bà ủng hộ cải cách quy định sử dụng đất và phân vùng, cùng các chương trình thưởng mật độ xây dựng nhằm tạo ra nhà ở giá rất phải chăng cho các gia đình lao động.",
+          "homelessness": "Goodwin cho biết bà muốn có dịch vụ sức khỏe tâm thần cho những người không có nhà ở. Bà cũng cho biết bà muốn xây dựng một trung tâm y tế cộng đồng.",
+          "transit": null,
+          "public_safety": "Goodwin cho biết bà sẽ tạo một bảng thông tin an toàn công cộng để cho thấy thành phố chi tiêu tiền công như thế nào và theo dõi tỷ lệ tội phạm so với các khoản đầu tư của thành phố.",
+          "affordability": "Goodwin cho biết bà sẽ kết nối các đối tác cộng đồng để giải quyết vấn đề chi phí sinh hoạt một cách toàn diện. Bà cho biết bà sẽ củng cố Quỹ Đất Cộng đồng của Austin để giúp người mua nhà lần đầu dễ sở hữu nhà hơn.",
+          "endorsements": "Được Castro, Casar, công đoàn công nhân viên thành phố, Giffords PAC và Hội đồng Môi giới Bất động sản Austin ủng hộ, theo trang web của bà."
+        },
+        {
+          "id": "misael-ramos",
+          "background": "Chuyên viên phân tích kinh doanh và cựu nhân viên tiểu bang. Ramos là ứng cử viên trong cuộc bầu cử vòng hai cho Hội đồng Thành phố Austin, Khu vực 1. Ông nêu bật bảy năm làm thành viên hội đồng quản trị của Blackland Community Development Corporation, trong đó khoảng ba năm làm chủ tịch.",
+          "housing": "Ramos cho biết thành phố nên có chủ đích trong việc xây dựng nhà ở giá rất phải chăng và giảm chi phí xây dựng cho các nhà phát triển nhà ở giá phải chăng. Ông cho biết việc này sẽ bao gồm vận động cho một điều khoản sửa đổi lớp phủ công bằng (equity overlay) trong chương trình HOME, các khoản vay có thể được xóa nợ cho nhà phụ (ADU), và phát triển các công cụ cho nhà ở xã hội.",
+          "homelessness": "Ramos cho biết thành phố phải đầu tư đầy đủ vào các dịch vụ xã hội thuộc Sở Y tế Công cộng Austin như các biện pháp phòng ngừa để giúp người dân trong cộng đồng không rơi vào cảnh vô gia cư.",
+          "transit": "Ramos cho biết ông ủng hộ Project Connect. Ông cho biết ông sẽ vận động cho các tuyến xe buýt đông-tây tốt hơn và thêm ngân quỹ chống di dời dân cư trong các giai đoạn sau của Project Connect.",
+          "public_safety": "Tài liệu vận động tranh cử của Ramos cho biết từ lâu ông đã vận động cho trách nhiệm giải trình của cảnh sát và các chiến lược an toàn công cộng dựa trên ý kiến của cộng đồng.",
+          "affordability": "Ramos cho biết ông muốn giảm chi phí cho các gia đình lao động. Chiến dịch của ông cho rằng Austin nên chi ít hơn cho các nhà tư vấn và hợp đồng tư nhân, và chi nhiều hơn cho các nguồn lực và dịch vụ công.",
+          "endorsements": "Được National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Mục sư Darryl Horton và Ủy viên Hội đồng Quản trị AISD Candace Hunter ủng hộ."
+        }
+      ],
+      "voice_summaries": [
+        "Dân biểu Hoa Kỳ Joaquin Castro có tên trong danh sách ủng hộ Goodwin trên trang web vận động tranh cử của bà.",
+        "Dân biểu Hoa Kỳ Greg Casar có tên trong danh sách ủng hộ Goodwin trên trang web vận động tranh cử của bà.",
+        "Công đoàn công nhân viên thành phố có tên trong danh sách ủng hộ Goodwin trên trang web vận động tranh cử của bà.",
+        "Giffords PAC có tên trong danh sách ủng hộ Goodwin trên trang web vận động tranh cử của bà.",
+        "National Democratic Socialists of America có tên trong danh sách ủng hộ Ramos trên trang web vận động tranh cử của ông.",
+        "Austin Sierra Club có tên trong danh sách ủng hộ Ramos trên trang web vận động tranh cử của ông.",
+        "Sunrise Movement ATX có tên trong danh sách ủng hộ Ramos trên trang web vận động tranh cử của ông.",
+        "Ủy viên Hội đồng Quản trị AISD Candace Hunter có tên trong danh sách ủng hộ Ramos trên trang web vận động tranh cử của ông."
+      ]
+    }
+  },
+  "sources_searched": [
+    "https://www.statesman.com/news/politics/elections/local/article/austin-city-council-district-1-runoff-election-22499409.php",
+    "https://www.kut.org/politics/2026-11-03/austin-tx-district-1-city-council-election-results-2026",
+    "https://communityimpact.com/southwest-austin-dripping-springs/election/austin-council-candidates-had-nearly-400k-to-spend-ahead-of-dec-12-runoff",
+    "https://www.kut.org/text/politics/2026-11-30/austin-city-council-district-1-runoff-sees-two-candidates-with-similar-goals-but-varied-approaches",
+    "https://www.fox7austin.com/news/austin-city-council-runoff-election-early-voting-underway-3-districts",
+    "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-1-runoff-candidates",
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+    "https://www.austinchronicle.com/news/chronicle-endorsements-for-the-december-12-runoff-election",
+    "https://www.statesman.com/opinion/editorials/article/endorsements-austin-city-council-runoffs-22548751.php"
+  ],
+  "generated_at": "2026-12-12T19:59:48+00:00"
+}

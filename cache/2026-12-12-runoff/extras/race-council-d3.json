@@ -1,0 +1,333 @@
+{
+  "race_id": "council-d3",
+  "election_id": "2026-12-12-runoff",
+  "voices": [
+    {
+      "speaker": "Gavino Fernandez Jr.",
+      "role": "Former District 3 candidate",
+      "candidate": "Neha Shah",
+      "stance": "supports",
+      "summary": "Fernandez, who ran in the November general election for District 3, said he would endorse Shah in the runoff.",
+      "quote": "Gavin “Gavino” Fernandez Jr., who received 6.27%, said he would endorse Shah.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Forward Texas",
+      "role": "Political organization",
+      "candidate": "Neha Shah",
+      "stance": "supports",
+      "summary": "Forward Texas is listed among Shah's endorsements on her campaign website.",
+      "quote": "Shah’s endorsements included Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "League of Independent Voters of Texas",
+      "role": "Advocacy group",
+      "candidate": "Neha Shah",
+      "stance": "supports",
+      "summary": "The League of Independent Voters of Texas is listed among Shah's endorsements on her campaign website.",
+      "quote": "Shah’s endorsements included Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Zilker Neighborhood Association",
+      "role": "Neighborhood association",
+      "candidate": "Neha Shah",
+      "stance": "supports",
+      "summary": "The Zilker Neighborhood Association is listed among Shah's endorsements on her campaign website.",
+      "quote": "Shah’s endorsements included Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association, her website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Joaquin Castro",
+      "role": "U.S. Representative",
+      "candidate": "José Velásquez",
+      "stance": "supports",
+      "summary": "U.S. Rep. Joaquin Castro is listed among Velásquez's endorsements on his campaign website.",
+      "quote": "Velásquez’s endorsements included U.S. Rep. Joaquin Castro, U.S. Rep Greg Casar, An Austin for Everyone and the city workers’ union, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "Greg Casar",
+      "role": "U.S. Representative",
+      "candidate": "José Velásquez",
+      "stance": "supports",
+      "summary": "U.S. Rep. Greg Casar is listed among Velásquez's endorsements on his campaign website.",
+      "quote": "Velásquez’s endorsements included U.S. Rep. Joaquin Castro, U.S. Rep Greg Casar, An Austin for Everyone and the city workers’ union, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "An Austin for Everyone",
+      "role": "Advocacy group",
+      "candidate": "José Velásquez",
+      "stance": "supports",
+      "summary": "An Austin for Everyone is listed among Velásquez's endorsements on his campaign website.",
+      "quote": "Velásquez’s endorsements included U.S. Rep. Joaquin Castro, U.S. Rep Greg Casar, An Austin for Everyone and the city workers’ union, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    },
+    {
+      "speaker": "City workers' union",
+      "role": "Labor union",
+      "candidate": "José Velásquez",
+      "stance": "supports",
+      "summary": "The city workers' union is listed among Velásquez's endorsements on his campaign website.",
+      "quote": "Velásquez’s endorsements included U.S. Rep. Joaquin Castro, U.S. Rep Greg Casar, An Austin for Everyone and the city workers’ union, his website shows.",
+      "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+      "title": "Austin City Council runoffs: Who has endorsed whom?"
+    }
+  ],
+  "headlines": [
+    {
+      "headline": "Runoff to decide Austin City Council Districts 1, 3 and 5",
+      "domain": "kut.org",
+      "url": "https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026",
+      "published": "2026-12-12",
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "Runoff guide; voters heading to polls, no outcome"
+    },
+    {
+      "headline": "Meet the Austin City Council District 3 runoff candidates | East Austin",
+      "domain": "communityimpact.com",
+      "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "'Meet the candidates' introduction"
+    },
+    {
+      "headline": "Austin District 3 election: runoff set for Dec. 12",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-district-3-election-runoff-velasquez-22501337.php",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "Reports November percentages, runoff set; no runoff outcome"
+    },
+    {
+      "headline": "Austin District 3 runoff: What to know about Velásquez, Shah",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/news/article/austin-district-3-runoff-velasquez-shah-22521328.php",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "'Has to do it again' frames runoff factually"
+    },
+    {
+      "headline": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+      "domain": "statesman.com",
+      "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "Both candidates' own statements presented"
+    },
+    {
+      "headline": "2026 Texas runoff elections: Voters decide Austin City Council, Kyle races",
+      "domain": "fox7austin.com",
+      "url": "https://www.fox7austin.com/news/2026-texas-runoff-elections-voters-decide-austin-city-council-kyle-races",
+      "published": null,
+      "tone": "neutral",
+      "subject": null,
+      "tone_reason": "'Voters decide' backstory, no winner stated"
+    }
+  ],
+  "translations": {
+    "en": {
+      "office": "Austin City Council, District 3",
+      "candidates": [
+        {
+          "id": "neha-shah",
+          "background": "Product manager for Expedia Group and tech entrepreneur. Neha Shah is a product manager for Expedia Group and a tech entrepreneur who moved to District 3 eight years ago.",
+          "housing": "Shah says she would reduce permitting bureaucracy to improve housing access and provide funds or resources for repairing or restoring existing homes. She also supports a right-to-return policy for displaced residents.",
+          "homelessness": "Shah's campaign materials say she believes homelessness is driven by a combination of housing costs, domestic violence, job loss and lack of mental health supports, and frame it as a human crisis rather than a law enforcement problem.",
+          "transit": "Shah says she supports reliable, common-sense and accessible transit options to reduce individual car dependency. She also says she would hold Project Connect accountable to taxpayers.",
+          "public_safety": "Shah says she would freeze the APD budget. She also lists a sense of public and community safety, especially to end chronic homelessness, as a key issue.",
+          "affordability": "Shah says she would audit existing bonds before new ones and end corporate tax breaks, like the Dog's Head deal, that lack community benefits.",
+          "endorsements": "Endorsed by Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association. Gavin \"Gavino\" Fernandez Jr. said he would endorse Shah."
+        },
+        {
+          "id": "jose-velasquez",
+          "background": "Incumbent Austin City Council member for District 3, in office since 2022. José Velásquez is the incumbent District 3 council member. He first won the seat in a 2022 runoff and is seeking a second term. He grew up in East Austin and works as a marketing consultant.",
+          "housing": "Velásquez says his top priority if re-elected would be to create more affordable housing on land the city already owns. He also lists building more affordable housing, protecting renters and supporting homeownership among his priorities.",
+          "homelessness": "Velásquez has emphasized a housing-first model for homelessness. On one vote, he said he was voting no to \"the process and the pace.\"",
+          "transit": "Velásquez has said he is excited about Project Connect. He lists transit among the infrastructure items he would prioritize.",
+          "public_safety": "Velásquez says he would invest in first responders while expanding violence prevention, mental health resources, youth programs and community-based solutions.",
+          "affordability": "Velásquez cites extending the Homestead Preservation District's TIRZ while doubling the share of tax increment dedicated to affordable housing. On the budget, he says the city must eliminate waste and protect essential services.",
+          "endorsements": "Endorsed by U.S. Rep. Joaquin Castro, U.S. Rep. Greg Casar, An Austin for Everyone and the city workers' union."
+        }
+      ],
+      "voice_summaries": [
+        "Fernandez, who ran in the November general election for District 3, said he would endorse Shah in the runoff.",
+        "Forward Texas is listed among Shah's endorsements on her campaign website.",
+        "The League of Independent Voters of Texas is listed among Shah's endorsements on her campaign website.",
+        "The Zilker Neighborhood Association is listed among Shah's endorsements on her campaign website.",
+        "U.S. Rep. Joaquin Castro is listed among Velásquez's endorsements on his campaign website.",
+        "U.S. Rep. Greg Casar is listed among Velásquez's endorsements on his campaign website.",
+        "An Austin for Everyone is listed among Velásquez's endorsements on his campaign website.",
+        "The city workers' union is listed among Velásquez's endorsements on his campaign website."
+      ]
+    },
+    "es": {
+      "office": "Concejo Municipal de Austin, Distrito 3",
+      "candidates": [
+        {
+          "id": "neha-shah",
+          "background": "Gerente de producto en Expedia Group y emprendedora de tecnología. Neha Shah es gerente de producto en Expedia Group y emprendedora de tecnología. Se mudó al Distrito 3 hace ocho años.",
+          "housing": "Shah dice que reduciría los trámites para obtener permisos, para mejorar el acceso a la vivienda, y que daría fondos o recursos para reparar o restaurar casas existentes. También apoya una política de derecho a regresar para los residentes desplazados.",
+          "homelessness": "Los materiales de campaña de Shah dicen que ella cree que la falta de vivienda se debe a una combinación del costo de la vivienda, la violencia doméstica, la pérdida de empleo y la falta de apoyo de salud mental. La presentan como una crisis humana y no como un problema policial.",
+          "transit": "Shah dice que apoya opciones de transporte público confiables, sensatas y accesibles para que las personas dependan menos del carro. También dice que haría que Project Connect rinda cuentas a los contribuyentes.",
+          "public_safety": "Shah dice que congelaría el presupuesto del Departamento de Policía de Austin (APD). También menciona como tema clave la sensación de seguridad pública y comunitaria, sobre todo para acabar con la falta de vivienda crónica.",
+          "affordability": "Shah dice que revisaría los bonos existentes antes de aprobar nuevos y que eliminaría las exenciones de impuestos a empresas, como el acuerdo con Dog's Head, que no traen beneficios a la comunidad.",
+          "endorsements": "Respaldada por Forward Texas, League of Independent Voters of Texas y Zilker Neighborhood Association. Gavin \"Gavino\" Fernandez Jr. dijo que respaldaría a Shah."
+        },
+        {
+          "id": "jose-velasquez",
+          "background": "Miembro actual del Concejo Municipal de Austin por el Distrito 3, en el cargo desde 2022. José Velásquez es el concejal actual del Distrito 3. Ganó el puesto por primera vez en una segunda vuelta en 2022 y busca un segundo período. Creció en el este de Austin y trabaja como consultor de mercadeo.",
+          "housing": "Velásquez dice que, si es reelegido, su máxima prioridad sería crear más vivienda asequible en terrenos que la ciudad ya tiene. Entre sus prioridades también menciona construir más vivienda asequible, proteger a los inquilinos y apoyar la compra de vivienda propia.",
+          "homelessness": "Velásquez ha enfatizado el modelo de \"vivienda primero\" para atender la falta de vivienda. En una votación, dijo que votaba en contra por \"el proceso y el ritmo\".",
+          "transit": "Velásquez ha dicho que le entusiasma Project Connect. Incluye el transporte público entre los proyectos de infraestructura que priorizaría.",
+          "public_safety": "Velásquez dice que invertiría en el personal de primera respuesta y a la vez ampliaría la prevención de la violencia, los recursos de salud mental, los programas para jóvenes y las soluciones basadas en la comunidad.",
+          "affordability": "Velásquez menciona extender la zona de reinversión de incremento de impuestos (TIRZ) del Homestead Preservation District y duplicar la parte del incremento de impuestos destinada a vivienda asequible. Sobre el presupuesto, dice que la ciudad debe eliminar el desperdicio y proteger los servicios esenciales.",
+          "endorsements": "Respaldado por el representante federal Joaquin Castro, el representante federal Greg Casar, An Austin for Everyone y el sindicato de trabajadores de la ciudad."
+        }
+      ],
+      "voice_summaries": [
+        "Fernandez, quien se postuló en la elección general de noviembre por el Distrito 3, dijo que respaldaría a Shah en la segunda vuelta.",
+        "Forward Texas aparece entre los respaldos de Shah en su sitio web de campaña.",
+        "League of Independent Voters of Texas aparece entre los respaldos de Shah en su sitio web de campaña.",
+        "Zilker Neighborhood Association aparece entre los respaldos de Shah en su sitio web de campaña.",
+        "El representante federal Joaquin Castro aparece entre los respaldos de Velásquez en su sitio web de campaña.",
+        "El representante federal Greg Casar aparece entre los respaldos de Velásquez en su sitio web de campaña.",
+        "An Austin for Everyone aparece entre los respaldos de Velásquez en su sitio web de campaña.",
+        "El sindicato de trabajadores de la ciudad aparece entre los respaldos de Velásquez en su sitio web de campaña."
+      ]
+    },
+    "zh": {
+      "office": "奥斯汀市议会第3选区",
+      "candidates": [
+        {
+          "id": "neha-shah",
+          "background": "Expedia Group产品经理、科技创业者。Neha Shah是Expedia Group的产品经理，也是一名科技创业者，八年前搬到第3选区。",
+          "housing": "Shah表示，她将减少审批许可方面的繁琐手续，让更多人能获得住房，并为维修或翻新现有住房提供资金或资源。她还支持让被迫迁离的居民享有\"返回权\"的政策。",
+          "homelessness": "Shah的竞选材料称，她认为无家可归问题是由住房成本、家庭暴力、失业和缺乏心理健康支持等多种因素共同造成的，并把它视为一场人道危机，而不是执法问题。",
+          "transit": "Shah表示，她支持可靠、务实且方便使用的公共交通，以减少个人对汽车的依赖。她还表示，将要求Project Connect（城市交通扩建计划）对纳税人负责。",
+          "public_safety": "Shah表示，她将冻结奥斯汀警察局（APD）的预算。她还把公众和社区的安全感，特别是解决长期无家可归问题，列为一项关键议题。",
+          "affordability": "Shah表示，她会在发行新债券之前先审计现有债券，并终止缺乏社区效益的企业减税优惠，例如Dog's Head项目协议。",
+          "endorsements": "获得Forward Texas、League of Independent Voters of Texas（德州独立选民联盟）和Zilker Neighborhood Association（Zilker社区协会）的支持。Gavin \"Gavino\" Fernandez Jr.表示他将支持Shah。"
+        },
+        {
+          "id": "jose-velasquez",
+          "background": "现任奥斯汀市议会第3选区议员，自2022年起任职。José Velásquez是第3选区的现任议员。他在2022年的决选中首次赢得该席位，现在正在争取第二个任期。他在东奥斯汀长大，职业是市场营销顾问。",
+          "housing": "Velásquez表示，如果连任，他的首要任务是在市政府已拥有的土地上建造更多经济适用房。他还把建造更多经济适用房、保护租户和支持居民购房列为他的优先事项。",
+          "homelessness": "Velásquez一直强调以\"住房优先\"模式解决无家可归问题。在一次投票中，他表示自己投反对票是因为反对\"其程序和速度\"。",
+          "transit": "Velásquez曾表示，他对Project Connect（城市交通扩建计划）感到振奋。他把公共交通列为他会优先处理的基础设施项目之一。",
+          "public_safety": "Velásquez表示，他将投资于急救人员，同时扩大暴力预防、心理健康资源、青少年项目和以社区为基础的解决方案。",
+          "affordability": "Velásquez提到，要延长Homestead Preservation District（宅地保护区）的税收增额再投资区（TIRZ），同时把用于经济适用房的税收增额比例提高一倍。在预算方面，他表示市政府必须消除浪费，保障基本服务。",
+          "endorsements": "获得美国国会众议员Joaquin Castro、美国国会众议员Greg Casar、An Austin for Everyone以及市政府职工工会的支持。"
+        }
+      ],
+      "voice_summaries": [
+        "曾参加11月第3选区大选的Fernandez表示，他将在决选中支持Shah。",
+        "Shah的竞选网站将Forward Texas列为其支持者之一。",
+        "Shah的竞选网站将League of Independent Voters of Texas（德州独立选民联盟）列为其支持者之一。",
+        "Shah的竞选网站将Zilker Neighborhood Association（Zilker社区协会）列为其支持者之一。",
+        "Velásquez的竞选网站将美国国会众议员Joaquin Castro列为其支持者之一。",
+        "Velásquez的竞选网站将美国国会众议员Greg Casar列为其支持者之一。",
+        "Velásquez的竞选网站将An Austin for Everyone列为其支持者之一。",
+        "Velásquez的竞选网站将市政府职工工会列为其支持者之一。"
+      ]
+    },
+    "ar": {
+      "office": "مجلس مدينة أوستن، الدائرة 3",
+      "candidates": [
+        {
+          "id": "neha-shah",
+          "background": "مديرة منتجات في مجموعة Expedia Group ورائدة أعمال في مجال التكنولوجيا. نيها شاه مديرة منتجات في مجموعة Expedia Group ورائدة أعمال في مجال التكنولوجيا، انتقلت إلى الدائرة 3 قبل ثماني سنوات.",
+          "housing": "تقول شاه إنها ستقلل من البيروقراطية في إصدار التراخيص لتحسين فرص الحصول على السكن، وستوفر أموالًا أو موارد لإصلاح المنازل القائمة أو ترميمها. وتؤيد أيضًا سياسة \"حق العودة\" للسكان الذين اضطروا إلى ترك منازلهم.",
+          "homelessness": "تقول المواد الدعائية لحملة شاه إنها ترى أن التشرد ينتج عن مجموعة من الأسباب، منها تكاليف السكن والعنف الأسري وفقدان الوظائف ونقص دعم الصحة النفسية، وتصفه بأنه أزمة إنسانية وليس مشكلة تخص تطبيق القانون.",
+          "transit": "تقول شاه إنها تؤيد خيارات نقل عام موثوقة ومنطقية وسهلة الوصول لتقليل الاعتماد على السيارات الخاصة. وتقول أيضًا إنها ستجعل مشروع Project Connect خاضعًا للمساءلة أمام دافعي الضرائب.",
+          "public_safety": "تقول شاه إنها ستجمّد ميزانية شرطة أوستن (APD). وتذكر أيضًا أن الشعور بالأمان العام وأمان المجتمع، خاصة من أجل إنهاء التشرد المزمن، من القضايا الرئيسية بالنسبة لها.",
+          "affordability": "تقول شاه إنها ستراجع السندات القائمة قبل إصدار سندات جديدة، وستنهي الإعفاءات الضريبية للشركات التي لا تعود بفوائد على المجتمع، مثل صفقة Dog's Head.",
+          "endorsements": "حصلت على تأييد Forward Texas، ورابطة الناخبين المستقلين في تكساس (League of Independent Voters of Texas)، ورابطة حي زيلكر (Zilker Neighborhood Association). وقال غافين \"غافينو\" فرنانديز الابن إنه سيؤيد شاه."
+        },
+        {
+          "id": "jose-velasquez",
+          "background": "عضو مجلس مدينة أوستن الحالي عن الدائرة 3، ويشغل المنصب منذ عام 2022. خوسيه فيلاسكيز هو عضو المجلس الحالي عن الدائرة 3. فاز بالمقعد لأول مرة في جولة إعادة عام 2022، ويسعى إلى ولاية ثانية. نشأ في شرق أوستن ويعمل مستشارًا في التسويق.",
+          "housing": "يقول فيلاسكيز إن أولويته الأولى إذا أُعيد انتخابه ستكون توفير المزيد من المساكن ميسورة التكلفة على أراضٍ تملكها المدينة بالفعل. ويذكر أيضًا من بين أولوياته بناء المزيد من المساكن ميسورة التكلفة وحماية المستأجرين ودعم تملّك المنازل.",
+          "homelessness": "أكد فيلاسكيز على نموذج \"السكن أولًا\" لمعالجة التشرد. وفي إحدى عمليات التصويت، قال إنه يصوّت بـ\"لا\" على \"الإجراءات والوتيرة\".",
+          "transit": "قال فيلاسكيز إنه متحمس لمشروع Project Connect. ويذكر النقل العام ضمن مشاريع البنية التحتية التي سيعطيها الأولوية.",
+          "public_safety": "يقول فيلاسكيز إنه سيستثمر في فرق الاستجابة الأولى، مع توسيع برامج منع العنف وموارد الصحة النفسية وبرامج الشباب والحلول المجتمعية.",
+          "affordability": "يشير فيلاسكيز إلى تمديد منطقة إعادة الاستثمار في زيادة الضرائب (TIRZ) الخاصة بمنطقة الحفاظ على المساكن (Homestead Preservation District)، مع مضاعفة حصة الزيادة الضريبية المخصصة للمساكن ميسورة التكلفة. وبشأن الميزانية، يقول إن على المدينة القضاء على الهدر وحماية الخدمات الأساسية.",
+          "endorsements": "حصل على تأييد عضو الكونغرس الأمريكي خواكين كاسترو، وعضو الكونغرس الأمريكي غريغ كاسار، ومنظمة An Austin for Everyone، ونقابة عمال المدينة."
+        }
+      ],
+      "voice_summaries": [
+        "قال فرنانديز، الذي ترشح في الانتخابات العامة في نوفمبر عن الدائرة 3، إنه سيؤيد شاه في جولة الإعادة.",
+        "تظهر Forward Texas ضمن قائمة المؤيدين لشاه على موقع حملتها الإلكتروني.",
+        "تظهر رابطة الناخبين المستقلين في تكساس ضمن قائمة المؤيدين لشاه على موقع حملتها الإلكتروني.",
+        "تظهر رابطة حي زيلكر ضمن قائمة المؤيدين لشاه على موقع حملتها الإلكتروني.",
+        "يظهر عضو الكونغرس الأمريكي خواكين كاسترو ضمن قائمة المؤيدين لفيلاسكيز على موقع حملته الإلكتروني.",
+        "يظهر عضو الكونغرس الأمريكي غريغ كاسار ضمن قائمة المؤيدين لفيلاسكيز على موقع حملته الإلكتروني.",
+        "تظهر منظمة An Austin for Everyone ضمن قائمة المؤيدين لفيلاسكيز على موقع حملته الإلكتروني.",
+        "تظهر نقابة عمال المدينة ضمن قائمة المؤيدين لفيلاسكيز على موقع حملته الإلكتروني."
+      ]
+    },
+    "vi": {
+      "office": "Hội đồng Thành phố Austin, Địa hạt 3",
+      "candidates": [
+        {
+          "id": "neha-shah",
+          "background": "Quản lý sản phẩm tại Expedia Group và doanh nhân công nghệ. Neha Shah là quản lý sản phẩm tại Expedia Group và là một doanh nhân công nghệ, đã chuyển đến Địa hạt 3 cách đây tám năm.",
+          "housing": "Bà Shah nói bà sẽ giảm bớt thủ tục hành chính trong việc cấp giấy phép để giúp người dân dễ tiếp cận nhà ở hơn, và cung cấp tiền hoặc nguồn lực để sửa chữa hoặc phục hồi những căn nhà hiện có. Bà cũng ủng hộ chính sách cho phép những cư dân đã phải dời đi được quyền quay trở lại.",
+          "homelessness": "Tài liệu vận động tranh cử của bà Shah cho biết bà tin rằng tình trạng vô gia cư bắt nguồn từ nhiều yếu tố kết hợp: chi phí nhà ở, bạo lực gia đình, mất việc làm và thiếu hỗ trợ về sức khỏe tâm thần. Tài liệu này coi đây là một cuộc khủng hoảng của con người chứ không phải là vấn đề của ngành thực thi pháp luật.",
+          "transit": "Bà Shah nói bà ủng hộ các lựa chọn giao thông công cộng đáng tin cậy, hợp lý và dễ tiếp cận để giảm sự phụ thuộc vào xe hơi cá nhân. Bà cũng nói bà sẽ buộc Project Connect phải chịu trách nhiệm trước người đóng thuế.",
+          "public_safety": "Bà Shah nói bà sẽ giữ nguyên ngân sách của Sở Cảnh sát Austin (APD). Bà cũng nêu cảm giác an toàn cho công chúng và cộng đồng, đặc biệt là việc chấm dứt tình trạng vô gia cư kéo dài, là một vấn đề quan trọng.",
+          "affordability": "Bà Shah nói bà sẽ kiểm toán các trái phiếu hiện có trước khi phát hành trái phiếu mới, và chấm dứt các ưu đãi thuế cho doanh nghiệp không mang lại lợi ích cho cộng đồng, chẳng hạn như thỏa thuận Dog's Head.",
+          "endorsements": "Được Forward Texas, League of Independent Voters of Texas và Zilker Neighborhood Association ủng hộ. Ông Gavin \"Gavino\" Fernandez Jr. cho biết ông sẽ ủng hộ bà Shah."
+        },
+        {
+          "id": "jose-velasquez",
+          "background": "Đương kim thành viên Hội đồng Thành phố Austin của Địa hạt 3, tại nhiệm từ năm 2022. José Velásquez là đương kim thành viên hội đồng của Địa hạt 3. Ông giành được ghế này lần đầu trong cuộc bầu cử vòng hai năm 2022 và đang tranh cử nhiệm kỳ thứ hai. Ông lớn lên ở East Austin và làm cố vấn tiếp thị.",
+          "housing": "Ông Velásquez nói ưu tiên hàng đầu của ông nếu tái đắc cử là xây thêm nhà ở giá phải chăng trên đất mà thành phố đã sở hữu. Ông cũng nêu việc xây thêm nhà ở giá phải chăng, bảo vệ người thuê nhà và hỗ trợ việc sở hữu nhà trong số các ưu tiên của mình.",
+          "homelessness": "Ông Velásquez đã nhấn mạnh mô hình \"nhà ở trước tiên\" để giải quyết tình trạng vô gia cư. Trong một lần biểu quyết, ông nói ông bỏ phiếu KHÔNG vì \"quy trình và tốc độ\".",
+          "transit": "Ông Velásquez từng nói ông rất hào hứng về Project Connect. Ông nêu giao thông công cộng là một trong những hạng mục cơ sở hạ tầng mà ông sẽ ưu tiên.",
+          "public_safety": "Ông Velásquez nói ông sẽ đầu tư cho lực lượng ứng cứu đầu tiên, đồng thời mở rộng các chương trình phòng chống bạo lực, nguồn hỗ trợ sức khỏe tâm thần, chương trình cho thanh thiếu niên và các giải pháp dựa vào cộng đồng.",
+          "affordability": "Ông Velásquez nêu việc gia hạn Khu Tái đầu tư Tăng thu Thuế (TIRZ) của Homestead Preservation District, đồng thời tăng gấp đôi phần tiền thuế tăng thêm dành cho nhà ở giá phải chăng. Về ngân sách, ông nói thành phố phải loại bỏ lãng phí và bảo vệ các dịch vụ thiết yếu.",
+          "endorsements": "Được Dân biểu Hoa Kỳ Joaquin Castro, Dân biểu Hoa Kỳ Greg Casar, An Austin for Everyone và công đoàn nhân viên thành phố ủng hộ."
+        }
+      ],
+      "voice_summaries": [
+        "Ông Fernandez, người đã tranh cử ghế Địa hạt 3 trong cuộc tổng tuyển cử tháng 11, cho biết ông sẽ ủng hộ bà Shah trong cuộc bầu cử vòng hai.",
+        "Forward Texas có tên trong danh sách ủng hộ bà Shah trên trang web tranh cử của bà.",
+        "League of Independent Voters of Texas có tên trong danh sách ủng hộ bà Shah trên trang web tranh cử của bà.",
+        "Zilker Neighborhood Association có tên trong danh sách ủng hộ bà Shah trên trang web tranh cử của bà.",
+        "Dân biểu Hoa Kỳ Joaquin Castro có tên trong danh sách ủng hộ ông Velásquez trên trang web tranh cử của ông.",
+        "Dân biểu Hoa Kỳ Greg Casar có tên trong danh sách ủng hộ ông Velásquez trên trang web tranh cử của ông.",
+        "An Austin for Everyone có tên trong danh sách ủng hộ ông Velásquez trên trang web tranh cử của ông.",
+        "Công đoàn nhân viên thành phố có tên trong danh sách ủng hộ ông Velásquez trên trang web tranh cử của ông."
+      ]
+    }
+  },
+  "sources_searched": [
+    "https://www.kut.org/politics/2026-11-03/austin-tx-district-3-city-council-election-results-2026",
+    "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
+    "https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026",
+    "https://www.fox7austin.com/news/2026-texas-runoff-elections-voters-decide-austin-city-council-kyle-races",
+    "https://www.kut.org/text/politics/2026-11-30/austin-city-council-district-3-runoff-where-velasquez-and-shah-differ",
+    "https://communityimpact.com/southwest-austin-dripping-springs/election/austin-council-candidates-had-nearly-400k-to-spend-ahead-of-dec-12-runoff",
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
+    "https://www.statesman.com/opinion/editorials/article/endorsements-austin-city-council-runoffs-22548751.php",
+    "https://www.kvue.com/article/news/politics/vote-texas/austin-city-council-seats-runoff-election/269-f65f026c-1f75-4d4a-ae69-c94ce6ee465f",
+    "https://www.statesman.com/news/article/austin-district-3-runoff-velasquez-shah-22521328.php",
+    "https://www.austinchronicle.com/news/three-out-of-five-austin-city-council-races-go-to-runoff"
+  ],
+  "generated_at": "2026-12-12T19:59:53+00:00"
+}
