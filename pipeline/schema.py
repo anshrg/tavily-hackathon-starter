@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
@@ -102,6 +103,8 @@ class Election(BaseModel):
 # ---------- helpers (safe to use everywhere) ----------
 
 def slug(text: str) -> str:
+    """'José Velásquez' -> 'jose-velasquez' (accents folded, so ids are stable ASCII)."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 

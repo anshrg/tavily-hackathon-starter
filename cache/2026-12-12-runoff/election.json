@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-12-runoff",
+  "name": "City of Austin Council Runoff Election, December 12, 2026",
+  "date": "2026-12-12",
+  "official_url": "https://votetravis.gov/current-election-information/current-election",
+  "races": [
+    {
+      "id": "council-d1",
+      "office": "Austin City Council, District 1",
+      "candidate_ids": [
+        "amber-k-goodwin",
+        "misael-ramos"
+      ],
+      "source": {
+        "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",
+        "title": "City of Austin Notice of Runoff Election (Ordinance 20261117-004)",
+        "quote": "At the election there shall be elected by majority vote of the qualified voters of District 1 a City Council Member for District 1."
+      }
+    },
+    {
+      "id": "council-d3",
+      "office": "Austin City Council, District 3",
+      "candidate_ids": [
+        "neha-shah",
+        "jose-velasquez"
+      ],
+      "source": {
+        "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",
+        "title": "City of Austin Notice of Runoff Election (Ordinance 20261117-004)",
+        "quote": "At the election there shall be elected by majority vote of the qualified voters of District 1 a City Council Member for District 1."
+      }
+    },
+    {
+      "id": "council-d5",
+      "office": "Austin City Council, District 5",
+      "candidate_ids": [
+        "ryan-alter",
+        "david-weinberg"
+      ],
+      "source": {
+        "url": "https://votetravis.gov/wp-content/uploads/CoA_Notice-of-Election.pdf",
+        "title": "City of Austin Notice of Runoff Election (Ordinance 20261117-004)",
+        "quote": "At the election there shall be elected by majority vote of the qualified voters of District 1 a City Council Member for District 1."
+      }
+    }
+  ],
+  "proposition_ids": []
+}
