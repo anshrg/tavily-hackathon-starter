@@ -24,10 +24,10 @@ little coverage and many people don't know they have one. And the ballot itself 
 → show Prop A's official wording ("THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000…").
 
 **0:15 – Today's ballot (45s)**
-- The app opens on **today's runoff**. Point at the green "Voting today?" box: hours, any polling
-  site, and what ID to bring.
-- Type an address into **What's on my ballot?**: `5800 Manchaca Rd, Austin, TX 78745` → District 5
-  → only that race. Then try City Hall, `301 W 2nd St, Austin, TX 78701` → "District 9 has no council
+- Start on the **landing page** (Lady Bird Lake photo): "Today: City of Austin Council Runoff · polls open".
+- Type `5800 Manchaca Rd, Austin, TX 78745` → **Show my ballot** → straight to your District 5 race.
+  Point at the green "Voting today?" box: hours, any polling site, and what ID to bring.
+- On the ballot page, change the address: Then try City Hall, `301 W 2nd St, Austin, TX 78701` → "District 9 has no council
   race on this ballot" (useful: most Austinites don't have a runoff today).
   Other demo addresses: D1 `1100 E 7th St, Austin, TX 78702` · D3 `2400 E Cesar Chavez St, Austin, TX 78702`.
 - Scroll one race (D3 or D5): two candidates side by side on the *same* five issues. Point at one
@@ -35,7 +35,7 @@ little coverage and many people don't know they have one. And the ballot itself 
 - Click a **Sources** link, then the **Quotes** button: "Every claim links to the exact sentence it came from."
 
 **1:00 – A proposition, decoded (30s)**
-- Switch to **Nov 3, 2026 General**, then Prop A: official wording on the left, plain English on the right.
+- Switch to **Nov 3, 2026 General**: the "On this ballot" contents box lists all 10. Click Prop A: official wording on the left, plain English on the right.
 - Read **YES means / NO means** and **Cost** ("about $8.14 a year on a $100k home"), and open the
   Quotes: "That's quoted from the City's own election order."
 

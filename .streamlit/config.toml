@@ -128,3 +128,6 @@ textColor = "#EEE8DE"
 borderColor = "#342E26"
 primaryColor = "#C8501E"
 linkColor = "#F0956A"
+
+[server]
+enableStaticServing = true  # serves static/ (landing-page photo) at app/static/
