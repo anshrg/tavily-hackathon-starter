@@ -1,19 +1,24 @@
 """Landing page (owner: C)."""
 
+import base64
 from datetime import date
+from pathlib import Path
 
 import streamlit as st
 
 from pipeline.schema import list_elections, load_election
 from ui_shared import PHOTO_CREDIT, VOTING_INFO
 
-# Background photo on the hero card. CSS is scoped to this container's key (.st-key-hero).
+# Background photo on the hero card, embedded as a data URI so it needs no static-file serving.
+# CSS is scoped to this container's key (.st-key-hero).
+PHOTO = Path(__file__).resolve().parent.parent / "static" / "austin-waterfront-1600.jpg"
+photo_uri = "data:image/jpeg;base64," + base64.b64encode(PHOTO.read_bytes()).decode()
 st.html("""
 <style>
 .st-key-hero {
   background:
     linear-gradient(180deg, rgba(20, 14, 8, 0.62) 0%, rgba(20, 14, 8, 0.38) 55%, rgba(20, 14, 8, 0.70) 100%),
-    url("app/static/austin-waterfront.jpg") center 40% / cover no-repeat;
+    url("PHOTO_URI") center 40% / cover no-repeat;
   border-radius: 1.25rem;
   padding: 4.5rem 3rem 3rem 3rem;
   min-height: 62vh;
@@ -22,7 +27,7 @@ st.html("""
 .st-key-hero h1, .st-key-hero p, .st-key-hero label, .st-key-hero [data-testid="stMarkdownContainer"] { color: #FFF8EE; }
 .st-key-hero h1 { font-size: 3.4rem; line-height: 1.1; }
 </style>
-""")
+""".replace("PHOTO_URI", photo_uri))
 
 # Today's (or the next) election, for the "polls are open" line.
 upcoming = [e for e in list_elections() if e != "sample" and e >= date.today().isoformat()]
