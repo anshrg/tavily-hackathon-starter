@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "refreshed": "Sat Dec 12 02:04 PM",
+  "by_day": [
+    {
+      "day": "11/30",
+      "early": 845,
+      "election_day": 0,
+      "total": 846
+    },
+    {
+      "day": "12/1",
+      "early": 1029,
+      "election_day": 0,
+      "total": 1031
+    },
+    {
+      "day": "12/2",
+      "early": 1067,
+      "election_day": 0,
+      "total": 1067
+    },
+    {
+      "day": "12/3",
+      "early": 1033,
+      "election_day": 0,
+      "total": 1038
+    },
+    {
+      "day": "12/4",
+      "early": 1197,
+      "election_day": 0,
+      "total": 1201
+    },
+    {
+      "day": "12/5",
+      "early": 900,
+      "election_day": 0,
+      "total": 901
+    },
+    {
+      "day": "12/6",
+      "early": 501,
+      "election_day": 0,
+      "total": 502
+    },
+    {
+      "day": "12/7",
+      "early": 1254,
+      "election_day": 0,
+      "total": 1256
+    },
+    {
+      "day": "12/8",
+      "early": 2032,
+      "election_day": 0,
+      "total": 2041
+    },
+    {
+      "day": "12/12",
+      "early": 0,
+      "election_day": 2920,
+      "total": 2931
+    }
+  ],
+  "total": 12814,
+  "registered": 267997,
+  "precincts": 106,
+  "today_hourly": [
+    {
+      "hour": "7 AM",
+      "checkins": 133
+    },
+    {
+      "hour": "8 AM",
+      "checkins": 159
+    },
+    {
+      "hour": "9 AM",
+      "checkins": 355
+    },
+    {
+      "hour": "10 AM",
+      "checkins": 498
+    },
+    {
+      "hour": "11 AM",
+      "checkins": 521
+    },
+    {
+      "hour": "12 PM",
+      "checkins": 622
+    },
+    {
+      "hour": "1 PM",
+      "checkins": 585
+    },
+    {
+      "hour": "2 PM (so far)",
+      "checkins": 47
+    }
+  ],
+  "source": "https://updates.electionlink.net/widgets/travistx/2026-12-12/EarlyVotingTable.html"
+}

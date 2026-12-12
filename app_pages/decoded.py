@@ -14,6 +14,7 @@ import streamlit as st
 
 from demo.decoder_extras import LANGUAGES, TOPICS, Extras, Localized, load_extras
 from demo.runoff_extras import load_race_extras
+from demo.turnout import live_or_cached
 from pipeline.schema import CACHE_DIR, ISSUES, list_elections, load_candidate, load_election, load_proposition
 
 # ---------- UI strings (en / es / vi / zh) ----------
@@ -352,12 +353,115 @@ def quote_popover(ct, key: str) -> None:
                 st.caption(f"[{c.title or domain(c.url)}]({c.url})")
 
 
+
+# ---------- live turnout ----------
+
+TURNOUT_T = {
+    "live_title": {"en": "Live turnout", "es": "Participación en vivo", "zh": "实时投票率", "ar": "نسبة المشاركة مباشرة",
+                   "vi": "Tỷ lệ đi bầu trực tiếp"},
+    "live": {"en": "LIVE", "es": "EN VIVO", "zh": "直播", "ar": "مباشر", "vi": "TRỰC TIẾP"},
+    "snapshot": {"en": "saved snapshot", "es": "copia guardada", "zh": "已保存的快照", "ar": "نسخة محفوظة", "vi": "bản lưu"},
+    "updated": {"en": "county update", "es": "actualización del condado", "zh": "县政府更新", "ar": "تحديث المقاطعة",
+                "vi": "quận cập nhật"},
+    "have_voted": {"en": "have voted", "es": "han votado", "zh": "人已投票", "ar": "صوّتوا", "vi": "người đã bỏ phiếu"},
+    "of_reg": {"en": "of {r:,} registered voters", "es": "de {r:,} votantes registrados", "zh": "占{r:,}名登记选民",
+               "ar": "من {r:,} ناخباً مسجلاً", "vi": "trên {r:,} cử tri đã đăng ký"},
+    "one_in": {"en": "About 1 in {n} registered voters is deciding today's runoffs.",
+               "es": "Cerca de 1 de cada {n} votantes registrados está decidiendo las segundas vueltas de hoy.",
+               "zh": "大约每{n}名登记选民中只有1人在决定今天的决选结果。",
+               "ar": "نحو واحد من كل {n} ناخبين مسجلين يحسم جولات الإعادة اليوم.",
+               "vi": "Khoảng 1 trên {n} cử tri đã đăng ký đang quyết định các cuộc bầu vòng hai hôm nay."},
+    "per100": {"en": "Out of every 100 registered voters", "es": "De cada 100 votantes registrados", "zh": "每100名登记选民中",
+               "ar": "من كل 100 ناخب مسجل", "vi": "Trong mỗi 100 cử tri đã đăng ký"},
+    "voted": {"en": "voted", "es": "votaron", "zh": "已投票", "ar": "صوّتوا", "vi": "đã bỏ phiếu"},
+    "by_day": {"en": "Votes by day", "es": "Votos por día", "zh": "每日投票数", "ar": "الأصوات يومياً", "vi": "Số phiếu theo ngày"},
+    "by_hour": {"en": "Today, hour by hour", "es": "Hoy, hora por hora", "zh": "今天每小时", "ar": "اليوم ساعة بساعة",
+                "vi": "Hôm nay, theo từng giờ"},
+    "votes": {"en": "Votes", "es": "Votos", "zh": "票数", "ar": "الأصوات", "vi": "Số phiếu"},
+    "turnout_note": {"en": "Unofficial turnout from Travis County Elections, for the whole county runoff (Austin Districts 1, 3 and 5, plus Pflugerville and Manor). Refreshes every 2 minutes; numbers can change.",
+                     "es": "Participación no oficial de Elecciones del Condado de Travis, para toda la segunda vuelta del condado (distritos 1, 3 y 5 de Austin, Pflugerville y Manor). Se actualiza cada 2 minutos.",
+                     "zh": "特拉维斯县选举办公室的非官方投票数据，涵盖全县决选（奥斯汀第1、3、5区及Pflugerville和Manor）。每2分钟刷新，数字可能变动。",
+                     "ar": "بيانات مشاركة غير رسمية من إدارة انتخابات مقاطعة ترافيس لكامل جولة الإعادة (دوائر أوستن 1 و3 و5 وبفلوغرفيل ومانور). تُحدّث كل دقيقتين.",
+                     "vi": "Số liệu không chính thức từ Văn phòng Bầu cử Quận Travis cho toàn bộ cuộc bầu vòng hai (Quận 1, 3, 5 của Austin, Pflugerville và Manor). Cập nhật mỗi 2 phút."},
+    "table": {"en": "Show the numbers", "es": "Ver los números", "zh": "查看数据", "ar": "اعرض الأرقام", "vi": "Xem số liệu"},
+}
+for k, v in TURNOUT_T.items():
+    T[k] = v
+ACCENT = "#C8553D"  # the app's brand accent (also the tweet-card avatar)
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def _turnout(reid: str, date: str):
+    return live_or_cached(reid, date)
+
+
+@st.fragment(run_every=120)
+def turnout_panel(reid: str, date: str) -> None:
+    import altair as alt
+    import pandas as pd
+
+    data, is_live = _turnout(reid, date)
+    if not data or not data.get("registered"):
+        return
+    total, reg = data["total"], data["registered"]
+    pct = 100 * total / reg
+    with st.container(border=True):
+        badge = (f'<span style="background:{ACCENT};color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;'
+                 f'font-weight:700;letter-spacing:.04em;">● {t("live", lang)}</span>' if is_live else
+                 f'<span style="opacity:.7;font-size:.85rem;">{t("snapshot", lang)}</span>')
+        st.html(f'<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">'
+                f'<span style="font-size:1.25rem;font-weight:600;">{t("live_title", lang)}</span>{badge}'
+                f'<span style="opacity:.6;font-size:.85rem;">{t("updated", lang)}: {data["refreshed"]}</span></div>')
+        left, right = st.columns([2, 3], gap="large")
+        with left:
+            st.html(f'<div style="font-size:3.2rem;font-weight:700;line-height:1;">{total:,}</div>'
+                    f'<div style="font-size:1.05rem;margin-top:4px;">{t("have_voted", lang)} · '
+                    f'<b>{pct:.1f}%</b> {t("of_reg", lang, r=reg)}</div>')
+            st.markdown(f"**{t('one_in', lang, n=round(reg / total))}**")
+        with right:
+            filled = max(1, round(pct))
+            dots = "".join(
+                f'<span style="width:14px;height:14px;border-radius:50%;display:inline-block;'
+                f'{"background:" + ACCENT if i < filled else "border:1.5px solid rgba(128,128,128,.45)"};"></span>'
+                for i in range(100))
+            st.html(f'<div style="font-size:.9rem;opacity:.8;margin-bottom:6px;">{t("per100", lang)}: '
+                    f'<b style="color:inherit">{filled} {t("voted", lang)}</b></div>'
+                    f'<div role="img" aria-label="{filled} of 100 registered voters have voted" '
+                    f'style="display:grid;grid-template-columns:repeat(20,14px);gap:5px;">{dots}</div>')
+        c1, c2 = st.columns(2, gap="large")
+        votes = t("votes", lang)
+        day_df = pd.DataFrame(data["by_day"]).rename(columns={"total": votes})
+        bar = dict(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color=ACCENT)
+        with c1:
+            st.caption(t("by_day", lang))
+            st.altair_chart(alt.Chart(day_df).mark_bar(**bar).encode(
+                x=alt.X("day:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
+                y=alt.Y(f"{votes}:Q", title=None),
+                tooltip=[alt.Tooltip("day:N", title=""), alt.Tooltip(f"{votes}:Q", format=",")],
+            ).properties(height=220), use_container_width=True)
+        if data.get("today_hourly"):
+            hour_df = pd.DataFrame(data["today_hourly"]).rename(columns={"checkins": votes})
+            with c2:
+                st.caption(t("by_hour", lang))
+                st.altair_chart(alt.Chart(hour_df).mark_bar(**bar).encode(
+                    x=alt.X("hour:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
+                    y=alt.Y(f"{votes}:Q", title=None),
+                    tooltip=[alt.Tooltip("hour:N", title=""), alt.Tooltip(f"{votes}:Q", format=",")],
+                ).properties(height=220), use_container_width=True)
+        st.caption(f"{t('turnout_note', lang)} [Travis County Elections]({data['source']})")
+        with st.expander(t("table", lang), icon=":material/table:"):
+            st.dataframe(day_df, hide_index=True)
+            if data.get("today_hourly"):
+                st.dataframe(hour_df, hide_index=True)
+
+
 def render_runoff(reid: str) -> None:
     rel = load_election(reid)
     st.success(t("polls_today", lang), icon=":material/how_to_vote:")
     st.markdown(f":material/groups: **{t('turnout', lang)}** "
                 "[Austin Chronicle](https://www.austinchronicle.com/news/2024-12-20/mike-siegel-prevails-over-gary-bledsoe-in-low-turnout-runoff/)")
     st.page_link("app_pages/ballot.py", label=t("which", lang), icon=":material/home_pin:")
+    turnout_panel(reid, rel.date)
     races = rel.races
     if my_district:
         races = [r for r in races if r.id == f"council-d{my_district}"]

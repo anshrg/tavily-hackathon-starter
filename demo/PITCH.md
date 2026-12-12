@@ -25,6 +25,16 @@ Sources, if a judge asks:
 | Travis County ballots are "furnished to voters in English and Spanish" | [Travis County election order](https://votetravis.gov/wp-content/uploads/Order-Regarding-Constitutional-Amendment-Election.pdf) |
 | ~30% of Austinites speak a language other than English at home | Census QuickFacts (29.8%, ACS 2019-23). **Check live before quoting.** |
 
+## Live turnout (15 s, on the "Today's runoff" tab: open with this)
+
+Point at the **LIVE** badge: "This is Travis County's own turnout feed, refreshing every two minutes."
+Read the big number, then the dots: "Out of every 100 registered voters, about 5 have voted. **About
+1 in 21 people is deciding these seats for everyone.**" Hover the hour-by-hour chart: "and here's
+today, hour by hour." Source: Travis County Elections' unofficial turnout widget
+(updates.electionlink.net/widgets/travistx/2026-12-12/). It covers the whole county runoff, including
+Pflugerville and Manor, so don't call it "Austin-only". If the county site is down, the panel shows the
+last saved snapshot and says so.
+
 ## Decoded page, live (60 s): `Decoded` tab in the top nav
 
 1. **"Why this is hard" box.** "We measured it: the official wording reads at **grade 20**. That's
