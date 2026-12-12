@@ -312,11 +312,14 @@ def per_100k(p) -> tuple[float, object] | None:
 
 personal = True
 only_mine = False
+turnout_slot = st.container()  # filled with the live turnout panel further down (owner: Z)
 with st.container(border=True):
     st.markdown(f"**:material/person: {t('about_you', lang)}**")
     d1, d2, d3 = st.columns([1, 2, 2])
     dchoice = d1.selectbox(t("district", lang), [None] + list(range(1, 11)),
                            format_func=lambda d: t("not_sure", lang) if d is None else f"District {d}", key="my_d")
+    if "my_addr" not in st.session_state and st.session_state.get("prefill_address"):
+        st.session_state["my_addr"] = st.session_state["prefill_address"]
     addr = d2.text_input(t("address", lang), key="my_addr", placeholder="301 W 2nd St, Austin, TX")
     my_district: int | None = dchoice
     if addr.strip():
@@ -353,6 +356,11 @@ SUM_T = {
     "n_props": {"en": "{n} of {total} propositions touch your topics", "es": "{n} de {total} propuestas tocan sus temas",
                 "zh": "{total}项提案中有{n}项与您的话题相关", "ar": "{n} من {total} مقترحات تتعلق بمواضيعك",
                 "vi": "{n} trên {total} dự luật liên quan chủ đề của bạn"},
+    "props_tab_n": {"en": "Propositions on your topics ({n} of {total})", "es": "Propuestas sobre sus temas ({n} de {total})",
+                    "zh": "与您话题相关的提案（{total}项中{n}项）", "ar": "مقترحات تخص مواضيعك ({n} من {total})",
+                    "vi": "Dự luật theo chủ đề của bạn ({n}/{total})"},
+    "props_tab_all": {"en": "Nov 3 propositions ({n})", "es": "Propuestas del 3 de nov. ({n})", "zh": "11月3日提案（{n}）",
+                      "ar": "مقترحات 3 نوفمبر ({n})", "vi": "Dự luật ngày 3/11 ({n})"},
     "jump": {"en": "Jump to", "es": "Ir a", "zh": "跳转到", "ar": "انتقل إلى", "vi": "Đi tới"},
     "live_turnout_link": {"en": "Live turnout", "es": "Participación en vivo", "zh": "实时投票率", "ar": "المشاركة مباشرة",
                           "vi": "Tỷ lệ đi bầu trực tiếp"},
@@ -386,7 +394,7 @@ with st.container(border=True):
         race_ = next((r for r in rel_.races if r.id == f"council-d{my_district}"), None)
         if race_:
             st.markdown(f":material/how_to_vote: **{t('race_today', lang)}:** "
-                        f"[{race_.office}: {' vs. '.join(race_.candidate_names)}](#decoded-{race_.id})")
+                        f"{race_.office}: **{' vs. '.join(race_.candidate_names)}**")
         else:
             st.markdown(f":material/info: {t('no_race', lang, d=my_district)}")
     if eid and (mine or home_value):
@@ -395,14 +403,12 @@ with st.container(border=True):
             hits = [(pid, pr) for pid, pr in plist
                     if (x_ := load_extras(eid, pid)) and any(tn.topic in mine for tn in x_.topics)]
             st.markdown(f":material/favorite: **{t('n_props', lang, n=len(hits), total=len(plist))}**"
-                        + (": " + " · ".join(f"[{short(pr.title)}](#decoded-{pid})" for pid, pr in hits) if hits else ""))
+                        + (": " + " · ".join(short(pr.title) for pid, pr in hits) if hits else ""))
         if home_value:
             costs = [(pid, pr, f[0] * home_value / 100_000) for pid, pr in plist if (f := per_100k(pr))]
             if costs:
                 st.markdown(f":material/payments: **{t('cost_line', lang)}:** "
-                            + " · ".join(f"[{short(pr.title)}](#decoded-{pid}) **${c:,.2f}**" for pid, pr, c in costs))
-    st.caption(f":material/south: {t('jump', lang)}: [{t('your_race', lang)}](#your-race) · "
-               f"[{t('props_for_you', lang)}](#props-for-you) · [{t('live_turnout_link', lang)}](#live-turnout)")
+                            + " · ".join(f"{short(pr.title)} **${c:,.2f}**" for pid, pr, c in costs))
 
 # ---------- today's runoff ----------
 
@@ -480,6 +486,8 @@ TURNOUT_T = {
                      "zh": "特拉维斯县选举办公室的非官方投票数据，涵盖全县决选（奥斯汀第1、3、5区及Pflugerville和Manor）。每2分钟刷新，数字可能变动。",
                      "ar": "بيانات مشاركة غير رسمية من إدارة انتخابات مقاطعة ترافيس لكامل جولة الإعادة (دوائر أوستن 1 و3 و5 وبفلوغرفيل ومانور). تُحدّث كل دقيقتين.",
                      "vi": "Số liệu không chính thức từ Văn phòng Bầu cử Quận Travis cho toàn bộ cuộc bầu vòng hai (Quận 1, 3, 5 của Austin, Pflugerville và Manor). Cập nhật mỗi 2 phút."},
+    "by_day_hour": {"en": "Turnout by day and by hour", "es": "Participación por día y por hora", "zh": "按日和按小时的投票情况",
+                    "ar": "المشاركة يومياً وكل ساعة", "vi": "Tỷ lệ đi bầu theo ngày và giờ"},
     "table": {"en": "Show the numbers", "es": "Ver los números", "zh": "查看数据", "ar": "اعرض الأرقام", "vi": "Xem số liệu"},
 }
 for k, v in TURNOUT_T.items():
@@ -526,7 +534,8 @@ def turnout_panel(reid: str, date: str) -> None:
                     f'<b style="color:inherit">{filled} {t("voted", lang)}</b></div>'
                     f'<div role="img" aria-label="{filled} of 100 registered voters have voted" '
                     f'style="display:grid;grid-template-columns:repeat(20,14px);gap:5px;">{dots}</div>')
-        c1, c2 = st.columns(2, gap="large")
+        chart_box = st.expander(t("by_day_hour", lang), icon=":material/bar_chart:")
+        c1, c2 = chart_box.columns(2, gap="large")
         votes = t("votes", lang)
         day_df = pd.DataFrame(data["by_day"]).rename(columns={"total": votes})
         bar = dict(cornerRadiusTopLeft=4, cornerRadiusTopRight=4, color=ACCENT)
@@ -547,7 +556,8 @@ def turnout_panel(reid: str, date: str) -> None:
                     tooltip=[alt.Tooltip("hour:N", title=""), alt.Tooltip(f"{votes}:Q", format=",")],
                 ).properties(height=220), use_container_width=True)
         st.caption(f"{t('turnout_note', lang)} [Travis County Elections]({data['source']})")
-        with st.expander(t("table", lang), icon=":material/table:"):
+        with chart_box:
+            st.caption(t("table", lang))
             st.dataframe(day_df, hide_index=True)
             if data.get("today_hourly"):
                 st.dataframe(hour_df, hide_index=True)
@@ -555,7 +565,6 @@ def turnout_panel(reid: str, date: str) -> None:
 
 def render_runoff(reid: str) -> None:
     rel = load_election(reid)
-    st.subheader(t("your_race", lang), icon=":material/how_to_vote:", anchor="your-race")
     if not my_district:
         st.info(t("pick_district", lang), icon=":material/home_pin:")
         return
@@ -654,14 +663,27 @@ def render_runoff(reid: str) -> None:
                     st.caption(f"[{u}]({u})")
 
 
-for reid in runoff_eids[-1:]:
-    render_runoff(reid)
-    turnout_panel(reid, load_election(reid).date)
+def _n_props() -> tuple[int, int]:
+    pids = election.proposition_ids if election else []
+    if not mine:
+        return len(pids), len(pids)
+    hit = sum(1 for pid in pids if (x_ := load_extras(eid, pid)) and any(tn.topic in mine for tn in x_.topics))
+    return hit, len(pids)
 
-st.space("small")
-st.subheader(t("props_for_you", lang), icon=":material/gavel:", anchor="props-for-you")
-st.caption(t("props_for_you_note", lang))
-if True:
+
+with turnout_slot:
+    for reid in runoff_eids[-1:]:
+        turnout_panel(reid, load_election(reid).date)
+
+_hit, _total = _n_props()
+race_label = t("your_race", lang) + (f" · District {my_district}" if my_district else "")
+props_label = t("props_tab_n", lang, n=_hit, total=_total) if mine else t("props_tab_all", lang, n=_total)
+tab_props, tab_race = st.tabs([f":material/gavel: {props_label}", f":material/how_to_vote: {race_label}"])
+with tab_race:
+    for reid in runoff_eids[-1:]:
+        render_runoff(reid)
+with tab_props:
+    st.caption(t("props_for_you_note", lang))
     props = [(p, load_extras(eid, pid)) for pid in (election.proposition_ids if election else [])
              if (p := load_proposition(eid, pid))]
     props = [(p, x) for p, x in props if x]
@@ -707,6 +729,11 @@ if True:
                     why = L.topic_whys[i] if i < len(L.topic_whys) else tn.why
                     st.caption(f"{topic_label(tn.topic, lang)}: {why}")
 
+            nf = f":gray-badge[{t('not_found', lang)}]"
+            st.markdown(L.plain_english or nf)
+            yes_col, no_col = st.columns(2, gap="large")
+            yes_col.markdown(f":blue-badge[{t('yes', lang)}] {L.yes_means or nf}")
+            no_col.markdown(f":violet-badge[{t('no', lang)}] {L.no_means or nf}")
             st.caption(f":material/chat: {t('tweet_label', lang)}")
             tweet_card(L.tweet)
 

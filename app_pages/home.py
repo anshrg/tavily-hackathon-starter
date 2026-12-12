@@ -99,6 +99,10 @@ with st.container(key="hero", gap="medium"):
     if st.button(ui("browse_all"), icon=":material/list:", type="tertiary"):
         st.session_state["prefill_address"] = ""
         st.switch_page("app_pages/ballot.py")
+    if st.button(ui("personalize_cta"), icon=":material/person_pin:", type="secondary"):  # owner: Z
+        if addr.strip():
+            st.session_state["prefill_address"] = addr
+        st.switch_page("app_pages/decoded.py")
 
 st.space("medium")
 cols = st.columns(3)

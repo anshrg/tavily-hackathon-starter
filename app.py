@@ -9,7 +9,7 @@ st.set_page_config(page_title="Austin Ballot Decoder", page_icon=":material/how_
 
 home = st.Page("app_pages/home.py", title="Home", icon=":material/home:", default=True)
 ballot = st.Page("app_pages/ballot.py", title="Your ballot", icon=":material/how_to_vote:")
-decoded = st.Page("app_pages/decoded.py", title="Decoded", icon=":material/translate:")  # owner: Z
+decoded = st.Page("app_pages/decoded.py", title="For you", icon=":material/person_pin:")  # owner: Z
 ask = st.Page("app_pages/ask.py", title="Ask your ballot", icon=":material/forum:")  # owner: X
 how = st.Page("app_pages/how.py", title="How it works", icon=":material/account_tree:")  # owner: Y
 nav = st.navigation([home, ballot, decoded, ask, how], position="top")

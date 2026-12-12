@@ -34,13 +34,15 @@ Sources, if a judge asks:
 2. **Your ballot (10 s).** It opens on today's runoff. Point at the blue box: "Looking for the
    propositions?" and click **Show the propositions**. Open Prop C: read the official wording (one
    101-word sentence), then the plain-English column next to it.
-3. **Decoded, for you (40 s).** Fill in "About you" live, one click at a time, and point at the
+3. **For you (40 s).** Click **For you** in the top nav (or the "Make it about you" link on Home or Your
+   ballot). Live turnout sits at the top; the propositions tab is open right under the summary. Fill in "About you" live, one click at a time, and point at the
    summary card right under it each time:
    - **District 5** → "On your ballot today: Alter vs. Weinberg."
    - **I own** ($450,000) → "Prop A costs this home up to **$36.63 a year**, Prop B **$4.95**." That's the
      City's own per-$100,000 figure, scaled, with the source linked.
-   - **Taxes** → "3 of 10 propositions touch your topic." Scroll down: the race now shows only each
-     candidate's taxes position. "Tell it what you care about; it never tells you how to vote."
+   - **Taxes** → "3 of 10 propositions touch your topic": the tab now reads "Propositions on your
+     topics (3 of 10)", each with what it does, YES/NO, and your cost. Click the **Your race today** tab:
+     only each candidate's taxes position. "Tell it what you care about; it never tells you how to vote."
    - **"Stays on this page and is never saved."**
 4. **What leaders are saying + In the news (15 s).** Still in District 5: four on-record backers per
    candidate, each with the quote, then real headlines with each outlet's MBFC/AllSides rating. "A
@@ -49,7 +51,7 @@ Sources, if a judge asks:
    something on the ballot doesn't count as a position.
 5. **Tweet card (5 s).** Read Prop A's out loud. It gets the laugh *and* says what the measure does. "The
    joke is only ever about the wording, never about the measure."
-6. **Live turnout (15 s, end on this).** Click **Live turnout** in the jump links. Point at the **LIVE**
+6. **Live turnout (15 s, end on this).** Scroll back to the top of For you. Point at the **LIVE**
    badge: "Travis County's own turnout feed, refreshing every two minutes." Read the big number, then the
    dots: "Out of every 100 registered voters, about 5 have voted. **About 1 in 21 people is deciding
    these seats for everyone.** Polls close at 7."

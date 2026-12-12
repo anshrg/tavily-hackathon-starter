@@ -21,6 +21,7 @@ NOT_FOUND = f":gray-badge[{ui('not_found')}]"
 
 st.title(ui("ballot_title"))
 st.markdown(ui("ballot_tagline"))
+st.page_link("app_pages/decoded.py", label=ui("personalize_cta"), icon=":material/person_pin:")  # owner: Z
 
 
 # ---------- small rendering helpers ----------
