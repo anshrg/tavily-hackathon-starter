@@ -1,0 +1,19 @@
+{
+ "answer": "I can't tell you who to vote for. That choice is yours. To see the District 3 candidates side by side, check the comparison on the \"Your ballot\" page.\n\nOur records list two candidates in this runoff: incumbent José Velásquez will face challenger Neha Shah. :blue-badge[1] Our records cover each candidate's views on housing, homelessness, transit, public safety, taxes and endorsements. I'm happy to walk you through any of those topics.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "José Velásquez (Austin City Council, District 3) · Background",
+   "quote": "“In East and Central Austin’s District 3, incumbent José Velásquez will face challenger Neha Shah.”",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 14 cited records",
+ "question": "Who should I vote for in District 3?",
+ "scope": "council-d3",
+ "kind": "ask",
+ "seconds": 2.5989155769348145,
+ "generated_at": "2026-12-12T19:46:50+00:00"
+}

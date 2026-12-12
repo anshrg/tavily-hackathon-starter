@@ -1,0 +1,35 @@
+{
+ "answer": "Here's what our records show:\n\n- **Supporters:** Tim Staley, executive director of the Austin Public Library Foundation, said it's a much needed project to address the aging facility's needs as one of the most heavily used branches in the system. :blue-badge[1]\n- **Opponents:** Our records don't name anyone who directly opposes the bond. They do note that city staff previously recommended waiting another two years before putting this decision before voters :blue-badge[2], and Mayor Kirk Watson agreed with that move. :blue-badge[2]\n\nFor background, Proposition B would let the city sell up to \\$35 million in bonds for library facilities, with priority given to the existing Hampton at Oak Hill branch and a new Colony Park branch. :blue-badge[3] For more details, visit votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Proposition B: Library facilities bond · Supporters",
+   "quote": "“Tim Staley, executive director of the Austin Public Library Foundation, said it's a much needed project to address the aging facility’s needs as one of the most heavily used branches in the system.”",
+   "urls": [
+    "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Proposition B: Library facilities bond · Opponents",
+   "quote": "“City staff previously recommended waiting another two years before putting this decision before voters.”",
+   "urls": [
+    "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Proposition B: Library facilities bond · A YES vote means",
+   "quote": "A yes vote allows the City Council to sell up to $35 million in bonds for library facilities, with priority given to the existing Hampton at Oak Hill branch and a new Colony Park branch. It also allows the city to levy taxes to pay back the bonds and interest. The ballot states this is a tax increase.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 7 cited records",
+ "question": "Who supports and who opposes Proposition B?",
+ "scope": "prop-b",
+ "kind": "ask",
+ "seconds": 3.8316433429718018,
+ "generated_at": "2026-12-12T19:46:59+00:00"
+}

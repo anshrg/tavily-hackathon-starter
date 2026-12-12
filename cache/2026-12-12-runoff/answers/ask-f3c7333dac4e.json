@@ -1,0 +1,35 @@
+{
+ "answer": "Here is what the two District 5 candidates say about homelessness, based on our records:\n\n- **Ryan Alter:** Alter's campaign themes say he would bring 400+ shelter beds online over the next four years and deliver the hundreds of supportive housing units in the pipeline. :blue-badge[1] He also lists among his top accomplishments increasing shelter and housing capacity to address homelessness :blue-badge[2].\n\n- **David Weinberg:** Weinberg says placing homeless resource centers in one Council district has been a failure and that services should be distributed across the city. :blue-badge[3]",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Ryan Alter (Austin City Council, District 5) · Homelessness",
+   "quote": "Alter's campaign themes say he would bring 400+ shelter beds online over the next four years and deliver the hundreds of supportive housing units in the pipeline.",
+   "urls": [
+    "https://ballotpedia.org/Ryan_Alter"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Ryan Alter (Austin City Council, District 5) · Housing & zoning",
+   "quote": "“He said his top three accomplishments in office were lowering housing costs, protecting the environment and increasing shelter and housing capacity to address homelessness.”",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "David Weinberg (Austin City Council, District 5) · Homelessness",
+   "quote": "Weinberg says placing homeless resource centers in one Council district has been a failure and that services should be distributed across the city.",
+   "urls": [
+    "https://communityimpact.com/southwest-austin-dripping-springs/election/meet-the-austin-city-council-district-5-runoff-candidates"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 14 cited records",
+ "question": "What do the District 5 candidates say about homelessness?",
+ "scope": "council-d5",
+ "kind": "ask",
+ "seconds": 2.2222864627838135,
+ "generated_at": "2026-12-12T19:46:01+00:00"
+}

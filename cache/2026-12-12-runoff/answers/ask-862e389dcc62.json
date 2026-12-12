@@ -1,0 +1,27 @@
+{
+ "answer": "Here's what our records show on homelessness, in the order the candidates are listed:\n\n- **Amber K. Goodwin:** Goodwin says she wants mental health services for people who are unhoused. She also says she wants to build a community health hub. :blue-badge[1]\n- **Misael Ramos:** Ramos says the city must fully invest in social services under Austin Public Health as preventative measures to keep community members from falling into homelessness. :blue-badge[2] He describes these services as ranging \"from vaccines to nutrition\" :blue-badge[2].",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Amber K. Goodwin (Austin City Council, District 1) · Homelessness",
+   "quote": "Goodwin says she wants mental health services for people who are unhoused. She also says she wants to build a community health hub.",
+   "urls": [
+    "https://www.austinchronicle.com/news/district-1-six-candidates-race-to-represent-east-austin"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Misael Ramos (Austin City Council, District 1) · Homelessness",
+   "quote": "Ramos says the city must fully invest in social services under Austin Public Health as preventative measures to keep community members from falling into homelessness.",
+   "urls": [
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 13 cited records",
+ "question": "What do the District 1 candidates say about homelessness?",
+ "scope": "council-d1",
+ "kind": "ask",
+ "seconds": 2.0280370712280273,
+ "generated_at": "2026-12-12T19:46:29+00:00"
+}

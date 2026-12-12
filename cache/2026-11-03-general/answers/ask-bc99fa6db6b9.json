@@ -1,0 +1,35 @@
+{
+ "answer": "A YES vote allows the City Council to sell up to \\$35 million in bonds for library facilities, with priority given to the existing Hampton at Oak Hill branch and a new Colony Park branch. It also allows the city to levy taxes to pay back the bonds and interest. The ballot states this is a tax increase. :blue-badge[1] About \\$20 million would go to renovating and expanding the existing Hampton Branch library at Oak Hill. About \\$15 million would go toward a future Colony Park Branch Library, a new branch in Northeast Austin. :blue-badge[2]\n\nOn cost, our records show:\n- The city estimates interest of \\$26,026,500 (assuming a 6% rate), for a total of \\$61,026,500 in principal and interest paid over 20 years. :blue-badge[3]\n- The estimated maximum yearly tax increase on a home with an appraised value of \\$100,000 is \\$1.10, assuming a \\$20,000 homestead exemption. :blue-badge[3]\n\nYour exact cost depends on your home's value.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Proposition B: Library facilities bond · A YES vote means",
+   "quote": "A yes vote allows the City Council to sell up to $35 million in bonds for library facilities, with priority given to the existing Hampton at Oak Hill branch and a new Colony Park branch. It also allows the city to levy taxes to pay back the bonds and interest. The ballot states this is a tax increase.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Proposition B: Library facilities bond · In plain English",
+   "quote": "Proposition B asks voters whether the City of Austin can borrow up to $35 million by selling bonds for library facilities. These bonds are repaid using property taxes. About $20 million would go to renovating and expanding the existing Hampton Branch library at Oak Hill. About $15 million would go toward a future Colony Park Branch Library, a new branch in Northeast Austin. Improvements may include more library space, renovations, and other building upgrades.",
+   "urls": [
+    "https://www.austintexas.gov/Bond2026"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Proposition B: Library facilities bond · Cost",
+   "quote": "The city estimates interest of $26,026,500 (assuming a 6% rate), for a total of $61,026,500 in principal and interest paid over 20 years. The estimated maximum yearly tax increase on a home with an appraised value of $100,000 is $1.10, assuming a $20,000 homestead exemption.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 7 cited records",
+ "question": "What does a YES vote on Proposition B do, and what would it cost me?",
+ "scope": "prop-b",
+ "kind": "ask",
+ "seconds": 2.945841073989868,
+ "generated_at": "2026-12-12T19:46:55+00:00"
+}

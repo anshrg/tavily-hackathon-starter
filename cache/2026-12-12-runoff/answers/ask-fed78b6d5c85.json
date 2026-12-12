@@ -1,0 +1,27 @@
+{
+ "answer": "Here are the endorsements in our records, in the order they are listed:\n\n- **Ryan Alter:** Endorsed by Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers' union and Austin Emergency Medical Services Association, according to his website. :blue-badge[1]\n\n- **David Weinberg:** Endorsed by Liz Brink, the League of Independent Voters of Texas, Austin Environmental Democrats, Zilker Neighborhood Association, Forward Party Texas and Asian American Political Action Committee. :blue-badge[2] His other endorsements come from his social media :blue-badge[2], according to our records.\n\nFor a side-by-side look at both candidates, see the \"Your ballot\" page.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Ryan Alter (Austin City Council, District 5) · Endorsements",
+   "quote": "Endorsed by Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers’ union and Austin Emergency Medical Services Association, according to his website.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "David Weinberg (Austin City Council, District 5) · Endorsements",
+   "quote": "Endorsed by Liz Brink, the League of Independent Voters of Texas, Austin Environmental Democrats, Zilker Neighborhood Association, Forward Party Texas and Asian American Political Action Committee.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 14 cited records",
+ "question": "Who has endorsed the District 5 candidates?",
+ "scope": "council-d5",
+ "kind": "ask",
+ "seconds": 3.1583352088928223,
+ "generated_at": "2026-12-12T19:46:06+00:00"
+}

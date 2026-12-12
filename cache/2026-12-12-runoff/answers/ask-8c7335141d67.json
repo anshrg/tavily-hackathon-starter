@@ -1,0 +1,59 @@
+{
+ "answer": "Here's what each candidate says about housing, in the order our records list them:\n\n- **Goodwin** (District 1): Her campaign site lists support for land use and zoning reforms and density bonus programs that deliver deeply affordable homes for working families. :blue-badge[1]\n- **Ramos** (District 1): Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. :blue-badge[2]\n- **Shah** (District 3): Shah says she would reduce permitting bureaucracy to improve housing access and provide funds or resources for repairing or restoring existing homes. :blue-badge[3]\n- **Velásquez** (District 3): Velásquez says his top priority if re-elected would be to create more affordable housing on land the city already owns. :blue-badge[4]\n- **Alter** (District 5): Alter says his top accomplishments in office include lowering housing costs. :blue-badge[5]\n- **Weinberg** (District 5): He says the city needs to do more to provide true affordable housing for working families while preserving neighborhood character. :blue-badge[6]",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Amber K. Goodwin (Austin City Council, District 1) · Housing & zoning",
+   "quote": "Her campaign site lists support for land use and zoning reforms and density bonus programs that deliver deeply affordable homes for working families.",
+   "urls": [
+    "https://ballotpedia.org/Amber_Goodwin"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Misael Ramos (Austin City Council, District 1) · Housing & zoning",
+   "quote": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says this will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing.",
+   "urls": [
+    "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Neha Shah (Austin City Council, District 3) · Housing & zoning",
+   "quote": "Shah says she would reduce permitting bureaucracy to improve housing access and provide funds or resources for repairing or restoring existing homes. She also supports a right-to-return policy for displaced residents.",
+   "urls": [
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "José Velásquez (Austin City Council, District 3) · Housing & zoning",
+   "quote": "Velásquez says his top priority if re-elected would be to create more affordable housing on land the city already owns. He also lists building more affordable housing, protecting renters and supporting homeownership among his priorities.",
+   "urls": [
+    "https://www.statesman.com/news/local/article/austin-council-district-3-election-velasquez-22416354.php"
+   ]
+  },
+  {
+   "n": 5,
+   "label": "Ryan Alter (Austin City Council, District 5) · Housing & zoning",
+   "quote": "Alter says his top accomplishments in office include lowering housing costs.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "David Weinberg (Austin City Council, District 5) · Housing & zoning",
+   "quote": "Weinberg describes the city's work on affordable housing and development as \"a mixed bag.\" He says the city needs to do more to provide true affordable housing for working families while preserving neighborhood character.",
+   "urls": [
+    "https://communityimpact.com/southwest-austin-dripping-springs/election/meet-the-austin-city-council-district-5-runoff-candidates"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 41 cited records",
+ "question": "What do the candidates say about housing costs?",
+ "scope": "all",
+ "kind": "ask",
+ "seconds": 3.5170395374298096,
+ "generated_at": "2026-12-12T19:45:41+00:00"
+}

@@ -1,0 +1,27 @@
+{
+ "answer": "Here's what our records show about endorsements for the two District 3 candidates:\n\n- **Neha Shah:** Endorsed by Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association. Gavin \"Gavino\" Fernandez Jr. said he would endorse Shah. :blue-badge[1]\n- **José Velásquez:** Endorsed by U.S. Rep. Joaquin Castro, U.S. Rep. Greg Casar, An Austin for Everyone and the city workers' union. :blue-badge[2]\n\nBoth candidates' endorsement lists come from their own campaign websites. For more details, you can visit votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Neha Shah (Austin City Council, District 3) · Endorsements",
+   "quote": "Endorsed by Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association. Gavin \"Gavino\" Fernandez Jr. said he would endorse Shah.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "José Velásquez (Austin City Council, District 3) · Endorsements",
+   "quote": "Endorsed by U.S. Rep. Joaquin Castro, U.S. Rep. Greg Casar, An Austin for Everyone and the city workers' union.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 14 cited records",
+ "question": "Who has endorsed the District 3 candidates?",
+ "scope": "council-d3",
+ "kind": "ask",
+ "seconds": 2.8736469745635986,
+ "generated_at": "2026-12-12T19:46:47+00:00"
+}

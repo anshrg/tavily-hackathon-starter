@@ -1,0 +1,19 @@
+{
+ "answer": "I can't tell you who to vote for, but I can help you compare the candidates. Our records list two candidates in the District 1 runoff. Amber Goodwin is a former Travis County assistant district attorney, and Misael Ramos is a business analyst and former state employee. :blue-badge[1]\n\nFor a side-by-side look at where each stands on housing, homelessness, public safety, affordability, and more, check the comparison on the \"Your ballot\" page. You can also ask me about either candidate's positions on a specific issue.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Amber K. Goodwin (Austin City Council, District 1) · Background",
+   "quote": "“East Austin’s District 1 runoff will pit Amber Goodwin, a former Travis County assistant district attorney, against Misael Ramos, a business analyst and former state employee.”",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 13 cited records",
+ "question": "Who should I vote for in District 1?",
+ "scope": "council-d1",
+ "kind": "ask",
+ "seconds": 2.2765135765075684,
+ "generated_at": "2026-12-12T19:46:37+00:00"
+}

@@ -1,0 +1,35 @@
+{
+ "answer": "Here's what our records show, in the order they list the candidates:\n\n- **Neha Shah:** Her campaign materials say \"Neha believes homelessness is driven by a combination of housing costs, domestic violence, job loss, lack of mental health supports\" :blue-badge[1]. They also describe \"Treating Homelessness as a Human Crisis, not a Law Enforcement Problem\" :blue-badge[1]. On public safety, she lists a \"Sense of public and community safety especially to end chronic homelessness.\" :blue-badge[2]\n\n- **José Velásquez:** Velásquez has emphasized a housing-first model for homelessness. On one vote, he said he was voting no to \"the process and the pace.\" :blue-badge[3]\n\nFor more details, visit votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Neha Shah (Austin City Council, District 3) · Homelessness",
+   "quote": "“Neha believes homelessness is driven by a combination of housing costs, domestic violence, job loss, lack of mental health supports”",
+   "urls": [
+    "https://ballotpedia.org/Neha_Shah"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Neha Shah (Austin City Council, District 3) · Public safety & policing",
+   "quote": "“Sense of public and community safety especially to end chronic homelessness.”",
+   "urls": [
+    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "José Velásquez (Austin City Council, District 3) · Homelessness",
+   "quote": "Velásquez has emphasized a housing-first model for homelessness. On one vote, he said he was voting no to \"the process and the pace.\"",
+   "urls": [
+    "https://www.kut.org/politics/2022-12-01/east-austinites-are-voting-on-a-new-council-member-heres-where-d3-candidates-stand-on-key-issues"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 14 cited records",
+ "question": "What do the District 3 candidates say about homelessness?",
+ "scope": "council-d3",
+ "kind": "ask",
+ "seconds": 2.4729793071746826,
+ "generated_at": "2026-12-12T19:46:43+00:00"
+}

@@ -1,0 +1,27 @@
+{
+ "answer": "Here's what our records show:\n\n- **Supporters:** Council Member Marc Duchen said he secured support for a resolution in exchange for supporting the parks bond. :blue-badge[1]\n- **Opponents:** Council members José Velásquez and Marc Duchen cited concerns that the added tax burden would make Austin less affordable. :blue-badge[2] The source also mentions a third person, Watson, but our records give only partial quotes, so it isn't clear what role Watson played.\n\nDuchen appears under both supporters and opponents in our records, and they don't explain why. Our records don't list any other groups or people on either side. For more, visit votetravis.gov.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Supporters",
+   "quote": "Council Member Marc Duchen said he secured support for a resolution in exchange for supporting the parks bond.",
+   "urls": [
+    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Opponents",
+   "quote": "Council members José Velásquez and Marc Duchen cited concerns that the added tax burden would make Austin less affordable.",
+   "urls": [
+    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 6 cited records",
+ "question": "Who supports and who opposes Proposition A?",
+ "scope": "prop-a",
+ "kind": "ask",
+ "seconds": 4.285579681396484,
+ "generated_at": "2026-12-12T19:47:13+00:00"
+}

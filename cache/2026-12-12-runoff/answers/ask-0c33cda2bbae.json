@@ -1,0 +1,27 @@
+{
+ "answer": "Here's who has endorsed each District 1 candidate, according to our records:\n\n- **Amber K. Goodwin:** Endorsed by Castro, Casar, the city workers' union, Giffords PAC and Austin Board of Realtors, according to her website. :blue-badge[1]\n- **Misael Ramos:** Endorsed by the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter. :blue-badge[2] These come from his website, too.",
+ "notes": [
+  {
+   "n": 1,
+   "label": "Amber K. Goodwin (Austin City Council, District 1) · Endorsements",
+   "quote": "Endorsed by Castro, Casar, the city workers’ union, Giffords PAC and Austin Board of Realtors, according to her website.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Misael Ramos (Austin City Council, District 1) · Endorsements",
+   "quote": "Endorsed by the National Democratic Socialists of America, Austin Sierra Club, Sunrise Movement ATX, Rev. Darryl Horton and AISD Board Trustee Candace Hunter.",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
+   ]
+  }
+ ],
+ "how": "Claude Opus 5.5 · 13 cited records",
+ "question": "Who has endorsed the District 1 candidates?",
+ "scope": "council-d1",
+ "kind": "ask",
+ "seconds": 2.03881573677063,
+ "generated_at": "2026-12-12T19:46:33+00:00"
+}

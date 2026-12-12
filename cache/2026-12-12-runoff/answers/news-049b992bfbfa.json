@@ -1,0 +1,43 @@
+{
+ "answer": "- KUT: Austin voters head to the polls to determine 3 City Council seats in runoff :blue-badge[1], for Districts 1, 3 and 5.\n- Austin American-Statesman: Dec. 12: Election Day. Polls will be open from 7 a.m. to 7 p.m. This is also the deadline to postmark and return a ballot by mail. :blue-badge[2] The ballot lists Austin City Council, Dist. 1: Amber K. Goodwin and Misael Ramos; Austin City Council, Dist. 3: José Velásquez (incumbent) and Neha Shah; Austin City Council, Dist. 5: Ryan Alter (incumbent) and David Weinberg :blue-badge[2].\n- Austin American-Statesman: Austin voters return to the polls on Dec. 12 for runoff elections in races where no candidate received more than 50% of the vote in November's :blue-badge[3] election, and the outlet published a guide to polling locations.\n- Community Impact: The six candidates contending in Austin's City Council runoffs had nearly \\$400,000 available to spend less than two weeks before the Dec. 12 election. :blue-badge[4] More information about voting in the Dec. 12 runoff is available from Travis County. :blue-badge[4]",
+ "notes": [
+  {
+   "n": 1,
+   "label": "kut.org: Runoff to decide Austin City Council Districts 1, 3 and 5 - KUT News",
+   "quote": "Austin Austin voters head to the polls to determine 3 City Council seats in runoff. Published December 12, 2026. Districts 1, 3 and 5. In",
+   "urls": [
+    "https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "statesman.com: Austin runoff election: What's on the ballot, key dates and more",
+   "quote": "Key Dates Dec. 8:Early voting ends Advertisement Article continues below this ad Dec. 12:Election Day. Polls will be open from 7 a.m. to 7 p.m. This is also the deadline to postmark and return a ballot by mail. ## What's on the Ballot? Here is a roundup of runoff races in Travis and other nearby counties. Click the …",
+   "urls": [
+    "https://www.statesman.com/news/article/austin-2026-runoff-election-guide-22567209.php"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "statesman.com: Where can you vote in the Austin runoff election? See polling locations",
+   "quote": "Austin voters return to the polls on Dec. 12 for runoff elections in races where no candidate received more than 50% of the vote in November's",
+   "urls": [
+    "https://www.statesman.com/news/politics/elections/article/where-to-vote-austin-runoff-election-dec-12-22572905.php"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "communityimpact.com: Austin council candidates reported $400K on hand ahead of Dec. 12 runoff | Southwest Austin - Dripping Springs | Community Impact",
+   "quote": "The six candidates contending in Austin's City Council runoffs had nearly $400,000 available to spend less than two weeks before the Dec. 12 election. The big picture Three of the five contested council races on the ballot this year advanced to runoffs after no candidate earned more than 50% of the vote in the …",
+   "urls": [
+    "https://communityimpact.com/southwest-austin-dripping-springs/election/austin-council-candidates-had-nearly-400k-to-spend-ahead-of-dec-12-runoff"
+   ]
+  }
+ ],
+ "how": "Tavily search (6 articles, past 7 days) + Claude Opus 5.5",
+ "question": "What's new this week about The whole ballot?",
+ "scope": "all",
+ "kind": "news",
+ "seconds": 9.304948806762695,
+ "generated_at": "2026-12-12T19:45:56+00:00"
+}
