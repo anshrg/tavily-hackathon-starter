@@ -1,0 +1,262 @@
+{
+  "prop_id": "prop-c",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:40:35+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition C Independent Citizens Redistricting Commission changes ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.65102214
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+          "score": 0.5922043003163344
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+          "title": "<u>NOTICE OF BOND ELECTION</u>",
+          "score": 0.5619308719217543
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition C Independent Citizens Redistricting Commission changes",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
+          "title": "Austin, Texas, Proposition C, Independent Citizens Redistricting Commission Charter Amendment (November 2026)",
+          "score": 0.81669897
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.7726785172525581
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7483115488692295
+        },
+        {
+          "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+          "title": "Austin voters reject Prop I. See which other bonds passed and failed",
+          "score": 0.7109962367614225
+        },
+        {
+          "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "KUT Radio, Austin's NPR Station",
+          "score": 0.7023600307138766
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition C Independent Citizens Redistricting Commission changes ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+      "title": "<u>NOTICE OF BOND ELECTION</u>",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 3,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition C, Independent Citizens Redistricting Commission Charter Amendment (November 2026)",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 4,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 5,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 6,
+      "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+      "title": "Austin voters reject Prop I. See which other bonds passed and failed",
+      "via": "tavily.search",
+      "chars_read": 6117
+    },
+    {
+      "index": 7,
+      "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 18520
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition C)",
+      "via": "tavily.extract",
+      "chars_read": 4010
+    },
+    {
+      "index": 9,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN] (passages on Proposition C)",
+      "via": "tavily.extract",
+      "chars_read": 2875
+    },
+    {
+      "index": 10,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+      "title": "<u>NOTICE OF BOND ELECTION</u> (passages on Proposition C)",
+      "via": "tavily.extract",
+      "chars_read": 3325
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Austin's Independent Citizens Redistricting Commission draws the City Council district maps. It redraws Austin's 10 council districts every 10 years. Proposition C changes the City Charter, which works like the city's constitution, to update how this commission works. It makes clear the commission is independent from the City Council. It lets the commission review district lines when the city's boundary changes, and it sets rules for when new maps take effect. It lets college students serve, expands who can apply, and changes how empty seats are filled. It also lets city staff talk with commissioners outside of meetings, as long as this follows the Texas Open Meetings Act, the state law on open government meetings.",
+      "quotes": [
+        {
+          "source_index": 6,
+          "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+          "quote": "The amendment would clarify the independence and procedures of the Independent Citizens Redistricting Commission that redraws Austin’s 10 council districts every 10 years.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The proposal would allow the commission to review the City Council district boundaries when the city’s boundary changes and set guidelines on when district maps take effect.",
+          "verified": true
+        },
+        {
+          "source_index": 6,
+          "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+          "quote": "It would allow college students to serve, change how vacancies are filled and set rules for members’ communications with city staff outside public meetings.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Finally, it would also allow city staff to talk to commissioners outside of a meeting, as long as it does not conflict with the Texas Open Meetings Act.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Austin's Independent Citizens Redistricting Commission redraws Austin's 10 council districts every 10 years. This change to the City Charter would clarify the commission's independence and procedures. It lets the commission review City Council district boundaries when the city's boundary changes, and it sets guidelines on when district maps take effect. It lets college students serve and changes how vacancies are filled. It also lets city staff talk with commissioners outside of a meeting, as long as this does not conflict with the Texas Open Meetings Act.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A yes vote amends the City Charter. The charter then states the redistricting commission is independent of City Council control. The commission can review districts after the city's boundary lines change. Student members get exceptions to voter registration and residency length rules. The pool of possible appointees grows. The charter sets how and when vacancies are filled and when a new district map takes effect. City staff can talk with the commission outside of meetings if they follow the Texas Open Meetings Act.",
+      "quotes": [
+        {
+          "source_index": 1,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "quote": "Proposition C: Shall the City Charter be amended to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of City Council control, allow the ICRC to review City districts after changes to the City's boundary lines, create voter registration and residency duration exceptions for student members, provide an effective date for the redistricting plan adopted by the ICRC, increase the number of individuals in the pool of potential appointees to the ICRC, clarify the method and timing of filling vacancies on the ICRC, and allow City staff to communicate with the ICRC outside of a meeting as long as such communication is in compliance with the Texas Open Meetings Act?",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A yes vote amends the City Charter. The charter then states the redistricting commission is independent of City Council control. The commission can review districts after the city's boundary lines change. Student members get exceptions to voter registration and residency duration rules. The pool of potential appointees grows. The charter clarifies how and when vacancies are filled and provides an effective date for the redistricting plan. City staff can communicate with the commission outside of a meeting if this complies with the Texas Open Meetings Act.",
+      "fact_check": "trimmed"
+    },
+    "no_means": {
+      "claude_draft": "A no vote leaves the City Charter's rules for the redistricting commission as they are now. None of these changes are made.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
+          "quote": "A **\"no\"** vote opposed amending the city charter to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of the city council and authorizing the ICRC to review districts following changes to city boundary lines, enact voter registration and residency exceptions for students, enact an effective date for the ICRC's redistricting plan, increase the number of potential appointees to the commission, establish a method for filing vacancies on the commission, and authorize communication between city staff and the ICRC outside of meetings.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A no vote means the City Charter is not amended with these changes to the redistricting commission.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": "Council Member Ryan Alter supports Proposition C.",
+      "quotes": [
+        {
+          "source_index": 6,
+          "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+          "quote": "Supporters, including Council Member Ryan Alter, say the changes would bring younger people into the process and help the volunteer commission work more efficiently.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Council Member Ryan Alter supports the changes.",
+      "fact_check": "trimmed"
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 7,
+    "quotes_verified": 7,
+    "quotes_dropped": 0,
+    "fields_found": 4,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 4,
+    "fields_removed_by_fact_check": 0
+  }
+}

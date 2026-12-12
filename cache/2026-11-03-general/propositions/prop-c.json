@@ -5,7 +5,7 @@
   "official_text": "Shall the City Charter be amended to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of City Council control, allow the ICRC to review City districts after changes to the City’s boundary lines, create voter registration and residency duration exceptions for student members, provide an effective date for the redistricting plan adopted by the ICRC, increase the potential appointees to the ICRC, clarify the method and timing of filing vacancies on the ICRC, and allow City staff to communicate with the ICRC outside of meeting as long as such communication is in compliance with the Texas Open Meetings Act?",
   "plain_english": {
     "status": "found",
-    "text": "Austin has a citizen commission that draws the lines for the city's 10 council districts every 10 years. Proposition C would clarify that this commission is independent and how it works. The commission could review council district lines when the city's borders change. The changes set rules for when new district maps take effect. They expand who can apply to be on the commission and set how members are selected and empty seats are filled. City staff could also talk with commissioners outside of meetings, as long as it does not conflict with the Texas Open Meetings Act.",
+    "text": "Austin's Independent Citizens Redistricting Commission redraws Austin's 10 council districts every 10 years. This change to the City Charter would clarify the commission's independence and procedures. It lets the commission review City Council district boundaries when the city's boundary changes, and it sets guidelines on when district maps take effect. It lets college students serve and changes how vacancies are filled. It also lets city staff talk with commissioners outside of a meeting, as long as this does not conflict with the Texas Open Meetings Act.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
@@ -18,9 +18,9 @@
         "quote": "The proposal would allow the commission to review the City Council district boundaries when the city’s boundary changes and set guidelines on when district maps take effect."
       },
       {
-        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "It would also expand who can apply to be on the commission and determine the selection and vacancy filling process."
+        "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+        "title": "Austin voters reject Prop I. See which other bonds passed and failed",
+        "quote": "It would allow college students to serve, change how vacancies are filled and set rules for members’ communications with city staff outside public meetings."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -31,12 +31,12 @@
   },
   "yes_means": {
     "status": "found",
-    "text": "A yes vote amends the City Charter to state that the redistricting commission is independent of the City Council. It lets the commission review districts after city boundary changes, creates voter registration and residency exceptions for students, sets an effective date for the commission's map, adds more possible appointees, sets a method for filling vacancies, and lets city staff talk with the commission outside meetings.",
+    "text": "A yes vote amends the City Charter. The charter then states the redistricting commission is independent of City Council control. The commission can review districts after the city's boundary lines change. Student members get exceptions to voter registration and residency duration rules. The pool of potential appointees grows. The charter clarifies how and when vacancies are filled and provides an effective date for the redistricting plan. City staff can communicate with the commission outside of a meeting if this complies with the Texas Open Meetings Act.",
     "citations": [
       {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
-        "title": "Austin, Texas, Proposition C, Independent Citizens Redistricting Commission Charter Amendment (November 2026)",
-        "quote": "A **\"yes\"** vote supported amending the city charter to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of the city council and authorizing the ICRC to review districts following changes to city boundary lines, enact voter registration and residency exceptions for students, enact an effective date for the ICRC's redistricting plan, increase the number of potential appointees to the commission, establish a method for filing vacancies on the commission, and authorize communication between city staff and the ICRC outside of meetings."
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+        "quote": "Proposition C: Shall the City Charter be amended to clarify that the Independent Citizens Redistricting Commission (ICRC) is independent of City Council control, allow the ICRC to review City districts after changes to the City's boundary lines, create voter registration and residency duration exceptions for student members, provide an effective date for the redistricting plan adopted by the ICRC, increase the number of individuals in the pool of potential appointees to the ICRC, clarify the method and timing of filling vacancies on the ICRC, and allow City staff to communicate with the ICRC outside of a meeting as long as such communication is in compliance with the Texas Open Meetings Act?"
       }
     ]
   },
@@ -58,17 +58,12 @@
   },
   "supporters": {
     "status": "found",
-    "text": "Council Member Ryan Alter is named as a supporter. The measure was placed on the ballot by a vote of the governing body of Austin.",
+    "text": "Council Member Ryan Alter supports the changes.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
         "title": "Austin voters reject Prop I. See which other bonds passed and failed",
         "quote": "Supporters, including Council Member Ryan Alter, say the changes would bring younger people into the process and help the volunteer commission work more efficiently."
-      },
-      {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_C,_Independent_Citizens_Redistricting_Commission_Charter_Amendment_(November_2026)",
-        "title": "Austin, Texas, Proposition C, Independent Citizens Redistricting Commission Charter Amendment (November 2026)",
-        "quote": "This measure was put on the ballot through a vote of the governing body of Austin."
       }
     ]
   },
@@ -77,5 +72,5 @@
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T19:04:45+00:00"
+  "generated_at": "2026-12-12T19:40:35+00:00"
 }

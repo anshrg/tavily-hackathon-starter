@@ -1,0 +1,280 @@
+{
+  "prop_id": "prop-a",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:39:44+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition A Parks and recreation bond ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "title": "notice - English",
+          "score": 0.64074826
+        },
+        {
+          "url": "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+          "title": "2026 Bond Development | Austin Capital Delivery Services | AustinTexas.gov",
+          "score": 0.5599603777484952
+        },
+        {
+          "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+          "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+          "score": 0.5417598544514058
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition A Parks and recreation bond",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+          "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
+          "score": 0.8115267
+        },
+        {
+          "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+          "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+          "score": 0.8038490274712896
+        },
+        {
+          "url": "https://communityimpact.com/austin/east-austin/government/2026/05/20/as-austin-officials-debate-2026-bond-election-city-staff-suggest-2-year-delay",
+          "title": "As Austin officials debate 2026 bond election, city staff suggest 2-year delay | East Austin | Community Impact",
+          "score": 0.6956028355718259
+        },
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.6859896317935288
+        },
+        {
+          "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+          "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+          "score": 0.6798414702897579
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition A Parks and recreation bond ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+      "title": "notice - English",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+      "title": "2026 Bond Development | Austin Capital Delivery Services | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 12378
+    },
+    {
+      "index": 2,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 2395
+    },
+    {
+      "index": 3,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+      "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 4,
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+      "via": "tavily.search",
+      "chars_read": 10168
+    },
+    {
+      "index": 5,
+      "url": "https://communityimpact.com/austin/east-austin/government/2026/05/20/as-austin-officials-debate-2026-bond-election-city-staff-suggest-2-year-delay",
+      "title": "As Austin officials debate 2026 bond election, city staff suggest 2-year delay | East Austin | Community Impact",
+      "via": "tavily.search",
+      "chars_read": 10209
+    },
+    {
+      "index": 6,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 143
+    },
+    {
+      "index": 7,
+      "url": "https://austin.culturemap.com/news/city-life/local-propositions-parks-libraries-audit",
+      "title": "Austin election: Money for parks and libraries, no audit - CultureMap Austin",
+      "via": "tavily.search",
+      "chars_read": 4701
+    },
+    {
+      "index": 8,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+      "title": "notice - English (passages on Proposition A)",
+      "via": "tavily.extract",
+      "chars_read": 3207
+    },
+    {
+      "index": 9,
+      "url": "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+      "title": "2026 Bond Development | Austin Capital Delivery Services | AustinTexas.gov (passages on Proposition A)",
+      "via": "tavily.extract",
+      "chars_read": 3211
+    },
+    {
+      "index": 10,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov (passages on Proposition A)",
+      "via": "tavily.extract",
+      "chars_read": 2395
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://services.austintexas.gov/edims/document.cfm?id=480699"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Proposition A asks whether the City of Austin may borrow up to $260,000,000 by selling bonds. The money would pay for park, recreation, pool, and open space projects across the city, and for buying new parkland. The city would repay the bonds with property taxes. The city's planned split is $65.5 million for buildings, $29.5 million for infrastructure, $65 million for parkland improvements, $65 million for pools, and $35 million to buy land. Priority projects include the Gus Garcia Recreation Center, Doris Miller Auditorium, Mayfield Park, Zilker Metro Park, and four pools: Garrison, Big Stacy, Walnut Creek, and Civitan.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+          "quote": "The city’s proposed allocations include $65.5 million for buildings, $29.5 million for infrastructure, $65 million for parkland improvements, $65 million for aquatics and $35 million to acquire land.",
+          "verified": false
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "with priority given to (i) building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; (ii) infrastructure improvements at the Williamson Creek Trail, Evergreen Cemetery, Onion Creek all abilities playground, Brentwood Neighborhood Park, Riata Neighborhood Park, Springwoods Park, St. Edward’s Greenbelt Trail & Park, Zilker Metro Park, Circle C Metro Park, Mt. Bonnell Park, and citywide park electrification infrastructure;",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "(iv) aquatic improvements at Garrison Municipal Pool, Big Stacy Neighborhood Pool, Walnut Creek Municipal Pool, and Civitan Neighborhood Pool;",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Proposition A asks whether the City of Austin may issue $260,000,000 in bonds for citywide park, recreation, aquatic, and open space improvements. The city would levy taxes to repay the bonds. Priority projects include building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A YES vote lets the city sell up to $260,000,000 in bonds for park, recreation, pool, and open space improvements. It also lets the city collect property taxes to pay back the bonds with interest.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A YES vote lets the city issue $260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest.",
+      "fact_check": "trimmed"
+    },
+    "no_means": {
+      "claude_draft": "A NO vote means the city does not get permission to sell these $260 million in bonds for park, recreation, pool, and open space improvements.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+          "quote": "A **\"no\"** vote opposed authorizing the city to issue $260 million in bonds with bond revenue dedicated to improvements of park, recreation, aquatic, and open spaces.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A NO vote means the city does not get permission to issue these $260 million in bonds for park, recreation, aquatic, and open space improvements.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": "The city estimates $193,357,500 in interest, assuming a 6% rate, for a total of $453,357,500 in principal and interest. The city estimates the most a homeowner would pay each year is $8.14 per $100,000 of home value, assuming a $20,000 homestead exemption.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated interest for the debt obligations to be authorized presuming an interest rate of 6% … $193,357,500",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated combined principal and interest required to pay on time and in full the debt obligations to be authorized … $453,357,500",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated maximum annual increase in the amount of taxes on a residence homestead with an appraised value of $100,000 to repay the debt obligations to be authorized, if approved … $8.14",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "This figure assumes application of a homestead exemption of $20,000.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The city estimates $193,357,500 in interest, assuming a 6% rate, for a total of $453,357,500 in principal and interest. The city estimates the maximum annual tax increase on a residence homestead appraised at $100,000 would be $8.14, assuming a $20,000 homestead exemption.",
+      "fact_check": "trimmed"
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 10,
+    "quotes_verified": 9,
+    "quotes_dropped": 1,
+    "fields_found": 4,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 4,
+    "fields_removed_by_fact_check": 0
+  }
+}

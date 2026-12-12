@@ -1,0 +1,255 @@
+{
+  "prop_id": "prop-d",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:40:54+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition D Removing weekly City Council meeting requirement ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6859495
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6805134402230878
+        },
+        {
+          "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+          "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+          "score": 0.6390936878767093
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition D Removing weekly City Council meeting requirement",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+          "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+          "score": 0.73469096
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7214498580616879
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.7064965847588952
+        },
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.6953099753951533
+        },
+        {
+          "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+          "title": "Austin propositions: What the 8 city charter measures would do",
+          "score": 0.6740691124844771
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition D Removing weekly City Council meeting requirement ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 2395
+    },
+    {
+      "index": 3,
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 7555
+    },
+    {
+      "index": 4,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 5,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 6,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 114
+    },
+    {
+      "index": 7,
+      "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+      "title": "Austin propositions: What the 8 city charter measures would do",
+      "via": "tavily.search",
+      "chars_read": 136
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition D)",
+      "via": "tavily.extract",
+      "chars_read": 3999
+    },
+    {
+      "index": 9,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition D)",
+      "via": "tavily.extract",
+      "chars_read": 4003
+    },
+    {
+      "index": 10,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov (passages on Proposition D)",
+      "via": "tavily.extract",
+      "chars_read": 2395
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "The City Charter is like the city's constitution. Right now, it says the Austin City Council must meet at least once a week. The council may cancel meetings when needed so staff can handle other work between meetings. In practice, the council generally meets every other week. Proposition D removes the weekly meeting rule from the charter.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The city charter is like its constitution.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Austin City Council is required by city charter to meet weekly, but council is allowed to cancel meetings as needed to allow administrative duties to take place in between meetings.",
+          "verified": true
+        },
+        {
+          "source_index": 7,
+          "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+          "quote": "It now generally meets every other week.",
+          "verified": true
+        },
+        {
+          "source_index": 6,
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "quote": "Proposition D would delete language in the city charter that says the City Council must meet at least once a week.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The City Charter is like the city's constitution. Right now, it says the Austin City Council must meet weekly. The council may cancel meetings as needed so administrative duties can take place between meetings. The council now generally meets every other week. Proposition D would delete the language in the charter that says the City Council must meet at least once a week.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A yes vote removes the language in the City Charter that says the City Council must meet at least once each week.",
+      "quotes": [
+        {
+          "source_index": 7,
+          "url": "https://www.statesman.com/news/local/article/austin-propositions-city-charter-2026-election-22476750.php",
+          "quote": "Proposition D: This would remove the charter requirement that the council meet at least weekly.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A yes vote removes the City Charter requirement that the City Council meet at least weekly.",
+      "fact_check": "trimmed"
+    },
+    "no_means": {
+      "claude_draft": "A no vote keeps the City Charter rule that the City Council must meet at least once each week. The council can still cancel meetings when needed.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Austin City Council is required by city charter to meet weekly, but council is allowed to cancel meetings as needed to allow administrative duties to take place in between meetings.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A no vote keeps the City Charter rule that the City Council must meet weekly. The council can still cancel meetings as needed.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 6,
+    "quotes_verified": 6,
+    "quotes_dropped": 0,
+    "fields_found": 3,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 3,
+    "fields_removed_by_fact_check": 0
+  }
+}

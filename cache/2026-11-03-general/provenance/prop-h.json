@@ -1,0 +1,280 @@
+{
+  "prop_id": "prop-h",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:42:19+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition H City Council appoints and removes City Attorney ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6203342
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections",
+          "score": 0.6138403120265487
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+          "title": "ORDINANCE NO",
+          "score": 0.5330338460347465
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition H City Council appoints and removes City Attorney",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+          "title": "Texas 2026 local ballot measures - Ballotpedia",
+          "score": 0.790692
+        },
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+          "title": "Austin, Texas, Proposition H, Appointed City Attorney Charter Amendment (November 2026)",
+          "score": 0.7301133829520611
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7008665461378725
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+          "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+          "score": 0.666815419051542
+        },
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.6501868087766859
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition H City Council appoints and removes City Attorney ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=478217"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=478217"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+      "title": "ORDINANCE NO",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 3,
+      "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+      "title": "Texas 2026 local ballot measures - Ballotpedia",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 4,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition H, Appointed City Attorney Charter Amendment (November 2026)",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 5,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 6,
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 7555
+    },
+    {
+      "index": 7,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 142
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition H)",
+      "via": "tavily.extract",
+      "chars_read": 4009
+    },
+    {
+      "index": 9,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections (passages on Proposition H)",
+      "via": "tavily.extract",
+      "chars_read": 4010
+    },
+    {
+      "index": 10,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+      "title": "ORDINANCE NO (passages on Proposition H)",
+      "via": "tavily.extract",
+      "chars_read": 3562
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Proposition H changes who hires and fires Austin's city attorney. The city attorney is the lawyer for the city's officers and departments. Right now, the city manager has the power to hire and fire the city attorney. The city manager runs the city's day-to-day operations. Under this change, the City Council hires the city attorney. The Council can also remove the city attorney by a majority vote of all its members.",
+      "quotes": [
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "This proposal would allow the City Council to appoint or fire the city attorney.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations.",
+          "verified": true
+        },
+        {
+          "source_index": 10,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+          "quote": "The city attorney shall be the legal advisor of, and attorney for, all of the",
+          "verified": true
+        },
+        {
+          "source_index": 10,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+          "quote": "attorney may be removed at the will and pleasure of the council by a majority vote of the entire",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Proposition H changes who hires and fires Austin's city attorney. The city attorney is the legal advisor and attorney for the city. Right now, the city manager has the power to hire and fire the city attorney. The city manager runs the city's day-to-day operations. Under this change, the City Council appoints or fires the city attorney. The Council can remove the city attorney by a majority vote of the entire council.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A yes vote changes the City Charter so that the City Council, not the city manager, appoints and removes the city attorney.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+          "quote": "A **\"yes\"** vote supported amending the city charter to establish the city attorney as a position that is appointed and removed by the city council.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A yes vote changes the City Charter so that the City Council, not the city manager, appoints and removes the city attorney.",
+      "fact_check": "unchanged"
+    },
+    "no_means": {
+      "claude_draft": "A no vote leaves the City Charter as it is, so the city manager keeps the power to appoint and remove the city attorney.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+          "quote": "A **\"no\"** vote opposed amending the city charter to establish the city attorney as a position that is appointed and removed by the city council.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A no vote opposes changing the City Charter to have the City Council appoint and remove the city attorney; that power currently belongs to the city manager.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": "Council Member Fuentes, who proposed the amendment in a 2024 council meeting, supports Proposition H, saying it aligns Austin's structure with other big Texas cities and adds accountability.",
+      "quotes": [
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Council Member Fuentes proposed the amendment in a 2024 council meeting.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "\"So this really is ensuring that we're aligning our structure alongside other big cities in Texas, as well as ensuring that we have that more accountability in place for our community,\" Fuentes said.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Council Member Fuentes, who proposed the amendment in a 2024 council meeting, said it aligns Austin's structure with other big Texas cities and adds accountability.",
+      "fact_check": "trimmed"
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 10,
+    "quotes_verified": 10,
+    "quotes_dropped": 0,
+    "fields_found": 4,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 3,
+    "fields_removed_by_fact_check": 0
+  }
+}

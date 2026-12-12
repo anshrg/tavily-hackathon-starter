@@ -57,6 +57,15 @@ touch `pyproject.toml`/`uv.lock`. Where a task crosses into another owner's file
 5. **Done when:** all 10 props have been regenerated or verified, the provenance files exist, and the field counts
    are reported to Z.
 
+**Status (Y, done):** all 10 props regenerated with the stricter supporters/opponents rule and Tavily extract.
+- Prop A now has YES **and** NO, so Prop A stays the demo prop (Cost: "$8.14 a year on a $100k home"). Prop B now has 4/6
+  fields: its old supporters/opponents were praise and a staff timing recommendation, so they were removed.
+- Supporters/opponents remain only where on the record: C (Alter), H (Fuentes), I (Save Austin Now; Fuentes, Casar and
+  council members). Coverage: A/B 4/6, C/H 4/6, I 5/6, D–G/J 3/6. All 10 have verified official wording.
+- Provenance: `cache/2026-11-03-general/provenance/<pid>.json` with keys `tavily_calls`, `sources` (`via`: search or
+  extract), `fields.<name>` (`claude_draft`, `quotes[].verified`, `fact_check`: unchanged/trimmed/removed), and
+  `summary` (e.g. Prop A: 10 quotes proposed, 9 verified, 1 dropped; the fact-check trimmed 4 fields). **C:** render it.
+
 ## Z: Demo, data fixes, and pitch accuracy (criteria: Demo clarity, It works)
 
 **Files:** `demo/`, `cache/2026-12-12-runoff/` (D's area; coordinate with D). UI copy changes go through C.

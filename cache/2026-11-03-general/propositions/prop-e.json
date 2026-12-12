@@ -1,11 +1,11 @@
 {
   "id": "prop-e",
   "election_id": "2026-11-03-general",
-  "title": "Proposition E: How City Council sets its rules and order of business",
+  "title": "Proposition E: Removing requirement to set Council rules by ordinance",
   "official_text": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?",
   "plain_english": {
     "status": "found",
-    "text": "Austin's City Charter is like the city's constitution. Right now, it requires the City Council to determine its rules and order of business by ordinance. Proposition E asks whether to delete that language from the Charter. Doing so would give the city more flexibility in changing things like public comment time and the meeting agenda.",
+    "text": "Austin's City Charter is like the city's constitution. Proposition E would delete a requirement that makes the City Council determine its meeting rules by passing an ordinance. This would give the city more flexibility in changing things like public comment time and the meeting agenda.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -13,9 +13,9 @@
         "quote": "The city charter is like its constitution."
       },
       {
-        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
-        "title": "Travis County Joint General and Special Elections November 3, 2026",
-        "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
+        "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+        "title": "The Texan Explains: City of Austin propositions on November ballot",
+        "quote": "Proposition E would delete a requirement that makes the City Council determine its meeting rules by passing an ordinance."
       },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -26,7 +26,7 @@
   },
   "yes_means": {
     "status": "found",
-    "text": "The Charter language requiring the City Council to determine its rules and order of business by ordinance is deleted. This gives the city more flexibility in changing things like public comment time and the meeting agenda.",
+    "text": "The charter language requiring the City Council to determine its rules and order of business by ordinance is deleted. The city can determine its own rules and order of business.",
     "citations": [
       {
         "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
@@ -36,23 +36,18 @@
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda."
+        "quote": "By removing the requirement, the city can \"determine its own rules and order of business.\""
       }
     ]
   },
   "no_means": {
     "status": "found",
-    "text": "The Charter stays the same. The City Council must keep determining its meeting rules by ordinance. Such ordinances must be signed by the mayor, mayor pro tem or two council members, and do not become effective until 10 days after they are passed.",
+    "text": "The charter keeps requiring Austin to have an ordinance setting the council's rules.",
     "citations": [
       {
-        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
-        "title": "Travis County Joint General and Special Elections November 3, 2026",
-        "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?"
-      },
-      {
-        "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
-        "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
-        "quote": "It would have deleted a requirement that makes the City Council determine meeting rules by creating an ordinance, which must be signed by the mayor, mayor pro tem or by two council members and do not become effective until 10 days after they are passed."
+        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+        "title": "Austin has seven smaller charter amendments. Here's where we stand",
+        "quote": "The charter requires Austin to have such an ordinance."
       }
     ]
   },
@@ -71,5 +66,5 @@
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T19:08:04+00:00"
+  "generated_at": "2026-12-12T19:41:13+00:00"
 }

@@ -2,10 +2,10 @@
   "id": "prop-f",
   "election_id": "2026-11-03-general",
   "title": "Proposition F: Campaign contribution and spending limit timing",
-  "official_text": "Shall the City Charter be amended to clarify the meaning of the term \"election\" and to provide that the campaign contribution and expenditure limits shall be modified each year by January 1st instead of with the adoption of the budget?",
+  "official_text": "Shall the City Charter be amended to clarify the meaning of the term “election” and to provide that the campaign contribution and expenditure limits shall be modified each year by January 1st instead of with the adoption of the budget?",
   "plain_english": {
     "status": "found",
-    "text": "Austin's city charter, which works like the city's constitution, sets limits on campaign contributions and spending. Each year these limits get updated. Right now, the update happens when the city adopts its budget, which is usually in August. This proposition moves the yearly update to January 1. It also clarifies what type of election these limits apply to, by clarifying what the word \"election\" means in the charter.",
+    "text": "Austin's city charter limits how much money people can give to candidates for mayor and city council. It also limits campaign spending. For example, the charter text lists a limit of $300 per contributor for each election. These limits go up or down based on a federal measure of prices (the Consumer Price Index). Right now, the limits are updated when the city adopts its budget, which is usually in August. Proposition F would have the limits set on January 1 instead. It would also make clear what kind of election the limits apply to.",
     "citations": [
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
@@ -18,37 +18,37 @@
         "quote": "The proposal would also clarify what type of election the contribution and spending limits apply to."
       },
       {
-        "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
-        "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
-        "quote": "Proposition F would clarify the meaning of the word “election” within the charter and, if approved, would allow campaign contribution and expenditure limits to be modified each year by January 1 instead of when the city adopts the budget."
+        "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ... (passages on Proposition F)",
+        "quote": "No candidate for mayor or city council and his or her campaign committee shall accept campaign contributions in excess of $300 per contributor per general. runoff, or special election from any person, except for the candidate and small-donor political committees."
       },
       {
-        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "The city charter is like its constitution."
+        "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ... (passages on Proposition F)",
+        "quote": "to increase or decrease in accordance with the most recently published federal government Bureau of Labor Statistics Indicator, Consumer Price Index (CPI-W U.S. City"
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "A yes vote changes the city charter so the campaign contribution and spending limits are updated each year by January 1, not when the budget is adopted. It also clarifies the meaning of the word \"election\" in the charter.",
+    "text": "A yes vote changes the charter so the campaign contribution and spending limits are updated each year by January 1 (or as state law provides), instead of when the city adopts its budget. It also clarifies the meaning of the word \"election\" in the charter.",
     "citations": [
       {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_F,_Election_Definition_Charter_Amendment_(November_2026)",
-        "title": "Austin, Texas, Proposition F, Election Definition Charter Amendment (November 2026) - Ballotpedia",
-        "quote": "A **\"yes\"** vote supported amending the city charter to clarify the definition of the term \"election\" and to establish that campaign finance limits are to be modified by January 1 each year."
+        "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ... (passages on Proposition F)",
+        "quote": "The amount of the contribution limit shall be modified each year hY January first or as otherwise provided by state law [with the adoption of the budget] to increase or decrease in accordance with the most recently published federal government Bureau of Labor Statistics Indicator, Consumer Price Index (CPI-W U.S. City"
+      },
+      {
+        "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+        "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+        "quote": "Proposition F would clarify the meaning of the word “election” within the charter and, if approved, would allow campaign contribution and expenditure limits to be modified each year by January 1 instead of when the city adopts the budget."
       }
     ]
   },
   "no_means": {
     "status": "found",
-    "text": "A no vote keeps the charter as it is. The campaign contribution and spending limits keep being set when the city adopts its budget, which is usually in August, and the meaning of \"election\" is not clarified.",
+    "text": "A no vote keeps the campaign contribution and spending limits being set when the city adopts its budget, which is usually in August.",
     "citations": [
-      {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_F,_Election_Definition_Charter_Amendment_(November_2026)",
-        "title": "Austin, Texas, Proposition F, Election Definition Charter Amendment (November 2026) - Ballotpedia",
-        "quote": "A **\"no\"** vote opposed amending the city charter to clarify the definition of the term \"election\" and to establish that campaign finance limits are to be modified by January 1 each year."
-      },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
@@ -71,5 +71,5 @@
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T19:08:26+00:00"
+  "generated_at": "2026-12-12T19:41:36+00:00"
 }

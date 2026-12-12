@@ -1,0 +1,317 @@
+{
+  "prop_id": "prop-i",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:42:54+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition I Independent Affordability and Efficiency Initiative (audit) ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.5357057
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+          "score": 0.4819557644130027
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+          "title": "<u>NOTICE OF BOND ELECTION</u>",
+          "score": 0.4700313869772501
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition I Independent Affordability and Efficiency Initiative (audit)",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "KUT Radio, Austin's NPR Station",
+          "score": 0.684264
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.6801076862061503
+        },
+        {
+          "url": "https://www.statesman.com/opinion/editorials/article/reject-proposition-i-another-audit-isn-t-22421182.php",
+          "title": "Reject Proposition I: Another audit isn’t more accountability",
+          "score": 0.6204908329797071
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.6202384955999359
+        },
+        {
+          "url": "https://austin.culturemap.com/news/city-life/01-12-22-the-next-austin-northwest-arkansas-bloomberg",
+          "title": "This surprising place should be ‘the next Austin,’ says Bloomberg columnist - CultureMap Austin",
+          "score": 0.6134904955207328
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition I Independent Affordability and Efficiency Initiative (audit) ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+      "title": "<u>NOTICE OF BOND ELECTION</u>",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 3,
+      "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 18520
+    },
+    {
+      "index": 4,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 5,
+      "url": "https://www.statesman.com/opinion/editorials/article/reject-proposition-i-another-audit-isn-t-22421182.php",
+      "title": "Reject Proposition I: Another audit isn’t more accountability",
+      "via": "tavily.search",
+      "chars_read": 8639
+    },
+    {
+      "index": 6,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 7,
+      "url": "https://austin.culturemap.com/news/city-life/01-12-22-the-next-austin-northwest-arkansas-bloomberg",
+      "title": "This surprising place should be ‘the next Austin,’ says Bloomberg columnist - CultureMap Austin",
+      "via": "tavily.search",
+      "chars_read": 10152
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition I)",
+      "via": "tavily.extract",
+      "chars_read": 4006
+    },
+    {
+      "index": 9,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN] (passages on Proposition I)",
+      "via": "tavily.extract",
+      "chars_read": 3405
+    },
+    {
+      "index": 10,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin_Notice-of-General-Special-Election_UPDATED.pdf",
+      "title": "<u>NOTICE OF BOND ELECTION</u> (passages on Proposition I)",
+      "via": "tavily.extract",
+      "chars_read": 3572
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Proposition I is a citizen-led change to the City Charter, which works like the city's constitution. It requires the city to hire an outside company to review city spending, called an \"Independent Affordability and Efficiency Initiative.\" This review happens every five years and before any election to raise the tax rate. The company must find yearly and multi-year savings that are bigger than what the city pays it. Because the rule goes in the charter, changing it later takes another vote of the people.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The prop would require the city to have an independent audit every five years.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The company chosen to complete the audit must find cost-saving measures that exceed the price of the contract.",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "quote": "Shall the City Charter be amended to require an Independent Affordability and Efficiency Initiative on a regular basis and before any tax rate increase election and requiring the independent contractor to identify annual and multi-year savings that exceed the cost of the contractor’s service?",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "If passed, the language in Prop I would be locked into the city charter.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Proposition I is a change to the City Charter. It requires the city to have an outside company review city spending, called an \"Independent Affordability and Efficiency Initiative.\" This review happens every five years and before any election to raise the tax rate. The company must find yearly and multi-year savings that are bigger than what the city pays it. Because the rule goes in the charter, changing it later takes another vote of the people.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A YES vote adds this outside review to the City Charter. The city must hold it on a regular basis and before any tax rate increase election. The hired company must find savings larger than its own cost. Any later changes would have to go back to voters. The measure's author says it would replace the review the city is already doing, but the wording does not automatically cancel that review.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "quote": "Shall the City Charter be amended to require an Independent Affordability and Efficiency Initiative on a regular basis and before any tax rate increase election and requiring the independent contractor to identify annual and multi-year savings that exceed the cost of the contractor’s service?",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Any changes would have to go before voters again.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "If Prop I passes, Bill Aleshire, an Austin lawyer and former Travis County judge who authored the proposition, said it would replace the audit already being done by the city.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The proposal language does not automatically force the current audit to be repealed.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A YES vote adds this outside review to the City Charter. The city must hold it on a regular basis and before any tax rate increase election. The hired company must find savings larger than its own cost. Any later changes would have to go back to voters. The measure's author says it would replace the review the city is already doing, but the wording does not automatically cancel that review.",
+      "fact_check": "unchanged"
+    },
+    "no_means": {
+      "claude_draft": "A NO vote leaves the City Charter unchanged. No charter rule requires this review. The city's current outside review, done by a company called Public Works under a city ordinance, stays in place. The City Council can change or remove an ordinance more easily than a charter rule.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/text/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "already has an outside company called Public Works that audits the city’s departments to find cost-saving measures.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "That's a higher standard than a city ordinance, which can be adjusted more easily by City Council members.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "An ordinance can also be removed entirely by future councils.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The city's current outside review, done by a company called Public Works, stays in place. The City Council can change or remove an ordinance more easily than a charter rule.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": "Save Austin Now, a political action committee, supports Proposition I and led the push to put it on the ballot. Bill Aleshire, who wrote the proposition, also supports it.",
+      "quotes": [
+        {
+          "source_index": 6,
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "quote": "the political action committee Save Austin Now campaigned to add a requirement for the city to conduct an independent efficiency audit every five years and before any tax rate increase election to the City Charter",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.statesman.com/opinion/editorials/article/reject-proposition-i-another-audit-isn-t-22421182.php",
+          "quote": "“Ours is more comprehensive,” Prop I author Bill Aleshire, a taxpayer advocate and former Travis County judge, told our Editorial Board.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Save Austin Now, a political action committee, supports Proposition I and campaigned to add the requirement to the City Charter.",
+      "fact_check": "trimmed"
+    },
+    "opponents": {
+      "claude_draft": "City Council Member Vanessa Fuentes opposes Proposition I. U.S. Rep. Greg Casar and City Council members, including Mike Siegel, Zo Qadri, Ryan Alter, José Velásquez and Chito Vela, joined an event urging voters not to pass it.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "City Council Member Vanessa Fuentes spoke out during an Oct. 7 press conference against the proposal.",
+          "verified": true
+        },
+        {
+          "source_index": 4,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "City Council Members Mike Siegel, Zo Qadri, Ryan Alter, José Velásquez and Chito Vela, as well as U.S. Rep. Greg Casar, D-Austin, were also at the news conference.",
+          "verified": true
+        },
+        {
+          "source_index": 6,
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "quote": "In October, City Council members and U.S. Rep. Greg Casar, D-Austin, attended the Don’t DOGE Our Austin rally outside city hall to urge voters not to pass the proposition.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "City Council Member Vanessa Fuentes opposes Proposition I. U.S. Rep. Greg Casar and City Council members attended a rally urging voters not to pass it.",
+      "fact_check": "trimmed"
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 16,
+    "quotes_verified": 16,
+    "quotes_dropped": 0,
+    "fields_found": 5,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 4,
+    "fields_removed_by_fact_check": 0
+  }
+}

@@ -90,7 +90,9 @@ CHECK_SYSTEM = """You are a strict fact-checker. For each field you get a plain-
 QUOTES that are its only evidence. Return the text with every claim the quotes do not directly
 support removed (numbers, names, dates and effects must match the quotes exactly). Keep the plain,
 neutral wording; do not add anything. If nothing remains, return null. Remove any mention of
-election results."""
+election results. For supporters / opponents: keep a person or group only if their quote shows them
+supporting (or opposing) the measure itself; a recommendation about timing, a staff analysis, a vote
+to place it on the ballot, or a concern is not support or opposition, so remove it."""
 
 
 class PropDraft(BaseModel):
@@ -120,9 +122,13 @@ Rules:
 - Plain English: short sentences, everyday words, about an 8th-grade reading level. No jargon
   without explanation. State money in dollars.
 - yes_means / no_means describe the concrete effect of each vote, not reasons to vote either way.
-- supporters / opponents: name organizations, campaigns or officials on record, as the sources
-  state them. Do NOT include newspaper editorial-board endorsements or voter-guide picks (coverage
-  of those is uneven, which would make some propositions look one-sided). Do not characterize motives.
+- supporters / opponents: name only organizations, campaigns or officials that the sources show
+  publicly taking a position FOR (supporters) or AGAINST (opponents) this measure itself, and say so
+  plainly ("X supports / opposes Proposition _"). These are NOT a position on the measure: a staff
+  recommendation, a suggestion to delay or schedule it differently, a vote to place it on the ballot,
+  a concern, a question, or general praise or criticism of the topic. If no one is on record, null.
+  Do NOT include newspaper editorial-board endorsements or voter-guide picks (coverage of those is
+  uneven, which would make some propositions look one-sided). Do not characterize motives.
 - official_text: copy the complete ballot wording exactly as printed, start to finish, or null.
 - Never recommend a vote or say which side is better."""
 
@@ -156,10 +162,18 @@ def quote_in(quote: str, page: str, window: int = 1500) -> bool:
     return False
 
 
-def search(tv: TavilyClient, query: str, domains: list[str], n: int) -> list[dict]:
+def search(tv: TavilyClient, query: str, domains: list[str], n: int, log: list | None = None) -> list[dict]:
     r = tv.search(query=query, search_depth="advanced", max_results=n,
                   include_domains=domains, include_raw_content="markdown")
-    return [x for x in r.get("results", []) if x.get("raw_content") or x.get("content")]
+    out = [x for x in r.get("results", []) if x.get("raw_content") or x.get("content")]
+    if log is not None:
+        log.append({"tool": "tavily.search", "query": query,
+                    "domains": "official" if domains == OFFICIAL_DOMAINS else "news" if domains == NEWS_DOMAINS
+                    else "official+news",
+                    "results": [{"url": x["url"], "title": x.get("title", ""), "score": x.get("score")} for x in out]})
+    for x in out:
+        x.setdefault("via", "tavily.search")
+    return out
 
 
 def ask(client: anthropic.Anthropic, user: str, out: type[BaseModel], system: str = SYSTEM,
@@ -186,36 +200,69 @@ def discover(tv: TavilyClient, client: anthropic.Anthropic, election: dict) -> l
     return found.propositions
 
 
-def gather(tv: TavilyClient, election: dict, p: PropListing) -> list[dict]:
+def gather(tv: TavilyClient, election: dict, p: PropListing, log: list | None = None) -> list[dict]:
     q = f"Austin {election['date'][:4]} Proposition {p.letter} {p.title}"
+    official = search(tv, q + " ballot language", OFFICIAL_DOMAINS, 3, log)
     seen, out = set(), []
-    for r in search(tv, q + " ballot language", OFFICIAL_DOMAINS, 3) + search(tv, q, NEWS_DOMAINS, 5):
+    for r in official + search(tv, q, NEWS_DOMAINS, 5, log):
         if r["url"] not in seen:
             seen.add(r["url"])
             out.append(r)
+
+    # Official election orders cover every proposition on the ballot and run past MAX_PAGE_CHARS, so the
+    # passage about *this* proposition (its wording, fiscal table) can be cut off. Tavily extract, reranked
+    # by a query about this proposition, pulls exactly those passages from the official documents.
+    urls = [r["url"] for r in official]
+    if urls:
+        ex_query = f"Proposition {p.letter} {p.title} ballot language, fiscal impact, tax rate"
+        entry = {"tool": "tavily.extract", "query": ex_query, "urls": urls, "chunks_per_source": 5}
+        try:
+            ex = tv.extract(urls=urls, extract_depth="advanced", format="markdown",
+                            query=ex_query, chunks_per_source=5)
+        except Exception as e:  # extract is an enrichment; the search pages are still usable
+            entry["error"] = str(e)
+            ex = {}
+        entry["ok"] = [x["url"] for x in ex.get("results", []) if x.get("raw_content")]
+        entry["failed"] = [x.get("url") for x in ex.get("failed_results", [])]
+        if log is not None:
+            log.append(entry)
+        titles = {r["url"]: r.get("title", "") for r in official}
+        for x in ex.get("results", []):
+            if x.get("raw_content"):
+                out.append({"url": x["url"], "via": "tavily.extract", "raw_content": x["raw_content"],
+                            "title": f"{titles.get(x['url']) or x['url']} (passages on Proposition {p.letter})"})
     return out
 
 
-def explain(client: anthropic.Anthropic, election: dict, p: PropListing, sources: list[dict]) -> Proposition:
+FIELDS = ["plain_english", "yes_means", "no_means", "fiscal_impact", "supporters", "opponents"]
+
+
+def explain(client: anthropic.Anthropic, election: dict, p: PropListing, sources: list[dict]
+            ) -> tuple[Proposition, dict]:
+    """Returns the Proposition plus a provenance record: what Claude proposed, what our checks kept."""
     pages = [(r.get("raw_content") or r["content"])[:MAX_PAGE_CHARS] for r in sources]
     srcs = "\n\n".join(f"[{i}] {r['url']} — {r.get('title', '')}\n{pages[i]}" for i, r in enumerate(sources))
     d: PropDraft = ask(client, f"ELECTION: {election['name']}\nPROPOSITION {p.letter}: {p.title}\n\n"
                                f"SOURCES:\n{srcs}\n\nExplain this proposition. Ignore any other "
                                "propositions mentioned in the sources.", PropDraft)
     normed = [_norm(t) for t in pages]
+    prov_fields: dict[str, dict] = {}
 
-    def verify(f: Field_) -> CitedText:
-        cites = []
+    def verify(name: str, f: Field_) -> CitedText:
+        cites, log = [], []
         for q in f.quotes:
-            if 0 <= q.source_index < len(sources) and quote_in(q.quote, normed[q.source_index]):
+            ok = 0 <= q.source_index < len(sources) and quote_in(q.quote, normed[q.source_index])
+            url = sources[q.source_index]["url"] if 0 <= q.source_index < len(sources) else None
+            log.append({"source_index": q.source_index, "url": url, "quote": q.quote, "verified": ok})
+            if ok:
                 s = sources[q.source_index]
                 cites.append(Citation(url=s["url"], title=s.get("title", ""), quote=q.quote))
-        if f.text and cites:
-            return CitedText(status="found", text=f.text, citations=cites)
-        return CitedText()  # no verifiable source -> not_found, by design
+        ct = CitedText(status="found", text=f.text, citations=cites) if f.text and cites else CitedText()
+        prov_fields[name] = {"claude_draft": f.text, "quotes": log,
+                             "after_quote_check": ct.status, "final_text": ct.text, "fact_check": None}
+        return ct  # no verifiable source -> not_found, by design
 
-    names = ["plain_english", "yes_means", "no_means", "fiscal_impact", "supporters", "opponents"]
-    fields = {n: verify(getattr(d, n)) for n in names}
+    fields = {n: verify(n, getattr(d, n)) for n in FIELDS}
 
     # Second pass: drop any claim in the text that its own verified quotes don't support.
     found = {n: f for n, f in fields.items() if f.status == "found"}
@@ -227,18 +274,49 @@ def explain(client: anthropic.Anthropic, election: dict, p: PropListing, sources
         for n, f in found.items():
             new = getattr(chk, n)
             fields[n] = CitedText(status="found", text=new, citations=f.citations) if new else CitedText()
+            prov_fields[n]["final_text"] = new
+            prov_fields[n]["fact_check"] = ("removed" if not new else "unchanged" if new.strip() == f.text.strip()
+                                            else "trimmed")
 
     official = "Official ballot wording not found in sources."
     i = d.official_text_source_index
-    if d.official_text and i is not None and 0 <= i < len(sources) and _norm(d.official_text) in normed[i]:
+    official_ok = bool(d.official_text and i is not None and 0 <= i < len(sources)
+                       and _norm(d.official_text) in normed[i])
+    if official_ok:
         official = d.official_text
 
-    return Proposition(
+    prop = Proposition(
         id=f"prop-{slug(p.letter)}", election_id=election["id"],
         title=f"Proposition {p.letter}: {p.title}", official_text=official,
         **fields,
         generated_at=now(),
     )
+    quotes = [q for f in prov_fields.values() for q in f["quotes"]]
+    prov = {
+        "model": MODEL,
+        "sources": [{"index": i, "url": s["url"], "title": s.get("title", ""), "via": s.get("via", "tavily.search"),
+                     "chars_read": len(pages[i])} for i, s in enumerate(sources)],
+        "official_text": {"claude_proposed": bool(d.official_text), "verified_verbatim": official_ok,
+                          "source_url": sources[i]["url"] if official_ok else None},
+        "fields": prov_fields,
+        "summary": {
+            "sources_read": len(sources),
+            "quotes_proposed": len(quotes),
+            "quotes_verified": sum(q["verified"] for q in quotes),
+            "quotes_dropped": sum(not q["verified"] for q in quotes),
+            "fields_found": sum(f.status == "found" for f in fields.values()),
+            "fields_total": len(FIELDS),
+            "claims_trimmed_by_fact_check": sum(f["fact_check"] == "trimmed" for f in prov_fields.values()),
+            "fields_removed_by_fact_check": sum(f["fact_check"] == "removed" for f in prov_fields.values()),
+        },
+    }
+    return prop, prov
+
+
+def provenance_path(election_id: str, prop_id: str):
+    """Sidecar with how a proposition was built (Tavily calls, quotes kept/dropped). Not part of the schema;
+    format documented in TASKS.md (Y-3) for the UI's "How we decoded this" expander."""
+    return CACHE_DIR / election_id / "provenance" / f"{prop_id}.json"
 
 
 def write_election_index(election: dict, prop_ids: list[str]) -> None:
@@ -285,14 +363,22 @@ def main() -> None:
     done = []
     for p in props:
         console.print(f"\n[cyan]→ Proposition {p.letter}[/] gathering sources…")
-        sources = gather(tv, election, p)
+        log: list[dict] = []
+        sources = gather(tv, election, p, log)
         for s in sources:
-            console.print(f"  [dim]{s['url']}[/dim]")
-        prop = explain(client, election, p, sources)
+            tag = " [magenta](extract)[/]" if s.get("via") == "tavily.extract" else ""
+            console.print(f"  [dim]{s['url']}[/dim]{tag}")
+        prop, prov = explain(client, election, p, sources)
         path = save(prop, proposition_path(election["id"], prop.id))
-        fields = ["plain_english", "yes_means", "no_means", "fiscal_impact", "supporters", "opponents"]
-        found = sum(getattr(prop, f).status == "found" for f in fields)
-        console.print(f"  [green]✓[/] {path.relative_to(CACHE_DIR.parent)}  ({found}/{len(fields)} fields cited)")
+        prov = {"prop_id": prop.id, "election_id": election["id"], "generated_at": prop.generated_at,
+                "tavily_calls": log, **prov}
+        provenance_path(election["id"], prop.id).parent.mkdir(parents=True, exist_ok=True)
+        provenance_path(election["id"], prop.id).write_text(json.dumps(prov, indent=2, ensure_ascii=False) + "\n")
+        sm = prov["summary"]
+        console.print(f"  [green]✓[/] {path.relative_to(CACHE_DIR.parent)}  ({sm['fields_found']}/{sm['fields_total']} "
+                      f"fields cited · {sm['quotes_verified']}/{sm['quotes_proposed']} quotes verified, "
+                      f"{sm['quotes_dropped']} dropped · fact-check trimmed {sm['claims_trimmed_by_fact_check']}, "
+                      f"removed {sm['fields_removed_by_fact_check']})")
         done.append(prop.id)
     write_election_index(election, done)
 

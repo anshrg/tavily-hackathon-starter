@@ -1,0 +1,255 @@
+{
+  "prop_id": "prop-j",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:43:21+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition J City Charter cleanup and corrections ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6899327
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+          "score": 0.6390344338450457
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+          "title": "CITY OF AUSTIN NOTICE OF GENERAL AND SPECIAL ELECTION ...",
+          "score": 0.5269697596219248
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition J City Charter cleanup and corrections",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7823301
+        },
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+          "title": "Austin, Texas, Proposition J, Charter Amendment (November 2026)",
+          "score": 0.741933029619858
+        },
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.6607511375818221
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.6605718180532173
+        },
+        {
+          "url": "https://www.statesman.com/news/courts/article/austin-proposition-j-election-lawsuit-22541861.php",
+          "title": "Austin Proposition J election challenged over ballot language",
+          "score": 0.6327543800591449
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition J City Charter cleanup and corrections ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://services.austintexas.gov/edims/document.cfm?id=480700"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://services.austintexas.gov/edims/document.cfm?id=480700"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+      "title": "CITY OF AUSTIN NOTICE OF GENERAL AND SPECIAL ELECTION ...",
+      "via": "tavily.search",
+      "chars_read": 135
+    },
+    {
+      "index": 3,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 4,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition J, Charter Amendment (November 2026)",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 5,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 140
+    },
+    {
+      "index": 6,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 7,
+      "url": "https://www.statesman.com/news/courts/article/austin-proposition-j-election-lawsuit-22541861.php",
+      "title": "Austin Proposition J election challenged over ballot language",
+      "via": "tavily.search",
+      "chars_read": 5858
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition J)",
+      "via": "tavily.extract",
+      "chars_read": 4005
+    },
+    {
+      "index": 9,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN] (passages on Proposition J)",
+      "via": "tavily.extract",
+      "chars_read": 3083
+    },
+    {
+      "index": 10,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+      "title": "CITY OF AUSTIN NOTICE OF GENERAL AND SPECIAL ELECTION ... (passages on Proposition J)",
+      "via": "tavily.extract",
+      "chars_read": 3088
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Proposition J is a cleanup of Austin's city charter, which works like the city's constitution. It fixes typos, punctuation and sentence structure. It also changes or removes charter language that no longer works because state law or a final court order has replaced it. The measure bundles 24 changes to the charter into one vote. Attorney Bill Aleshire says two of these changes are more than cleanup. He says one gives the City Council more control over the wording of ballot measures started by citizen petition. He says the other removes voter approval for city revenue bonds, a type of city borrowing, and expands what the city can borrow for.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "Prop J is a cleanup of the city’s charter.",
+          "verified": true
+        },
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The city charter is like its constitution.",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "quote": "Shall the City Charter be amended to make non-substantive corrections of typographical errors, punctuation, and sentence structure, and to change or remove language that is moot or unenforceable because it has been superseded by state law or by a final court order?",
+          "verified": true
+        },
+        {
+          "source_index": 7,
+          "url": "https://www.statesman.com/news/courts/article/austin-proposition-j-election-lawsuit-22541861.php",
+          "quote": "The measure asked voters to approve 24 changes to the city charter, describing them as “non-substantive” corrections or changes that were made moot or unenforceable by state law or a court order.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Proposition J is a cleanup of Austin's city charter, which works like the city's constitution. It fixes typos, punctuation and sentence structure. It also changes or removes charter language that is moot or unenforceable because state law or a final court order has replaced it. The measure bundles 24 changes to the charter into one vote.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A yes vote amends the city charter to correct typos, punctuation and sentence structure, and to change or remove language that state law or a court order has replaced.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+          "quote": "A **\"yes\"** vote supported amending the city charter to make corrections, including typographical errors, punctuation, and sentence structure, and to remove language that has been superseded by state law or court order.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A yes vote amends the city charter to correct typos, punctuation and sentence structure, and to remove language that state law or a court order has replaced.",
+      "fact_check": "trimmed"
+    },
+    "no_means": {
+      "claude_draft": "A no vote keeps the current charter wording as it is, without these corrections and removals.",
+      "quotes": [
+        {
+          "source_index": 4,
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
+          "quote": "A **\"no\"** vote opposed amending the city charter to make corrections, including typographical errors, punctuation, and sentence structure, and to remove language that has been superseded by state law or court order.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A no vote opposes amending the city charter to make these corrections and remove language that state law or a court order has replaced.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 6,
+    "quotes_verified": 6,
+    "quotes_dropped": 0,
+    "fields_found": 3,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 3,
+    "fields_removed_by_fact_check": 0
+  }
+}

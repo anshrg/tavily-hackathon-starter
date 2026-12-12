@@ -1,0 +1,280 @@
+{
+  "prop_id": "prop-b",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:40:08+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition B Library facilities bond ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "title": "notice - English",
+          "score": 0.69440633
+        },
+        {
+          "url": "https://www.austintexas.gov/Bond2026",
+          "title": "Shape Austin's 2026 Bond - PublicInput",
+          "score": 0.6939248484362915
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6845360479176417
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition B Library facilities bond",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+          "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+          "score": 0.77081
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.6721567123440595
+        },
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_B,_Library_Bond_Measure_(November_2026)",
+          "title": "Austin, Texas, Proposition B, Library Bond Measure (November 2026)",
+          "score": 0.6667527760572891
+        },
+        {
+          "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+          "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+          "score": 0.6638660335187505
+        },
+        {
+          "url": "https://austinmonitor.com?p=158788",
+          "title": "New libraries, parks, health centers among facilities eyed for 2026 bond proposal - Austin Monitor",
+          "score": 0.6555715229504232
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition B Library facilities bond ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "https://www.austintexas.gov/Bond2026",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "https://www.austintexas.gov/Bond2026",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+      "title": "notice - English",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://www.austintexas.gov/Bond2026",
+      "title": "Shape Austin's 2026 Bond - PublicInput",
+      "via": "tavily.search",
+      "chars_read": 6851
+    },
+    {
+      "index": 2,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 3,
+      "url": "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php",
+      "title": "Austin election 2026: How much could the $295M bond cost taxpayers?",
+      "via": "tavily.search",
+      "chars_read": 10168
+    },
+    {
+      "index": 4,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 5,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_B,_Library_Bond_Measure_(November_2026)",
+      "title": "Austin, Texas, Proposition B, Library Bond Measure (November 2026)",
+      "via": "tavily.search",
+      "chars_read": 141
+    },
+    {
+      "index": 6,
+      "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+      "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+      "via": "tavily.search",
+      "chars_read": 6440
+    },
+    {
+      "index": 7,
+      "url": "https://austinmonitor.com?p=158788",
+      "title": "New libraries, parks, health centers among facilities eyed for 2026 bond proposal - Austin Monitor",
+      "via": "tavily.search",
+      "chars_read": 7612
+    },
+    {
+      "index": 8,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+      "title": "notice - English (passages on Proposition B)",
+      "via": "tavily.extract",
+      "chars_read": 2755
+    },
+    {
+      "index": 9,
+      "url": "https://www.austintexas.gov/Bond2026",
+      "title": "Shape Austin's 2026 Bond - PublicInput (passages on Proposition B)",
+      "via": "tavily.extract",
+      "chars_read": 3375
+    },
+    {
+      "index": 10,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition B)",
+      "via": "tavily.extract",
+      "chars_read": 4018
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://services.austintexas.gov/edims/document.cfm?id=480699"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Proposition B asks if the City of Austin may borrow up to $35,000,000 by selling bonds to fix up, expand, build and equip library buildings. Bonds are a kind of loan that the city pays back over time. The city repays these bonds with property taxes. The top priorities are the existing Hampton Branch at Oak Hill library, with about $20 million, and a new Colony Park branch library, with about $15 million. The work may include more library space, renovations and other building upgrades.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "Should the City Council of the City of Austin, Texas be authorized to issue and sell one or more series of general obligation bonds of the City in the aggregate principal amount of not more than $35,000,000 for the purpose of designing, acquiring, constructing, expanding, renovating, rehabilitating, replacing, improving, upgrading, enhancing, and equipping library facilities, with priority given to the existing Hampton at Oak Hill branch library and a new Colony Park branch library",
+          "verified": true
+        },
+        {
+          "source_index": 1,
+          "url": "https://www.austintexas.gov/Bond2026",
+          "quote": "Proposition B includes a $35 million proposal for (1) the renovation, rehabilitation, and expansion of the existing Hampton Branch at Oak Hill library ($20 million) and (2) a future Colony Park Branch Library ($15 million).",
+          "verified": true
+        },
+        {
+          "source_index": 1,
+          "url": "https://www.austintexas.gov/Bond2026",
+          "quote": "Improvements may include additional library space, facility renovations, and related building upgrades.",
+          "verified": true
+        },
+        {
+          "source_index": 1,
+          "url": "https://www.austintexas.gov/Bond2026",
+          "quote": "These bonds are repaid using property taxes, allowing improvements to be made without taking money away from important services.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Proposition B asks if the City of Austin may borrow up to $35,000,000 by selling bonds to fix up, expand, build and equip library buildings. The city repays these bonds with property taxes. The priorities are the existing Hampton Branch at Oak Hill library, with $20 million, and a new Colony Park branch library, with $15 million. The work may include more library space, renovations and other building upgrades.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A YES vote allows the City Council to sell up to $35,000,000 in bonds for library facilities. It also allows the city to collect property taxes high enough to pay back the bonds and their interest.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $35,000,000 for library facilities and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A YES vote allows the City Council to sell up to $35,000,000 in bonds for library facilities. It also allows the city to collect property taxes high enough to pay back the bonds and their interest.",
+      "fact_check": "unchanged"
+    },
+    "no_means": {
+      "claude_draft": "A NO vote means the City Council does not get permission to sell these $35,000,000 in library bonds or to levy taxes to pay them back.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "Should the City Council of the City of Austin, Texas be authorized to issue and sell one or more series of general obligation bonds of the City in the aggregate principal amount of not more than $35,000,000 for the purpose of designing, acquiring, constructing, expanding, renovating, rehabilitating, replacing, improving, upgrading, enhancing, and equipping library facilities",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A NO vote means the City Council does not get permission to sell these $35,000,000 in library bonds.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": "The city estimates the bonds would cost $35,000,000 plus about $26,026,500 in interest (assuming a 6% interest rate), for a total of about $61,026,500 paid over 20 years. The city estimates the most this would add to yearly taxes on a home valued at $100,000 is $1.10. That figure assumes a $20,000 homestead exemption.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated interest for the debt obligations to be authorized presuming an interest rate of 6% … $26,026,500",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated combined principal and interest required to pay on time and in full the debt obligations to be authorized amortized over 20 years … $61,026,500",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "estimated maximum annual increase in the amount of taxes on a residence homestead with an appraised value of $100,000 to repay the debt obligations to be authorized, if approved … $1.10",
+          "verified": true
+        },
+        {
+          "source_index": 0,
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+          "quote": "This figure assumes application of a homestead exemption of $20,000.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The city estimates the bonds would cost about $26,026,500 in interest (assuming a 6% interest rate), for a total of about $61,026,500 paid over 20 years. The city estimates the most this would add to yearly taxes on a home valued at $100,000 is $1.10. That figure assumes a $20,000 homestead exemption.",
+      "fact_check": "trimmed"
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 10,
+    "quotes_verified": 10,
+    "quotes_dropped": 0,
+    "fields_found": 4,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 3,
+    "fields_removed_by_fact_check": 0
+  }
+}

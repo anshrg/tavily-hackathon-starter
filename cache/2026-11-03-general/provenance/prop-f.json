@@ -1,0 +1,261 @@
+{
+  "prop_id": "prop-f",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:41:36+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition F Campaign contribution and spending limit timing ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6572085
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+          "score": 0.6038246826425394
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
+          "score": 0.5507073906819343
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition F Campaign contribution and spending limit timing",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7620701
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+          "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+          "score": 0.7488059537927079
+        },
+        {
+          "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_F,_Election_Definition_Charter_Amendment_(November_2026)",
+          "title": "Austin, Texas, Proposition F, Election Definition Charter Amendment (November 2026) - Ballotpedia",
+          "score": 0.7466906853952233
+        },
+        {
+          "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+          "title": "Texas 2026 local ballot measures - Ballotpedia",
+          "score": 0.7106752236828345
+        },
+        {
+          "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+          "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+          "score": 0.703740899702891
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition F Campaign contribution and spending limit timing ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 3,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 4,
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 7555
+    },
+    {
+      "index": 5,
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_F,_Election_Definition_Charter_Amendment_(November_2026)",
+      "title": "Austin, Texas, Proposition F, Election Definition Charter Amendment (November 2026) - Ballotpedia",
+      "via": "tavily.search",
+      "chars_read": 104
+    },
+    {
+      "index": 6,
+      "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+      "title": "Texas 2026 local ballot measures - Ballotpedia",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 7,
+      "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+      "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+      "via": "tavily.search",
+      "chars_read": 6440
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition F)",
+      "via": "tavily.extract",
+      "chars_read": 4010
+    },
+    {
+      "index": 9,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN] (passages on Proposition F)",
+      "via": "tavily.extract",
+      "chars_read": 3584
+    },
+    {
+      "index": 10,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ... (passages on Proposition F)",
+      "via": "tavily.extract",
+      "chars_read": 4012
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Austin's city charter limits how much money people can give to candidates for mayor and city council. It also limits campaign spending. For example, the charter text lists a limit of $300 per contributor for each election. These limits go up or down each year based on a federal measure of prices (the Consumer Price Index). Right now, the limits are updated when the city adopts its budget, which is usually in August. Proposition F would have the limits updated by January 1 each year instead. It would also make clear what kind of election the limits apply to.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "This proposal would let the city set the campaign contribution and spending limits on Jan. 1, instead of when the city adopts its budget, which is usually in August.",
+          "verified": true
+        },
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The proposal would also clarify what type of election the contribution and spending limits apply to.",
+          "verified": true
+        },
+        {
+          "source_index": 10,
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "quote": "No candidate for mayor or city council and his or her campaign committee shall accept campaign contributions in excess of $300 per contributor per general. runoff, or special election from any person, except for the candidate and small-donor political committees.",
+          "verified": true
+        },
+        {
+          "source_index": 10,
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "quote": "to increase or decrease in accordance with the most recently published federal government Bureau of Labor Statistics Indicator, Consumer Price Index (CPI-W U.S. City",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Austin's city charter limits how much money people can give to candidates for mayor and city council. It also limits campaign spending. For example, the charter text lists a limit of $300 per contributor for each election. These limits go up or down based on a federal measure of prices (the Consumer Price Index). Right now, the limits are updated when the city adopts its budget, which is usually in August. Proposition F would have the limits set on January 1 instead. It would also make clear what kind of election the limits apply to.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "A yes vote changes the charter so the campaign contribution and spending limits are updated each year by January 1 (or as state law provides), instead of when the city adopts its budget. It also clarifies the meaning of the word \"election\" in the charter.",
+      "quotes": [
+        {
+          "source_index": 10,
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "quote": "The amount of the contribution limit shall be modified each year hY January first or as otherwise provided by state law [with the adoption of the budget] to increase or decrease in accordance with the most recently published federal government Bureau of Labor Statistics Indicator, Consumer Price Index (CPI-W U.S. City",
+          "verified": true
+        },
+        {
+          "source_index": 7,
+          "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+          "quote": "Proposition F would clarify the meaning of the word “election” within the charter and, if approved, would allow campaign contribution and expenditure limits to be modified each year by January 1 instead of when the city adopts the budget.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A yes vote changes the charter so the campaign contribution and spending limits are updated each year by January 1 (or as state law provides), instead of when the city adopts its budget. It also clarifies the meaning of the word \"election\" in the charter.",
+      "fact_check": "unchanged"
+    },
+    "no_means": {
+      "claude_draft": "A no vote keeps the current charter. The campaign contribution and spending limits continue to be updated when the city adopts its budget, which is usually in August, and the charter's wording about \"election\" is not changed.",
+      "quotes": [
+        {
+          "source_index": 3,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "This proposal would let the city set the campaign contribution and spending limits on Jan. 1, instead of when the city adopts its budget, which is usually in August.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "A no vote keeps the campaign contribution and spending limits being set when the city adopts its budget, which is usually in August.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 7,
+    "quotes_verified": 7,
+    "quotes_dropped": 0,
+    "fields_found": 3,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 2,
+    "fields_removed_by_fact_check": 0
+  }
+}

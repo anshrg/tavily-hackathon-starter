@@ -1,0 +1,267 @@
+{
+  "prop_id": "prop-e",
+  "election_id": "2026-11-03-general",
+  "generated_at": "2026-12-12T19:41:13+00:00",
+  "tavily_calls": [
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition E Removing requirement to set Council rules by ordinance ballot language",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.70426184
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.6993348830774332
+        },
+        {
+          "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+          "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+          "score": 0.6561244926303715
+        }
+      ]
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition E Removing requirement to set Council rules by ordinance",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+          "title": "Texas 2026 local ballot measures - Ballotpedia",
+          "score": 0.76803803
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.7360863337262417
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.7048402080520605
+        },
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.6798273784920218
+        },
+        {
+          "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+          "title": "Austin has seven smaller charter amendments. Here's where we stand",
+          "score": 0.6789303817434322
+        }
+      ]
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition E Removing requirement to set Council rules by ordinance ballot language, fiscal impact, tax rate",
+      "urls": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
+      ],
+      "failed": []
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 1,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 2,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 2395
+    },
+    {
+      "index": 3,
+      "url": "https://ballotpedia.org/Texas_2026_local_ballot_measures",
+      "title": "Texas 2026 local ballot measures - Ballotpedia",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 4,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 5,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 6,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 140
+    },
+    {
+      "index": 7,
+      "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+      "title": "Austin has seven smaller charter amendments. Here's where we stand",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 8,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition E)",
+      "via": "tavily.extract",
+      "chars_read": 3999
+    },
+    {
+      "index": 9,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Final-FINAL.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026 (passages on Proposition E)",
+      "via": "tavily.extract",
+      "chars_read": 3999
+    },
+    {
+      "index": 10,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov (passages on Proposition E)",
+      "via": "tavily.extract",
+      "chars_read": 2395
+    }
+  ],
+  "official_text": {
+    "claude_proposed": true,
+    "verified_verbatim": true,
+    "source_url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf"
+  },
+  "fields": {
+    "plain_english": {
+      "claude_draft": "Austin's City Charter is like the city's constitution. Right now, it says the City Council must set its meeting rules and order of business by passing an ordinance, which is a city law. Proposition E removes that requirement. The council could then set its own rules, like public comment time and the meeting agenda, without passing an ordinance.",
+      "quotes": [
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The city charter is like its constitution.",
+          "verified": true
+        },
+        {
+          "source_index": 6,
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "quote": "Proposition E would delete a requirement that makes the City Council determine its meeting rules by passing an ordinance.",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The city currently adopts rules and orders of business by ordinance, which establishes meeting procedures.",
+          "verified": false
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "Austin's City Charter is like the city's constitution. Proposition E would delete a requirement that makes the City Council determine its meeting rules by passing an ordinance. This would give the city more flexibility in changing things like public comment time and the meeting agenda.",
+      "fact_check": "trimmed"
+    },
+    "yes_means": {
+      "claude_draft": "The charter language requiring the council to set its rules and order of business by ordinance is deleted. The council can determine its own rules and order of business without passing an ordinance.",
+      "quotes": [
+        {
+          "source_index": 0,
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "quote": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?",
+          "verified": true
+        },
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "By removing the requirement, the city can \"determine its own rules and order of business.\"",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The charter language requiring the City Council to determine its rules and order of business by ordinance is deleted. The city can determine its own rules and order of business.",
+      "fact_check": "trimmed"
+    },
+    "no_means": {
+      "claude_draft": "The charter keeps requiring the City Council to set its rules and order of business by ordinance, as it does now.",
+      "quotes": [
+        {
+          "source_index": 5,
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "quote": "The city currently adopts rules and orders of business by ordinance, which establishes meeting procedures.",
+          "verified": false
+        },
+        {
+          "source_index": 7,
+          "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+          "quote": "The charter requires Austin to have such an ordinance.",
+          "verified": true
+        }
+      ],
+      "after_quote_check": "found",
+      "final_text": "The charter keeps requiring Austin to have an ordinance setting the council's rules.",
+      "fact_check": "trimmed"
+    },
+    "fiscal_impact": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "supporters": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    },
+    "opponents": {
+      "claude_draft": null,
+      "quotes": [],
+      "after_quote_check": "not_found",
+      "final_text": null,
+      "fact_check": null
+    }
+  },
+  "summary": {
+    "sources_read": 11,
+    "quotes_proposed": 8,
+    "quotes_verified": 6,
+    "quotes_dropped": 2,
+    "fields_found": 3,
+    "fields_total": 6,
+    "claims_trimmed_by_fact_check": 3,
+    "fields_removed_by_fact_check": 0
+  }
+}

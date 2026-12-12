@@ -5,33 +5,33 @@
   "official_text": "Shall the City Charter be amended to make non-substantive corrections of typographical errors, punctuation, and sentence structure, and to change or remove language that is moot or unenforceable because it has been superseded by state law or by a final court order?",
   "plain_english": {
     "status": "found",
-    "text": "The city charter is like Austin's constitution. Proposition J is a cleanup of the charter. It makes non-substantive corrections of typos, punctuation, and sentence structure. It also changes or removes charter language that is moot or unenforceable because it has been superseded by state law or a final court order. The City Council put this measure on the ballot.",
+    "text": "Proposition J is a cleanup of Austin's city charter, which works like the city's constitution. It fixes typos, punctuation and sentence structure. It also changes or removes charter language that is moot or unenforceable because state law or a final court order has replaced it. The measure bundles 24 changes to the charter into one vote.",
     "citations": [
-      {
-        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
-        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
-        "quote": "The city charter is like its constitution."
-      },
       {
         "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
         "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
         "quote": "Prop J is a cleanup of the city’s charter."
       },
       {
-        "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
-        "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
-        "quote": "Proposition J: Shall the City Charter be amended to make non-substantive corrections of typographical errors, punctuation, and sentence structure, and to change or remove language that is moot or unenforceable because it has been superseded by state law or by a final court order?"
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "The city charter is like its constitution."
       },
       {
-        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
-        "title": "Austin, Texas, Proposition J, Charter Amendment (November 2026)",
-        "quote": "This measure was put on the ballot through a vote of the governing body of Austin."
+        "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "title": "Travis County Joint General and Special Elections November 3, 2026",
+        "quote": "Shall the City Charter be amended to make non-substantive corrections of typographical errors, punctuation, and sentence structure, and to change or remove language that is moot or unenforceable because it has been superseded by state law or by a final court order?"
+      },
+      {
+        "url": "https://www.statesman.com/news/courts/article/austin-proposition-j-election-lawsuit-22541861.php",
+        "title": "Austin Proposition J election challenged over ballot language",
+        "quote": "The measure asked voters to approve 24 changes to the city charter, describing them as “non-substantive” corrections or changes that were made moot or unenforceable by state law or a court order."
       }
     ]
   },
   "yes_means": {
     "status": "found",
-    "text": "A yes vote supports amending the city charter to correct typos, punctuation, and sentence structure, and to remove language that has been superseded by state law or court order.",
+    "text": "A yes vote amends the city charter to correct typos, punctuation and sentence structure, and to remove language that state law or a court order has replaced.",
     "citations": [
       {
         "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
@@ -42,7 +42,7 @@
   },
   "no_means": {
     "status": "found",
-    "text": "A no vote opposes amending the city charter to correct typos, punctuation, and sentence structure, and to remove language that has been superseded by state law or court order.",
+    "text": "A no vote opposes amending the city charter to make these corrections and remove language that state law or a court order has replaced.",
     "citations": [
       {
         "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_J,_Charter_Amendment_(November_2026)",
@@ -66,5 +66,5 @@
     "text": null,
     "citations": []
   },
-  "generated_at": "2026-12-12T19:09:35+00:00"
+  "generated_at": "2026-12-12T19:43:21+00:00"
 }
