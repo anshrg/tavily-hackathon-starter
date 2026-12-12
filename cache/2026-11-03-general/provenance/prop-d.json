@@ -72,6 +72,85 @@
         "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package"
       ],
       "failed": []
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition D Removing weekly City Council meeting requirement fiscal note financial impact cost estimate",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+          "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+          "score": 0.48990768
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+          "title": "ORDINANCE NO",
+          "score": 0.4394620873731142
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "title": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "score": 0.4046574384087256
+        },
+        {
+          "url": "https://www.austintexas.gov/council/2026/20260728-reg",
+          "title": "July 28, 2026 Austin City Council Budget Meeting | AustinTexas.gov",
+          "score": 0.3795847620453726
+        },
+        {
+          "url": "https://www.austintexas.gov/council/2026/20261105-reg",
+          "title": "November 5, 2026 Austin City Council Regular Meeting | AustinTexas.gov",
+          "score": 0.3639691502840047
+        }
+      ],
+      "pass": "fiscal follow-up"
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition D Removing weekly City Council meeting requirement cost to taxpayers budget",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+          "title": "The Texan Explains: City of Austin propositions on November ballot",
+          "score": 0.5961393
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+          "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+          "score": 0.5926021048882573
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.5798781283654185
+        },
+        {
+          "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+          "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+          "score": 0.5599810316530022
+        }
+      ],
+      "pass": "fiscal follow-up"
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition D fiscal impact, estimated cost, financial impact, tax rate",
+      "urls": [
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+        "https://services.austintexas.gov/edims/document.cfm?id=478217",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "https://www.austintexas.gov/council/2026/20260728-reg"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+        "https://services.austintexas.gov/edims/document.cfm?id=478217",
+        "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "https://www.austintexas.gov/council/2026/20260728-reg"
+      ],
+      "pass": "fiscal follow-up"
     }
   ],
   "model": "claude-opus-5-5",
@@ -152,6 +231,97 @@
       "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov (passages on Proposition D)",
       "via": "tavily.extract",
       "chars_read": 2395
+    },
+    {
+      "index": 11,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 2395
+    },
+    {
+      "index": 12,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+      "title": "ORDINANCE NO",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 13,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "title": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 14,
+      "url": "https://www.austintexas.gov/council/2026/20260728-reg",
+      "title": "July 28, 2026 Austin City Council Budget Meeting | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 6085
+    },
+    {
+      "index": 15,
+      "url": "https://www.austintexas.gov/council/2026/20261105-reg",
+      "title": "November 5, 2026 Austin City Council Regular Meeting | AustinTexas.gov",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 16,
+      "url": "https://thedailytexan.com/2026/10/19/the-texan-explains-city-of-austin-propositions-on-november-ballot",
+      "title": "The Texan Explains: City of Austin propositions on November ballot",
+      "via": "tavily.search",
+      "chars_read": 140
+    },
+    {
+      "index": 17,
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 7555
+    },
+    {
+      "index": 18,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 19,
+      "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+      "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+      "via": "tavily.search",
+      "chars_read": 3621
+    },
+    {
+      "index": 20,
+      "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+      "title": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package (passages on Proposition D cost)",
+      "via": "tavily.extract",
+      "chars_read": 2395
+    },
+    {
+      "index": 21,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=478217",
+      "title": "https://services.austintexas.gov/edims/document.cfm?id=478217 (passages on Proposition D cost)",
+      "via": "tavily.extract",
+      "chars_read": 3412
+    },
+    {
+      "index": 22,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "title": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf (passages on Proposition D cost)",
+      "via": "tavily.extract",
+      "chars_read": 4006
+    },
+    {
+      "index": 23,
+      "url": "https://www.austintexas.gov/council/2026/20260728-reg",
+      "title": "https://www.austintexas.gov/council/2026/20260728-reg (passages on Proposition D cost)",
+      "via": "tavily.extract",
+      "chars_read": 3253
     }
   ],
   "official_text": {
@@ -225,7 +395,8 @@
       "quotes": [],
       "after_quote_check": "not_found",
       "final_text": null,
-      "fact_check": null
+      "fact_check": null,
+      "pass": "fiscal follow-up"
     },
     "supporters": {
       "claude_draft": null,
@@ -243,7 +414,7 @@
     }
   },
   "summary": {
-    "sources_read": 11,
+    "sources_read": 24,
     "quotes_proposed": 6,
     "quotes_verified": 6,
     "quotes_dropped": 0,

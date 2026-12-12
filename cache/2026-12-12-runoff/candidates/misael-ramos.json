@@ -2,10 +2,10 @@
   "id": "misael-ramos",
   "name": "Misael Ramos",
   "race_id": "council-d1",
-  "website": null,
+  "website": "https://misaelforaustin.com",
   "background": {
     "status": "found",
-    "text": "Business analyst and former state employee. Ramos is a candidate in the Austin City Council District 1 runoff. He points to seven years on the board of the Blackland Community Development Corporation, about three of them as chair.",
+    "text": "Business analyst and former state employee. Ramos is a business analyst who says he has served as board president of the Blackland Community Development Corporation and president of the Rogers Washington-Holy Cross Neighborhood Association. He is in the East Austin District 1 runoff.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
@@ -13,9 +13,14 @@
         "quote": "East Austin’s District 1 runoff will pit Amber Goodwin, a former Travis County assistant district attorney, against Misael Ramos, a business analyst and former state employee."
       },
       {
-        "url": "https://www.statesman.com/news/article/austin-district-1-70-vote-runoff-22521294.php",
-        "title": "Austin District 1 runoff: Goodwin and Ramos separated by 70 votes",
-        "quote": "Ramos pointed to his seven years serving on the board of the Blackland Community Development Corporation, including about three years as chair"
+        "url": "https://ballotpedia.org/Misael_Ramos",
+        "title": "Misael Ramos",
+        "quote": "I've served as Board President of Blackland Community Development Corporation & President of the Rogers Washington-Holy Cross Neighborhood Association."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+        "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
+        "quote": "He works as a business analyst, most recently for the Texas General Land Office and Indeed.com."
       }
     ]
   },
@@ -24,17 +29,12 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He says this will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing.",
+        "text": "Ramos says he will advocate for an equity overlay amendment in HOME, forgivable loans for ADUs, and tools for social housing.",
         "citations": [
-          {
-            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
-            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
-            "quote": "Be intentional about building deeply affordable housing, and make it cheaper for affordable housing developers to develop in our city."
-          },
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
             "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "This will include advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing that stabilizes costs for all residents."
+            "quote": "advocacy for an equity overlay amendment in HOME, forgivable loans for ADUs, and developing tools for social housing that stabilizes costs for all residents"
           }
         ]
       }
@@ -43,12 +43,17 @@
       "issue": "homelessness",
       "position": {
         "status": "found",
-        "text": "Ramos says the city must fully invest in social services under Austin Public Health as preventative measures to keep community members from falling into homelessness.",
+        "text": "Ramos says he would support the bond.",
         "citations": [
           {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "we must fully invest in the network of social services under Austin Public Health, from vaccines to nutrition, that act as preventative measures to keep members of our community from falling into homelessness, illness, or violent criminal activity."
+            "url": "https://cbsaustin.com/news/local/austin-city-council-district-1-candidates-pitch-housing-affordability-plans-at-forum",
+            "title": "Austin City Council District 1 candidates pitch housing affordability plans at forum",
+            "quote": "I would definitely support the bond."
+          },
+          {
+            "url": "https://cbsaustin.com/news/local/austin-city-council-district-1-candidates-pitch-housing-affordability-plans-at-forum",
+            "title": "Austin City Council District 1 candidates pitch housing affordability plans at forum",
+            "quote": "If we are thinking about homelessness and unhoused people, that is where we need to start."
           }
         ]
       }
@@ -57,7 +62,7 @@
       "issue": "transit",
       "position": {
         "status": "found",
-        "text": "Ramos says he supports Project Connect. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect.",
+        "text": "Ramos says he supports Project Connect and wants District 1 to be part of the planning for more rapid transit in the district.",
         "citations": [
           {
             "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
@@ -65,9 +70,9 @@
             "quote": "Yeah, I support Project Connect."
           },
           {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "I will advocate for greater transit equity, including better east-west bus connections and more anti-displacement dollars in future phases of Project Connect."
+            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
+            "quote": "So, I think that we need to be a part of the planning around getting more rapid transit here in the district."
           }
         ]
       }
@@ -76,12 +81,12 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Ramos's campaign materials say he has long advocated for police accountability and public safety strategies informed by community.",
+        "text": "Ramos says he will promote community-oriented solutions to reduce violent crime and support funding parity across public safety departments.",
         "citations": [
           {
-            "url": "https://ballotpedia.org/Misael_Ramos",
-            "title": "Misael Ramos",
-            "quote": "As a community organizer, Misael has long advocated for police accountability and public safety strategies informed by community."
+            "url": "https://onyourballot.vote411.org/race-detail.do?id=73033523",
+            "title": "City of Austin, City Council, District 1 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+            "quote": "I will promote community-oriented solutions to reduce violent crime, and support funding parity across public safety departments to ensure timely, effective, & quality responses to incidents and emergencies."
           }
         ]
       }
@@ -90,12 +95,12 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Ramos says he wants to bring down costs for working families. His campaign says Austin should spend less on private consultants and contracts and more on public resources and services.",
+        "text": "Ramos says the city should be intentional about building deeply affordable housing and make it cheaper for affordable housing developers to build. He also says Austin should spend less on private consultants and contracts and more on public resources and services.",
         "citations": [
           {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "We need to bring down costs for working families and restore their voices to City Hall."
+            "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+            "title": "Austin City Council District 1 candidates for 2026 election | KUT Radio, Austin's NPR Station",
+            "quote": "Be intentional about building deeply affordable housing, and make it cheaper for affordable housing developers to develop in our city."
           },
           {
             "url": "https://ballotpedia.org/Misael_Ramos",
@@ -126,7 +131,11 @@
     "\"Misael Ramos\" Austin Austin City Council, District 1 public safety police position",
     "\"Misael Ramos\" Austin Austin City Council, District 1 taxes budget affordability position",
     "\"Misael Ramos\" Austin Austin City Council, District 1 transit Project Connect light rail position",
+    "\"Misael Ramos\" Austin City Council candidate questionnaire (vote411.org)",
+    "crawl https://misaelforaustin.com (3 pages)",
+    "https://onyourballot.vote411.org/candidate-index.do?c=27179377",
+    "https://onyourballot.vote411.org/race-detail.do?id=73033523",
     "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
-  "generated_at": "2026-12-12T19:16:07+00:00"
+  "generated_at": "2026-12-12T20:12:28+00:00"
 }

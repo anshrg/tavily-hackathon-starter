@@ -1,0 +1,34 @@
+{
+ "query": "Neha Shah Austin City Council candidate questionnaire",
+ "follow_up_questions": null,
+ "answer": null,
+ "images": [],
+ "results": [
+  {
+   "url": "https://onyourballot.vote411.org/m/race-detail.do?id=73033536",
+   "title": "City of Austin, City Council, District 3 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+   "content": "# Voter Guide\n## City of Austin, City Council, District 3 Choose 1\nCandidate picture\nCandidate picture\n\nCandidate picture\n\n# José Velásquez (-)\n\n### Biographical Information\n\n### Qualifications: What specific training and experience prepared you for this position?\n\n### Public Safety: How do you plan to address issues related to public safety, keeping communities safe while preserving individual rights?\n\n### Infrastructure: How would you bolster infrastructure in regards to population growth, especially in traffic / transportation and housing?\n\n### Data Centers: What is your position on data center development, and what specific policies or regulations regarding natural resource usage would you support regarding data centers?\n\nCandidate picture [...] \n\n# Neha Shah (-)\n## Qualifications: What specific training and experience prepared you for this position?\n",
+   "score": 0.7040584,
+   "raw_content": null,
+   "id": "e05543-00"
+  },
+  {
+   "url": "https://onyourballot.vote411.org/m/race-detail.do?id=73033540",
+   "title": "City of Austin, City Council, District 8 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+   "content": "Title: City of Austin, City Council, District 8 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+   "score": 0.3441906315263262,
+   "raw_content": null,
+   "id": "f85e17-01"
+  },
+  {
+   "url": "http://onyourballot.vote411.org/m/candidate-detail.do?id=73253622",
+   "title": "Mounds View City Council Member — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+   "content": "# Voter Guide\n# Julie Clark (NP)\n\n### Biographical Information\n\n### Why are you the best candidate for this position? (750 characters)\n\n### If elected, what will your top three priorities be and why? (500 characters)\n\n### How do you plan to engage with and represent all members of our diverse community?(500 characters)\n\n### What steps will you take to ensure transparency and accountability in city government? (500 characters)\n\nCandidate picture",
+   "score": 0.09465405084218742,
+   "raw_content": null,
+   "id": "1132b9-02"
+  }
+ ],
+ "response_time": 2.18,
+ "request_id": "2accd658-3de0-4924-9ef5-16279501cfd0"
+}

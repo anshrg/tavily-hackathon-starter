@@ -56,7 +56,11 @@ OFFICIAL_DOMAINS = ["votetravis.gov", "austintexas.gov", "traviscountytx.gov"]
 NEWS_DOMAINS = [
     "kut.org", "austinmonitor.com", "statesman.com", "communityimpact.com", "vote411.org",
     "austinchronicle.com", "texastribune.org", "ballotpedia.org",
+    "kxan.com", "kvue.com", "cbsaustin.com", "fox7austin.com",  # Austin TV newsrooms
 ]
+NOT_CAMPAIGN_SITES = ["instagram.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "linkedin.com",
+                      "actblue.com", "branch.vote", "playpotus.com", "texasforwardparty.org"]
+SITE_PAGES = 8  # campaign-site pages read per candidate (same cap for everyone)
 ISSUE_QUERY = {
     "housing": "housing zoning land development code",
     "homelessness": "homelessness",
@@ -107,6 +111,19 @@ def extract(urls: list[str], query: str | None = None) -> list[dict]:
         return _cached("extract", params, _tavily.extract).get("results", [])
     except Exception as exc:
         print(f"  ! extract failed ({urls}): {exc}", file=sys.stderr)
+        return []
+
+
+def crawl(url: str, instructions: str) -> list[dict]:
+    """Read a campaign site beyond its home page (issues, priorities, endorsements pages)."""
+    global _tavily
+    _tavily = _tavily or TavilyClient()
+    params = {"url": url, "instructions": instructions, "max_depth": 2, "limit": SITE_PAGES,
+              "extract_depth": "advanced", "allow_external": False}
+    try:
+        return _cached("crawl", params, _tavily.crawl).get("results", [])[:SITE_PAGES]
+    except Exception as exc:
+        print(f"  ! crawl failed ({url}): {exc}", file=sys.stderr)
         return []
 
 
@@ -315,8 +332,21 @@ def enrich(election_id: str, race_id: str, name: str, office: str = "") -> Candi
     site_hits = search(site_q, [], max_results=5)
     own = [r["url"] for r in site_hits if _looks_like_campaign_site(r, name)][:1]
     if own:
-        results += extract(own, query=" ".join(ISSUE_QUERY.values()))
-        searched.append(own[0])
+        # Crawl the whole site (issue and endorsement pages are usually separate), same cap for everyone;
+        # fall back to the single page if crawl returns nothing.
+        pages = crawl(own[0], "Pages about the candidate's issues, priorities, platform, background and "
+                              "endorsements")
+        for pg in pages:
+            pg["title"] = pg.get("title") or f"{name} campaign site: {urlparse(pg['url']).path or '/'}"
+        results += pages or extract(own, query=" ".join(ISSUE_QUERY.values()))
+        searched.append(f"crawl {own[0]} ({len(pages)} pages)" if pages else own[0])
+    # League of Women Voters questionnaire (VOTE411): every candidate gets the same questions.
+    v_q = f'"{name}" Austin City Council candidate questionnaire'
+    searched.append(f"{v_q} (vote411.org)")
+    v_hits = [r["url"] for r in search(v_q, ["vote411.org"], max_results=3)]
+    if v_hits:
+        results += extract(v_hits[:2], query=f"{name} " + " ".join(ISSUE_QUERY.values()))
+        searched += v_hits[:2]
 
     evidence = build_evidence(results)
     print(f"  {len(searched)} queries, {len(evidence)} unique sources")
@@ -349,10 +379,13 @@ def enrich(election_id: str, race_id: str, name: str, office: str = "") -> Candi
 
 
 def _looks_like_campaign_site(result: dict, name: str) -> bool:
-    """Campaign sites put the candidate's name in the domain (e.g. ryanalter.com), not the path."""
+    """Campaign sites put the candidate's first or last name in the domain (ryanalter.com, nehaforatx.com),
+    not the path. Social networks, donation pages and voter-guide aggregators are not campaign sites."""
     host = urlparse(result.get("url", "")).hostname or ""
-    last = _norm(cid(name).split("-")[-1])
-    return bool(host) and last in host.replace("-", "") and not any(d in host for d in NEWS_DOMAINS)
+    parts = cid(name).split("-")
+    names = {_norm(t) for t in (parts[0], parts[-1]) if len(t) >= 4}
+    return (bool(host) and any(n in host.replace("-", "") for n in names)
+            and not any(host == d or host.endswith("." + d) for d in NEWS_DOMAINS + NOT_CAMPAIGN_SITES))
 
 
 def enrich_all(election_id: str) -> None:

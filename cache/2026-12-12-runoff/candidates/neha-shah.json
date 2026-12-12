@@ -2,7 +2,7 @@
   "id": "neha-shah",
   "name": "Neha Shah",
   "race_id": "council-d3",
-  "website": null,
+  "website": "https://www.nehaforatx.com",
   "background": {
     "status": "found",
     "text": "Product manager for Expedia Group and tech entrepreneur. Neha Shah is a product manager for Expedia Group and a tech entrepreneur who moved to District 3 eight years ago.",
@@ -24,17 +24,17 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Shah says she would reduce permitting bureaucracy to improve housing access and provide funds or resources for repairing or restoring existing homes. She also supports a right-to-return policy for displaced residents.",
+        "text": "Shah proposes amending the city's HOME legislation to require real affordability and penalties for undemonstrated outcomes. She says she is pro-housing and pro-growth.",
         "citations": [
           {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "Reduce permitting bureaucracy to improve housing access, funds/resources for repairing or restoring existing homes"
+            "url": "https://www.nehaforatx.com/affordability",
+            "title": "Neha Shah campaign site: /affordability",
+            "quote": "Amending HOME legislation to require real affordability and penalties for undemonstrated outcomes."
           },
           {
-            "url": "https://ballotpedia.org/Neha_Shah",
-            "title": "Neha Shah",
-            "quote": "A right to return policy for displaced residents"
+            "url": "https://www.nehaforatx.com/issues",
+            "title": "Neha Shah campaign site: /issues",
+            "quote": "I am pro-growth, pro-housing, pro-business"
           }
         ]
       }
@@ -43,17 +43,17 @@
       "issue": "homelessness",
       "position": {
         "status": "found",
-        "text": "Shah's campaign materials say she believes homelessness is driven by a combination of housing costs, domestic violence, job loss and lack of mental health supports, and frame it as a human crisis rather than a law enforcement problem.",
+        "text": "Shah says clearing encampments without addressing root causes is cruel and ineffective. She would move homelessness services under Austin Housing.",
         "citations": [
           {
-            "url": "https://ballotpedia.org/Neha_Shah",
-            "title": "Neha Shah",
-            "quote": "Neha believes homelessness is driven by a combination of housing costs, domestic violence, job loss, lack of mental health supports"
+            "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
+            "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
+            "quote": "Clearing encampments without addressing root causes is cruel and ineffective."
           },
           {
-            "url": "https://ballotpedia.org/Neha_Shah",
-            "title": "Neha Shah",
-            "quote": "Treating Homelessness as a Human Crisis, not a Law Enforcement Problem"
+            "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
+            "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
+            "quote": "I'd move homelessness services under Austin Housing, so we're solving the actual housing problem, not just managing it."
           }
         ]
       }
@@ -62,17 +62,17 @@
       "issue": "transit",
       "position": {
         "status": "found",
-        "text": "Shah says she supports reliable, common-sense and accessible transit options to reduce individual car dependency. She also says she would hold Project Connect accountable to taxpayers.",
+        "text": "Shah proposes holding CapMetro accountable to Transit Plan 2035's higher-frequency bus routes in D3 neighborhoods and completing a practical and usable light rail. She says she will push for reliable transit for all riders.",
         "citations": [
           {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "reliable, common-sense and accessible transit options to reduce individual car-dependency"
+            "url": "https://www.nehaforatx.com/affordability",
+            "title": "Neha Shah campaign site: /affordability",
+            "quote": "holding CapMetro accountable to Transit Plan 2035's higher-frequency bus routes in D3 neighborhoods, and completion of a practical and usable Light Rail"
           },
           {
-            "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
-            "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
-            "quote": "hold Project Connect and the Convention Center accountable to taxpayers"
+            "url": "https://onyourballot.vote411.org/m/race-detail.do?id=73033536",
+            "title": "City of Austin, City Council, District 3 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+            "quote": "will push for reliable transit for all riders."
           }
         ]
       }
@@ -81,17 +81,17 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Shah says she would freeze the APD budget. She also lists a sense of public and community safety, especially to end chronic homelessness, as a key issue.",
+        "text": "Shah says public safety means community investment rather than just bigger police budgets, and says she would freeze the APD budget.",
         "citations": [
+          {
+            "url": "https://onyourballot.vote411.org/m/race-detail.do?id=73033536",
+            "title": "City of Austin, City Council, District 3 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+            "quote": "Public safety means community investment, not just bigger police budgets."
+          },
           {
             "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
             "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
-            "quote": "I'd freeze the APD budget, audit existing bonds before new ones"
-          },
-          {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "Sense of public and community safety especially to end chronic homelessness."
+            "quote": "I'd freeze the APD budget"
           }
         ]
       }
@@ -100,17 +100,17 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Shah says she would audit existing bonds before new ones and end corporate tax breaks, like the Dog's Head deal, that lack community benefits.",
+        "text": "Shah says she would audit existing bonds before new ones and hold Project Connect and the Convention Center accountable to taxpayers. She also proposes reviving and expanding Austin's abandoned Household Affordability Tracker.",
         "citations": [
           {
             "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
             "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
-            "quote": "No more corporate tax breaks, like the Dog's Head deal, without community benefits."
+            "quote": "audit existing bonds before new ones, and hold Project Connect and the Convention Center accountable to taxpayers."
           },
           {
-            "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
-            "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
-            "quote": "audit existing bonds before new ones"
+            "url": "https://www.nehaforatx.com/affordability",
+            "title": "Neha Shah campaign site: /affordability",
+            "quote": "Reviving and expanding Austin's abandoned Household Affordability Tracker."
           }
         ]
       }
@@ -118,7 +118,7 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "Endorsed by Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association. Gavin \"Gavino\" Fernandez Jr. said he would endorse Shah.",
+    "text": "Endorsed by Gavin \"Gavino\" Fernandez Jr., Forward Texas, League of Independent Voters of Texas and the Zilker Neighborhood Association.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
@@ -141,7 +141,11 @@
     "\"Neha Shah\" Austin Austin City Council, District 3 public safety police position",
     "\"Neha Shah\" Austin Austin City Council, District 3 taxes budget affordability position",
     "\"Neha Shah\" Austin Austin City Council, District 3 transit Project Connect light rail position",
+    "\"Neha Shah\" Austin City Council candidate questionnaire (vote411.org)",
+    "crawl https://www.nehaforatx.com (8 pages)",
+    "https://onyourballot.vote411.org/m/race-detail.do?id=73033536",
+    "https://onyourballot.vote411.org/m/race-detail.do?id=73033540",
     "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
-  "generated_at": "2026-12-12T19:17:20+00:00"
+  "generated_at": "2026-12-12T20:12:46+00:00"
 }

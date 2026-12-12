@@ -17,7 +17,8 @@ from pipeline.schema import CACHE_DIR, CitedText, list_elections, load_candidate
 # Domains the pipelines search (pipeline/propositions.py and pipeline/candidates.py), labelled by type.
 OFFICIAL = ["austintexas.gov", "votetravis.gov", "traviscountytx.gov", "sos.state.tx.us", "votetexas.gov"]
 NEWS = ["kut.org", "statesman.com", "communityimpact.com", "austinmonitor.com", "thedailytexan.com",
-        "austin.culturemap.com", "texastribune.org", "austinchronicle.com", "ballotpedia.org", "vote411.org"]
+        "austin.culturemap.com", "texastribune.org", "austinchronicle.com", "ballotpedia.org", "vote411.org",
+        "kxan.com", "kvue.com", "cbsaustin.com", "fox7austin.com", "axios.com"]
 
 FIELD_LABELS = {"plain_english": "Plain English", "yes_means": "A YES vote", "no_means": "A NO vote",
                 "fiscal_impact": "Cost", "supporters": "Supporters", "opponents": "Opponents"}

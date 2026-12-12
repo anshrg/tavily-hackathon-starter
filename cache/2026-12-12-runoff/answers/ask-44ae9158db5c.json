@@ -1,5 +1,5 @@
 {
- "answer": "In our records, three candidates mention Project Connect by name. None mention light rail specifically.\n\n- **Amber K. Goodwin (D1):** We searched and found no public source on her transit views.\n- **Misael Ramos (D1):** Ramos says he supports Project Connect. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect. :blue-badge[1]\n- **Neha Shah (D3):** Shah says she supports reliable, common-sense and accessible transit options to reduce individual car dependency. She also says she would hold Project Connect accountable to taxpayers. :blue-badge[2]\n- **José Velásquez (D3):** Velásquez has said he is excited about Project Connect. He lists transit among the infrastructure items he would prioritize. :blue-badge[3]\n- **Ryan Alter (D5):** He doesn't name Project Connect, but says he would prioritize projects that reduce commute times and improve neighborhood infrastructure. :blue-badge[4]\n- **David Weinberg (D5):** He doesn't name Project Connect, but says he would work to expand and improve bus service and safety, expand microtransit options, and address traffic flow and signal problems in the district. :blue-badge[5]",
+ "answer": "Our records show three candidates who mention Project Connect by name. None of them mention light rail specifically.\n\n- **Misael Ramos (District 1):** Ramos says he supports Project Connect. He says he will advocate for better east-west bus connections and more anti-displacement funding in future phases of Project Connect. :blue-badge[1]\n- **Neha Shah (District 3):** Shah says she supports reliable, common-sense and accessible transit options to reduce individual car dependency. She also says she would hold Project Connect accountable to taxpayers. :blue-badge[2]\n- **José Velásquez (District 3):** Velásquez has said he is excited about Project Connect. He lists transit among the infrastructure items he would prioritize. :blue-badge[3]\n\nRyan Alter and David Weinberg (District 5) discuss transportation, but our records don't show them naming Project Connect. For Amber Goodwin (District 1), we searched and found no public source on her transit views.",
  "notes": [
   {
    "n": 1,
@@ -24,28 +24,12 @@
    "urls": [
     "https://www.kut.org/politics/2022-12-01/east-austinites-are-voting-on-a-new-council-member-heres-where-d3-candidates-stand-on-key-issues"
    ]
-  },
-  {
-   "n": 4,
-   "label": "Ryan Alter (Austin City Council, District 5) · Transit & Project Connect",
-   "quote": "Alter says he would prioritize projects that reduce commute times and improve neighborhood infrastructure.",
-   "urls": [
-    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
-   ]
-  },
-  {
-   "n": 5,
-   "label": "David Weinberg (Austin City Council, District 5) · Transit & Project Connect",
-   "quote": "Weinberg says he would work to expand and improve bus service and safety, expand microtransit options, and address traffic flow and signal problems in the district.",
-   "urls": [
-    "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates"
-   ]
   }
  ],
  "how": "Claude Opus 5.5 · 41 cited records",
  "question": "Which candidates talk about Project Connect or light rail?",
  "scope": "all",
  "kind": "ask",
- "seconds": 6.178049325942993,
- "generated_at": "2026-12-12T19:45:35+00:00"
+ "seconds": 4.228653192520142,
+ "generated_at": "2026-12-12T20:00:02+00:00"
 }

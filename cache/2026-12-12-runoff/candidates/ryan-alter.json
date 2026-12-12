@@ -5,12 +5,12 @@
   "website": null,
   "background": {
     "status": "found",
-    "text": "Ryan Alter is a member of the Austin City Council representing District 5. He is a former Capitol staffer and Harvard Law School graduate.",
+    "text": "Ryan Alter is the Austin City Council member for District 5, in office since January 6, 2023. He is described as a former Capitol staffer and Harvard Law School graduate.",
     "citations": [
       {
         "url": "https://ballotpedia.org/Ryan_Alter",
         "title": "Ryan Alter",
-        "quote": "Ryan Alter is a member of the Austin City Council in Texas, representing District 5."
+        "quote": "Ryan Alter is a member of the Austin City Council in Texas, representing District 5. He assumed office on January 6, 2023."
       },
       {
         "url": "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php",
@@ -24,12 +24,17 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Alter says his top accomplishments in office include lowering housing costs.",
+        "text": "Alter says he promised to modernize the city's rules so more housing more people could afford could be built. He has said Austin's compatibility rules are overly restrictive.",
         "citations": [
           {
-            "url": "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php",
-            "title": "Austin City Council District 5 runoff: Ryan Alter vs. David Weinberg",
-            "quote": "He said his top three accomplishments in office were lowering housing costs, protecting the environment and increasing shelter and housing capacity to address homelessness."
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "I promised we’d modernize our rules so that we could build more housing more people could afford"
+          },
+          {
+            "url": "https://www.kut.org/austin/2023-03-21/austin-tried-and-failed-to-rewrite-its-land-code-republican-lawmakers-might-do-it-for-them",
+            "title": "Austin tried and failed to rewrite its land code. Republican lawmakers might do it for them. | KUT Radio, Austin's NPR Station",
+            "quote": "I think compatibility in Austin is overly restrictive"
           }
         ]
       }
@@ -38,17 +43,12 @@
       "issue": "homelessness",
       "position": {
         "status": "found",
-        "text": "Alter's campaign themes say he would bring 400+ shelter beds online over the next four years and deliver the hundreds of supportive housing units in the pipeline.",
+        "text": "Alter says he would ensure the new navigation center has the resources to open successfully and would prioritize mental health and substance use treatment for those who need it.",
         "citations": [
           {
-            "url": "https://ballotpedia.org/Ryan_Alter",
-            "title": "Ryan Alter",
-            "quote": "Bringing 400+ shelter beds online over the next 4 years"
-          },
-          {
-            "url": "https://ballotpedia.org/Ryan_Alter",
-            "title": "Ryan Alter",
-            "quote": "Delivering the hundreds of supportive housing units in the pipeline"
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "I'll ensure the new navigation center has the resources to open successfully and prioritize mental health and substance use treatment for those who need it."
           }
         ]
       }
@@ -62,7 +62,7 @@
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
             "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "prioritize projects that reduce commute times and improve neighborhood infrastructure"
+            "quote": "I'll prioritize projects that reduce commute times and improve neighborhood infrastructure"
           }
         ]
       }
@@ -71,17 +71,17 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Alter says Flock cameras should not be used in Austin. His campaign themes also cite having expanded the Emergency Medical Crisis Outreach Team to 24/7.",
+        "text": "Alter says he has helped send clinicians instead of police to mental health crises, filled first responder vacancies and cut emergency response times. He supports matching each call to the right responder instead of treating every emergency the same.",
         "citations": [
           {
-            "url": "https://www.kut.org/text/austin/2026-10-13/austin-tx-district-5-city-council-race-november-election",
-            "title": "KUT Radio, Austin's NPR Station",
-            "quote": "Flock cameras should not be used here in Austin."
+            "url": "https://onyourballot.vote411.org/race-detail.do?id=73033539",
+            "title": "City of Austin, City Council, District 5 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+            "quote": "I've helped send clinicians instead of cops to mental health crises, filled first responder vacancies, and cut emergency response times."
           },
           {
-            "url": "https://ballotpedia.org/Ryan_Alter",
-            "title": "Ryan Alter",
-            "quote": "Expanded the Emergency Medical Crisis Outreach Team to 24/7"
+            "url": "https://onyourballot.vote411.org/race-detail.do?id=73033539",
+            "title": "City of Austin, City Council, District 5 — VOTE411 Voter Guide. Additional information available on VOTE411.org.",
+            "quote": "matching each call to the right responder instead of treating every emergency the same"
           }
         ]
       }
@@ -90,17 +90,22 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Alter says he is not looking to raise taxes again. His campaign themes cite nearly doubling the senior homestead exemption.",
+        "text": "Alter says he is running to make Austin affordable for people. He opposes Proposition I. He told the Statesman he is not looking to raise taxes again.",
         "citations": [
+          {
+            "url": "https://www.fox7austin.com/news/2026-election-meet-candidates-austin-city-council-district-5",
+            "title": "2026 Election: Meet the candidates for Austin City Council District 5 | FOX 7 Austin",
+            "quote": "I'm running for this office because I want to make Austin a place that's affordable for people."
+          },
+          {
+            "url": "https://www.kut.org/text/austin/2026-10-13/austin-tx-district-5-city-council-race-november-election",
+            "title": "KUT Radio, Austin's NPR Station",
+            "quote": "Alter: Opposes Prop I."
+          },
           {
             "url": "https://www.statesman.com/news/article/austin-district-5-runoff-alter-weinberg-22521292.php",
             "title": "Austin City Council District 5 runoff: Ryan Alter vs. David Weinberg",
             "quote": "He told the Statesman he is not looking to raise taxes again."
-          },
-          {
-            "url": "https://ballotpedia.org/Ryan_Alter",
-            "title": "Ryan Alter",
-            "quote": "Saved seniors thousands by nearly doubling the senior homestead exemption"
           }
         ]
       }
@@ -108,7 +113,7 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "Endorsed by Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers’ union and Austin Emergency Medical Services Association, according to his website.",
+    "text": "Endorsed by Sen.-elect James Talarico, Lt. Gov.-elect Vikki Goodwin, Attorney General-elect Nathan Johnson, the city workers’ union and Austin Emergency Medical Services Association.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
@@ -126,7 +131,10 @@
     "\"Ryan Alter\" Austin Austin City Council, District 5 public safety police position",
     "\"Ryan Alter\" Austin Austin City Council, District 5 taxes budget affordability position",
     "\"Ryan Alter\" Austin Austin City Council, District 5 transit Project Connect light rail position",
+    "\"Ryan Alter\" Austin City Council candidate questionnaire (vote411.org)",
+    "https://onyourballot.vote411.org/m/race-detail.do?id=73033540",
+    "https://onyourballot.vote411.org/race-detail.do?id=73033539",
     "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
-  "generated_at": "2026-12-12T19:18:00+00:00"
+  "generated_at": "2026-12-12T20:13:15+00:00"
 }

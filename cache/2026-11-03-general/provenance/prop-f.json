@@ -72,6 +72,85 @@
         "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf"
       ],
       "failed": []
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition F Campaign contribution and spending limit timing fiscal note financial impact cost estimate",
+      "domains": "official",
+      "results": [
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+          "title": "City of Austin General and Special Election Notice for November 3, 2026 / Aviso de ElecciÃ³n General y Especial de la Ciudad de Austin para el 3 de noviembre de 2026.PDF",
+          "score": 0.5379214
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+          "title": "Travis County Joint General and Special Elections November 3, 2026",
+          "score": 0.5272565539300479
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+          "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+          "score": 0.4979566419611527
+        },
+        {
+          "url": "https://services.austintexas.gov/edims/document.cfm?id=434035",
+          "title": "ORDINANCE NO",
+          "score": 0.44526896124999776
+        },
+        {
+          "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+          "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
+          "score": 0.4158564436784315
+        }
+      ],
+      "pass": "fiscal follow-up"
+    },
+    {
+      "tool": "tavily.search",
+      "query": "Austin 2026 Proposition F Campaign contribution and spending limit timing cost to taxpayers budget",
+      "domains": "news",
+      "results": [
+        {
+          "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+          "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+          "score": 0.75868946
+        },
+        {
+          "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+          "title": "Austin 2026 ballot measures and propositions explained | kvue.com",
+          "score": 0.747232610132659
+        },
+        {
+          "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+          "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+          "score": 0.7272467136982335
+        },
+        {
+          "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+          "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+          "score": 0.7067723185931596
+        }
+      ],
+      "pass": "fiscal follow-up"
+    },
+    {
+      "tool": "tavily.extract",
+      "query": "Proposition F fiscal impact, estimated cost, financial impact, tax rate",
+      "urls": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480700",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://services.austintexas.gov/edims/document.cfm?id=434035"
+      ],
+      "chunks_per_source": 5,
+      "ok": [
+        "https://services.austintexas.gov/edims/document.cfm?id=480700",
+        "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+        "https://services.austintexas.gov/edims/document.cfm?id=481839",
+        "https://services.austintexas.gov/edims/document.cfm?id=434035"
+      ],
+      "pass": "fiscal follow-up"
     }
   ],
   "model": "claude-opus-5-5",
@@ -152,6 +231,97 @@
       "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ... (passages on Proposition F)",
       "via": "tavily.extract",
       "chars_read": 4012
+    },
+    {
+      "index": 11,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+      "title": "City of Austin General and Special Election Notice for November 3, 2026 / Aviso de ElecciÃ³n General y Especial de la Ciudad de Austin para el 3 de noviembre de 2026.PDF",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 12,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "Travis County Joint General and Special Elections November 3, 2026",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 13,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "CITY OF AUSTIN [CIUDAD DE AUSTIN]",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 14,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=434035",
+      "title": "ORDINANCE NO",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 15,
+      "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+      "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
+      "via": "tavily.search",
+      "chars_read": 25000
+    },
+    {
+      "index": 16,
+      "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+      "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 10963
+    },
+    {
+      "index": 17,
+      "url": "https://www.kvue.com/article/news/politics/vote-texas/austin-ballot-measures-propositions-midterm-election-2026/269-7d20ea31-17af-4602-8f92-8d4cb59cfa85",
+      "title": "Austin 2026 ballot measures and propositions explained | kvue.com",
+      "via": "tavily.search",
+      "chars_read": 9413
+    },
+    {
+      "index": 18,
+      "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+      "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+      "via": "tavily.search",
+      "chars_read": 7555
+    },
+    {
+      "index": 19,
+      "url": "https://austin.culturemap.com/news/city-life/election-guide-2026-city-propositions",
+      "title": "Overview of the propositions Austinites are voting on now - CultureMap Austin",
+      "via": "tavily.search",
+      "chars_read": 6440
+    },
+    {
+      "index": 20,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=480700",
+      "title": "https://services.austintexas.gov/edims/document.cfm?id=480700 (passages on Proposition F cost)",
+      "via": "tavily.extract",
+      "chars_read": 3586
+    },
+    {
+      "index": 21,
+      "url": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf",
+      "title": "https://votetravis.gov/wp-content/uploads/G26-Bedsheet-Ballot-Corrected-Final2.pdf (passages on Proposition F cost)",
+      "via": "tavily.extract",
+      "chars_read": 4017
+    },
+    {
+      "index": 22,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=481839",
+      "title": "https://services.austintexas.gov/edims/document.cfm?id=481839 (passages on Proposition F cost)",
+      "via": "tavily.extract",
+      "chars_read": 3584
+    },
+    {
+      "index": 23,
+      "url": "https://services.austintexas.gov/edims/document.cfm?id=434035",
+      "title": "https://services.austintexas.gov/edims/document.cfm?id=434035 (passages on Proposition F cost)",
+      "via": "tavily.extract",
+      "chars_read": 3276
     }
   ],
   "official_text": {
@@ -231,7 +401,8 @@
       "quotes": [],
       "after_quote_check": "not_found",
       "final_text": null,
-      "fact_check": null
+      "fact_check": null,
+      "pass": "fiscal follow-up"
     },
     "supporters": {
       "claude_draft": null,
@@ -249,7 +420,7 @@
     }
   },
   "summary": {
-    "sources_read": 11,
+    "sources_read": 24,
     "quotes_proposed": 7,
     "quotes_verified": 7,
     "quotes_dropped": 0,

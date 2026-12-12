@@ -5,7 +5,7 @@
   "website": null,
   "background": {
     "status": "found",
-    "text": "Incumbent Austin City Council member for District 3, in office since 2022. José Velásquez is the incumbent District 3 council member. He first won the seat in a 2022 runoff and is seeking a second term. He grew up in East Austin and works as a marketing consultant.",
+    "text": "Incumbent Austin City Council member for District 3, in office since 2022. He grew up in East Austin, works as a marketing consultant, and has been a board member of organizations such as Latinitas and the Greater Hispanic Chamber of Commerce.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
@@ -18,14 +18,14 @@
         "quote": "Velásquez, who took office in 2022, has focused on communicating with residents and on housing."
       },
       {
-        "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
-        "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
-        "quote": "Velásquez is seeking his second term after first winning office in a 2022 runoff."
+        "url": "https://ballotpedia.org/Jose_Velasquez_(Texas)",
+        "title": "Jose Velasquez (Texas)",
+        "quote": "Jose Velasquez is a member of the Austin City Council in Texas, representing District 3."
       },
       {
         "url": "https://www.kut.org/austin/2022-12-13/jose-velasquez-wins-race-for-district-3-seat-on-austin-city-council",
         "title": "José Velásquez wins race for District 3 seat on Austin City Council | KUT Radio, Austin's NPR Station",
-        "quote": "Velásquez, who grew up in East Austin, works as a marketing consultant"
+        "quote": "Velásquez, who grew up in East Austin, works as a marketing consultant and has been a board member of organizations such as Latinitas and the Greater Hispanic Chamber of Commerce."
       }
     ]
   },
@@ -34,17 +34,17 @@
       "issue": "housing",
       "position": {
         "status": "found",
-        "text": "Velásquez says his top priority if re-elected would be to create more affordable housing on land the city already owns. He also lists building more affordable housing, protecting renters and supporting homeownership among his priorities.",
+        "text": "Velásquez says he would build more affordable housing, protect renters and support homeownership. He says his top priority if re-elected would be creating more affordable housing on land the city already owns.",
         "citations": [
-          {
-            "url": "https://www.statesman.com/news/local/article/austin-council-district-3-election-velasquez-22416354.php",
-            "title": "José Velásquez seeks second term in Austin District 3",
-            "quote": "Velásquez said his top priority if re-elected would be to create more affordable housing on land the city already owns."
-          },
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
             "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
             "quote": "Build more affordable housing, protect renters, support homeownership, and help longtime residents stay in their communities."
+          },
+          {
+            "url": "https://www.statesman.com/news/local/article/austin-council-district-3-election-velasquez-22416354.php",
+            "title": "José Velásquez seeks second term in Austin District 3",
+            "quote": "Velásquez said his top priority if re-elected would be to create more affordable housing on land the city already owns."
           }
         ]
       }
@@ -52,37 +52,26 @@
     {
       "issue": "homelessness",
       "position": {
-        "status": "found",
-        "text": "Velásquez has emphasized a housing-first model for homelessness. On one vote, he said he was voting no to \"the process and the pace.\"",
-        "citations": [
-          {
-            "url": "https://www.kut.org/politics/2022-12-01/east-austinites-are-voting-on-a-new-council-member-heres-where-d3-candidates-stand-on-key-issues",
-            "title": "East Austinites are voting on a new council member. Here’s where D3 candidates stand on key issues. | KUT Radio, Austin's NPR Station",
-            "quote": "Velásquez emphasized the need to focus on the housing-first model"
-          },
-          {
-            "url": "https://www.kut.org/austin/2025-10-09/austin-city-council-homeless-services-center-sunrise-navigation-housing",
-            "title": "Austin City Council OKs purchase of new homeless services center | KUT Radio, Austin's NPR Station",
-            "quote": "I am voting no to the process and the pace."
-          }
-        ]
+        "status": "not_found",
+        "text": null,
+        "citations": []
       }
     },
     {
       "issue": "transit",
       "position": {
         "status": "found",
-        "text": "Velásquez has said he is excited about Project Connect. He lists transit among the infrastructure items he would prioritize.",
+        "text": "Velásquez says he would prioritize transit along with safer streets, sidewalks, drainage and parks. He says he supports Project Connect.",
         "citations": [
-          {
-            "url": "https://www.kut.org/politics/2022-12-01/east-austinites-are-voting-on-a-new-council-member-heres-where-d3-candidates-stand-on-key-issues",
-            "title": "East Austinites are voting on a new council member. Here’s where D3 candidates stand on key issues. | KUT Radio, Austin's NPR Station",
-            "quote": "I'm excited about Project Connect coming in"
-          },
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
             "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "Prioritize safer streets, sidewalks, drainage, transit, and parks"
+            "quote": "Prioritize safer streets, sidewalks, drainage, transit, and parks while making sure growth benefits the communities experiencing it."
+          },
+          {
+            "url": "https://www.kut.org/politics/2022-10-18/watch-live-our-virtual-forum-with-the-candidates-for-the-district-3-seat-on-the-austin-city-council",
+            "title": "Watch: Where candidates running for Austin City Council District 3 stand on three big issues | KUT Radio, Austin's NPR Station",
+            "quote": "Yes, I support Project Connect"
           }
         ]
       }
@@ -91,12 +80,17 @@
       "issue": "public_safety",
       "position": {
         "status": "found",
-        "text": "Velásquez says he would invest in first responders while expanding violence prevention, mental health resources, youth programs and community-based solutions.",
+        "text": "Velásquez says he would invest in first responders while expanding violence prevention, mental health resources, youth programs and community-based solutions. He supported a $25 million police budget increase in August.",
         "citations": [
           {
             "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
             "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "Invest in first responders while expanding violence prevention, mental health resources, youth programs, and community-based solutions."
+            "quote": "Public safety: Invest in first responders while expanding violence prevention, mental health resources, youth programs, and community-based solutions."
+          },
+          {
+            "url": "https://www.statesman.com/news/article/austin-district-3-runoff-velasquez-shah-22521328.php",
+            "title": "Austin District 3 runoff: What to know about Velásquez, Shah",
+            "quote": "a $25 million police budget increase that Velásquez supported in August"
           }
         ]
       }
@@ -105,17 +99,17 @@
       "issue": "affordability",
       "position": {
         "status": "found",
-        "text": "Velásquez cites extending the Homestead Preservation District's TIRZ while doubling the share of tax increment dedicated to affordable housing. On the budget, he says the city must eliminate waste and protect essential services.",
+        "text": "Velásquez says the city must eliminate waste, maximize resources and protect essential services. He cites strengthening the Homestead Preservation District by extending its TIRZ and doubling the share of tax increment dedicated to affordable housing.",
         "citations": [
-          {
-            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
-            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
-            "quote": "strengthening our Homestead Preservation District by extending its TIRZ and doubling the share of tax increment dedicated to affordable housing"
-          },
           {
             "url": "https://communityimpact.com/east-austin/election/meet-the-austin-city-council-district-3-runoff-candidates",
             "title": "Meet the Austin City Council District 3 runoff candidates | East Austin | Community Impact",
             "quote": "We must eliminate waste, maximize resources, and protect essential services."
+          },
+          {
+            "url": "https://www.statesman.com/projects/2026/austin-city-council-election-runoff-candidates",
+            "title": "Austin City Council runoff election: Meet Districts 1, 3 and 5 candidates",
+            "quote": "strengthening our Homestead Preservation District by extending its TIRZ and doubling the share of tax increment dedicated to affordable housing"
           }
         ]
       }
@@ -123,7 +117,7 @@
   ],
   "endorsements": {
     "status": "found",
-    "text": "Endorsed by U.S. Rep. Joaquin Castro, U.S. Rep. Greg Casar, An Austin for Everyone and the city workers' union.",
+    "text": "Endorsed by U.S. Rep. Joaquin Castro, U.S. Rep. Greg Casar, An Austin for Everyone and the city workers’ union.",
     "citations": [
       {
         "url": "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php",
@@ -141,7 +135,10 @@
     "\"José Velásquez\" Austin Austin City Council, District 3 public safety police position",
     "\"José Velásquez\" Austin Austin City Council, District 3 taxes budget affordability position",
     "\"José Velásquez\" Austin Austin City Council, District 3 transit Project Connect light rail position",
+    "\"José Velásquez\" Austin City Council candidate questionnaire (vote411.org)",
+    "https://onyourballot.vote411.org/candidate-index.do?c=27179377",
+    "https://onyourballot.vote411.org/m/race-detail.do?id=73033536",
     "https://www.statesman.com/news/article/austin-city-council-runoffs-endorsements-22527874.php"
   ],
-  "generated_at": "2026-12-12T19:16:42+00:00"
+  "generated_at": "2026-12-12T20:13:00+00:00"
 }
