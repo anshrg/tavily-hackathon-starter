@@ -1,0 +1,66 @@
+{
+  "content": {
+    "plain_english": "Proposition A asked Austin voters to let the city borrow $260 million by issuing bonds, with the money restricted to citywide park, recreation, aquatic and open space improvements, and to levy property taxes to pay back the principal and interest. The official ballot language began with the words \"THIS IS A TAX INCREASE.\" The City described the uses as renovations, replacements and improvements to parks and recreation facilities, aquatic facilities and related infrastructure, plus acquisition of land and interests in land for parks and recreation purposes. A reporter's breakdown of the package (Austin Current) put it at $65.5 million for park buildings and facilities, $65 million for parkland improvements, $29.5 million for park infrastructure, $65 million for four pools (Garrison, Big Stacy, Walnut Creek and Civitan), and $35 million for infill parks, greenbelts, trail connections and land, including land for a new southeast recreation center; the city has said its own project-level allocations will not be posted until early 2027. Nearly all of the parks money was described as going to existing, named parks rather than new land purchases. It was one of two bond propositions on the November 3, 2026 ballot (the other, Proposition B, was $35 million for libraries), and each required a simple majority. It was the first Austin parks bond since 2018. According to unofficial results reported November 4, 2026, it passed 221,332 to 141,974.",
+    "yes_means": "A YES vote supported authorizing the City of Austin to issue $260 million in bonds, with the bond revenue dedicated to improvements of park, recreation, aquatic and open space facilities and to land acquisition, and supported levying taxes to pay the bonds' principal and interest. Because voters approved it (unofficial count of 221,332 for to 141,974 against, per FOX 7 Austin's November 4 report on Travis County results), the city can proceed with the borrowing; the city expects to issue the bonds in installments beginning in 2027, and project-level details were not expected on the Austin Bond Dashboard until early 2027.",
+    "no_means": "A NO vote opposed authorizing the city to issue $260 million in bonds for park, recreation, aquatic and open space improvements financed by property taxes. A no vote would have meant the borrowing and the associated tax levy were not authorized, so the projects in the $260 million package would not proceed on that financing basis. The findings do not include an official argument-against statement or any statement of what the city would have done instead had Proposition A failed.",
+    "fiscal_impact": "The ballot language itself states \"THIS IS A TAX INCREASE.\" City staff estimates cited for both propositions combined: a property tax rate increase of $0.011024, or 1.1024 cents, per $100 of taxable assessed value over the lifecycle of the bonds, which for an Austin homeowner with $500,000 taxable value is about $55.12 per year ($4.59 a month), per KVUE as summarized by Save Austin Now; the city's bond election guide (page 9) has further impact breakdowns. Austin Current reported the bonds would raise property taxes by about $40 over the next several years for the city's average homeowner, and ATX Things put it at roughly $40 a year for a median-valued home (about $485,000), moving an average annual city tax bill from about $2,071 to $2,111 if both propositions passed. Community Impact reported the city expects to issue about $49 million a year from 2027 through 2032, so costs reach tax bills over time as debt is issued. The City's FY2027 city property-tax rate was published at $0.579948 per $100 of taxable value, and that city rate is only one component of a total property tax bill. The research notes that the $40/yr and $55.12/yr figures rest on different assumptions and could not be reconciled, and that the $260 million is a borrowing authorization rather than an amount added directly to a tax bill.",
+    "supporters": "Austin Parks Foundation, whose advocacy manager Alyssa Vargas said \"Parks can't wait till 2028,\" citing $1.8 billion in unmet parks needs and noting the department had not received bond-approved funding since 2018 (it had advocated a $250 million parks package); Austin Outside, whose Ted Siff spoke in favor of the bond at an April 27, 2026 city task force meeting, and which the Austin Parks Foundation described as representing 75 organizations that lobbied for the measure; the Parks, Pools, Trails & Books PAC, which spent $89,358.57 promoting the bond, with 92% ($82,169) to consultant Hernandez Wick Campaigns LLC. City Council placed the package on the ballot, voting 8-3 to finalize it and then unanimously to call the election.",
+    "opponents": "None found on the record: the research found no organized opposition campaign committee and no named official or group formally opposing Proposition A. Critical commentary exists (for example, the Austin Reform newsletter's \"Austin Parks and Rekt\" piece, which argues the city did not publish line-item dollar allocations for specific projects and criticizes the bond campaign's ties to park-advocacy groups), and three council members \u2014 Watson, Duchen and Vel\u00e1squez \u2014 voted against finalizing the $295 million package, which the research cautions is not the same as opposing the measure. Statements attributed to Mayor Watson about opposing or delaying the 2026 bond election appear in a headline that could not be verified."
+  },
+  "sources": [
+    {
+      "url": "https://grewalregroup.com/blog/austin-parks-library-bonds-passed-what-to-check",
+      "title": "Austin bonds passed: what to check | Grewal RE Group",
+      "favicon": "https://grewalregroup.com/favicon.ico?v=650aef"
+    },
+    {
+      "url": "https://www.austintexas.gov/capital-delivery/2026-bond-development",
+      "title": "2026 Bond Development | Austin Capital Delivery Services | AustinTexas.gov",
+      "favicon": "https://www.austintexas.gov/themes/custom/coa_sitestudio_theme/images/favicon/favicon.ico"
+    },
+    {
+      "url": "https://austintexasthings.com/article/austin-295-million-parks-libraries-bond-november-2026",
+      "title": "Austin's $295M Parks & Libraries Bond, Explained",
+      "favicon": "https://austintexasthings.com/favicon.ico"
+    },
+    {
+      "url": "https://lrgrealty.com/lrg-blog/austin-2026-bond-election-property-taxes",
+      "title": "Austin 2026 Bond Election and Property Taxes",
+      "favicon": "https://lrgrealty.com/wp-content/uploads/2026/05/favicon.webp"
+    },
+    {
+      "url": "https://saveaustinnow.substack.com/p/save-austin-now-prop-i-the-outside",
+      "title": "SAVE AUSTIN NOW: Prop I (the Outside Audit Charter Amendment) Loses 55%-45% // Our Response // 2 City Council Runoffs Ahead // Preview of Tomorrow\u2019s City Council Meeting",
+      "favicon": "https://substackcdn.com/icons/substack/favicon.ico"
+    },
+    {
+      "url": "https://wisevoter.com/world/us/tx/austin/2026/11/04/austin-early-voters-back-parks-library-bonds",
+      "title": "Austin Early Voters Back Parks and Library Bonds | Wisevoter",
+      "favicon": "https://wisevoter.com/favicon.ico"
+    },
+    {
+      "url": "https://frommackenzie.substack.com/p/grading-the-bond",
+      "title": "Austin's $295M Parks Bond: Grading the November Ballot",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!WWBF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F747d9055-3ce9-4dd8-a0bc-489f4ef6055b%2Ffavicon.ico"
+    },
+    {
+      "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+      "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
+      "favicon": "https://ballotpedia.org/favicon.ico"
+    },
+    {
+      "url": "https://austinreform.substack.com/p/austin-parks-and-rekt",
+      "title": "Austin Parks and Rekt - Austin Reform",
+      "favicon": null
+    },
+    {
+      "url": "https://austincurrent.org/2026/07/31/austin-election-bond-city-hall-council-taxes",
+      "title": "Austin City Council to vote on 2026 bond election",
+      "favicon": "https://austincurrent.org/wp-content/uploads/2025/11/cropped-ac-favicon-teal-32x32.png"
+    }
+  ],
+  "status": "completed",
+  "created_at": "2026-12-12T20:48:33.681877+00:00",
+  "response_time": 23.36,
+  "request_id": "d448d5b1-e262-4827-b044-1f8ec6043262"
+}
