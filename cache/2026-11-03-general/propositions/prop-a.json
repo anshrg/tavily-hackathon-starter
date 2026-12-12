@@ -1,0 +1,66 @@
+{
+  "id": "prop-a",
+  "election_id": "2026-11-03-general",
+  "title": "Proposition A: Parks and recreation bond ($260 million)",
+  "official_text": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
+  "plain_english": {
+    "status": "found",
+    "text": "Proposition A asks whether the City of Austin may borrow up to $260 million by selling bonds. A bond is a loan the city pays back over time with interest. The money would go to parks, recreation centers, pools, trails, and open space. Named projects include the Gus Garcia Recreation Center, Doris Miller Auditorium, Zilker Metro Park, and Garrison Municipal Pool. Some money would also buy new parkland, with priority for areas that lack parks. The city would raise property taxes to repay the loan.",
+    "citations": [
+      {
+        "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+        "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+        "quote": "Proposition A is a tax increase to raise $260 million for park buildings and facilities, parkland improvements, park infrastructure, public pools and trail connectivity."
+      }
+    ]
+  },
+  "yes_means": {
+    "status": "found",
+    "text": "The city may sell up to $260 million in bonds for park, recreation, pool, and open space projects. The city may also collect property taxes to repay the bonds and interest.",
+    "citations": [
+      {
+        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+        "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
+        "quote": "A **\"yes\"** vote supported authorizing the city to issue $260 million in bonds with bond revenue dedicated to improvements of park, recreation, aquatic, and open spaces."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "found",
+    "text": "The city may not sell these $260 million in bonds for park, recreation, pool, and open space projects, and would not raise taxes to repay them.",
+    "citations": [
+      {
+        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)",
+        "title": "Austin, Texas, Proposition A, Parks and Recreation Bond Measure (November 2026)",
+        "quote": "A **\"no\"** vote opposed authorizing the city to issue $260 million in bonds with bond revenue dedicated to improvements of park, recreation, aquatic, and open spaces."
+      }
+    ]
+  },
+  "fiscal_impact": {
+    "status": "found",
+    "text": "The ballot says this is a tax increase. The city estimates about $193,357,500 in interest, for a total of about $453,357,500 to repay, assuming a 6% interest rate. The city estimates the most a homeowner with a $100,000 home (after a $20,000 homestead exemption) would pay is about $8.14 more per year. The maximum interest rate allowed is 6%.",
+    "citations": [
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "estimated maximum annual increase in the amount of taxes on a residence homestead with an appraised value of $100,000 to repay the debt obligations to be authorized, if approved"
+      },
+      {
+        "url": "https://votetravis.gov/wp-content/uploads/City-of-Austin-Orders.pdf",
+        "title": "ORDINANCE NO. 20260806-002 WHEREAS, the City Council (the ...",
+        "quote": "The maximum interest rate for any series of bonds authorized at the Election is 6.00% (expressed as a net effective interest rate)."
+      }
+    ]
+  },
+  "supporters": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "opponents": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "generated_at": "2026-12-12T18:52:00+00:00"
+}

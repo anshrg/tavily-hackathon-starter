@@ -1,0 +1,71 @@
+{
+  "id": "prop-e",
+  "election_id": "2026-11-03-general",
+  "title": "Proposition E: Council rules and order of business set without ordinance",
+  "official_text": "Shall the City Charter be amended to delete language requiring the City Council to determine its rules and order of business by ordinance?",
+  "plain_english": {
+    "status": "found",
+    "text": "The city charter is Austin's basic rulebook. Right now it says the City Council must set its meeting rules and order of business through an ordinance, which is a formal city law. These rules cover things like how items get on the agenda and how long the public can speak. Proposition E would remove that requirement, giving the council more freedom to change those rules. According to unofficial results, voters rejected Proposition E.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "It gives the city more flexibility in changing things like public comment time and the meeting agenda."
+      },
+      {
+        "url": "https://www.austintexas.gov/communications/news/austin-voters-approve-295-million-bond-package",
+        "title": "Austin Voters Approve $295 Million Bond Package | AustinTexas.gov",
+        "quote": "Voters did not approve Propositions D and E, which would’ve deleted language in the Charter providing that the City Council shall meet at least once each week and language requiring the Council to determine its rules and order of business by ordinance."
+      }
+    ]
+  },
+  "yes_means": {
+    "status": "found",
+    "text": "The charter would no longer require the council to set its meeting rules by ordinance. The council could change its rules, such as public speaking time and agenda procedures, by a simple majority vote without the ordinance process.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+        "title": "Austin has seven smaller charter amendments. Here's where we stand",
+        "quote": "Prop E would strike that requirement, allowing the council to change its rules through a simple majority vote without going through an ordinance process."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "found",
+    "text": "The charter keeps requiring the council to set its meeting rules by ordinance. Under that process, an ordinance must be signed by the mayor, the mayor pro tem, or two council members, and it does not take effect until 10 days after it passes.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+        "title": "Austin has seven smaller charter amendments. Here's where we stand",
+        "quote": "The charter requires Austin to have such an ordinance."
+      },
+      {
+        "url": "https://thedailytexan.com/2026/11/04/city-of-austin-passes-bond-package-proposition-rejects-efficiency-audit-requirement",
+        "title": "City of Austin passes bond package proposition, rejects efficiency audit requirement – The Daily Texan",
+        "quote": "It would have deleted a requirement that makes the City Council determine meeting rules by creating an ordinance, which must be signed by the mayor, mayor pro tem or by two council members and do not become effective until 10 days after they are passed."
+      }
+    ]
+  },
+  "fiscal_impact": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "supporters": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "opponents": {
+    "status": "found",
+    "text": "The American-Statesman Editorial Board recommended voting against Proposition E.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/opinion/editorials/article/austin-charter-amendment-endorsements-22421187.php",
+        "title": "Austin has seven smaller charter amendments. Here's where we stand",
+        "quote": "Proposition E: Recommended AGAINST"
+      }
+    ]
+  },
+  "generated_at": "2026-12-12T18:53:19+00:00"
+}

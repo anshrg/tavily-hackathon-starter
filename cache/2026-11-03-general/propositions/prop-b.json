@@ -1,0 +1,93 @@
+{
+  "id": "prop-b",
+  "election_id": "2026-11-03-general",
+  "title": "Proposition B: Library facilities bond ($35 million)",
+  "official_text": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $35,000,000 for library facilities and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
+  "plain_english": {
+    "status": "found",
+    "text": "Proposition B asks voters whether the City of Austin may borrow up to $35 million by selling bonds to improve library buildings. The bonds would be paid back with property taxes. About $20 million would go to fixing up and expanding the existing Hampton Branch library at Oak Hill. About $15 million would go to a new Colony Park Branch Library in Northeast Austin.",
+    "citations": [
+      {
+        "url": "https://www.austintexas.gov/Bond2026",
+        "title": "Shape Austin's 2026 Bond - PublicInput",
+        "quote": "Proposition B includes a $35 million proposal for (1) the renovation, rehabilitation, and expansion of the existing Hampton Branch at Oak Hill library ($20 million) and (2) a future Colony Park Branch Library ($15 million)."
+      },
+      {
+        "url": "https://www.austintexas.gov/Bond2026",
+        "title": "Shape Austin's 2026 Bond - PublicInput",
+        "quote": "These bonds are repaid using property taxes, allowing improvements to be made without taking money away from important services."
+      }
+    ]
+  },
+  "yes_means": {
+    "status": "found",
+    "text": "A YES (FOR) vote allows the City Council to sell up to $35 million in bonds for library facilities, with priority given to the Hampton at Oak Hill branch and a new Colony Park branch. It also allows the city to collect property taxes to pay back the bonds and interest.",
+    "citations": [
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $35,000,000 for library facilities and the levy of taxes sufficient to pay the principal of and interest on the bonds."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "found",
+    "text": "A NO (AGAINST) vote means the City Council would not get voter approval to sell these $35 million in library bonds or to levy taxes to repay them.",
+    "citations": [
+      {
+        "url": "https://services.austintexas.gov/edims/document.cfm?id=480699",
+        "title": "notice - English",
+        "quote": "Should the City Council of the City of Austin, Texas be authorized to issue and sell one or more series of general obligation bonds of the City in the aggregate principal amount of not more than $35,000,000 for the purpose of designing, acquiring, constructing, expanding, renovating, rehabilitating, replacing, improving, upgrading, enhancing, and equipping library facilities, with priority given to the existing Hampton at Oak Hill branch library and a new Colony Park branch library, with the bonds to mature, bear interest, and be issued and sold as permitted by law, and will the City Council be authorized to levy and pledge, and cause to be assessed and collected, annual ad valorem taxes on all taxable property in the City sufficient, within the limits provided by law, to pay the annual interest and provide a sinking fund to pay the bonds at maturity?"
+      }
+    ]
+  },
+  "fiscal_impact": {
+    "status": "found",
+    "text": "The ballot language says this is a tax increase. For the whole $295 million bond package (this $35 million library bond plus a separate $260 million parks bond), a homeowner with an average-valued $495,000 house would pay about $40 more per year in property taxes, starting when repayment begins around 2033. The sources do not give a separate yearly dollar figure for the library bond alone in a quotable form.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+        "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station",
+        "quote": "If the bond package is approved by Austin voters, a homeowner with an average-valued house of $495,000 would pay about $40 more on their annual property tax bill."
+      },
+      {
+        "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+        "title": "Austin voters reject Prop I. See which other bonds passed and failed",
+        "quote": "The average homeowner is expected to pay about $40 more a year in property taxes once repayment begins, around 2033."
+      }
+    ]
+  },
+  "supporters": {
+    "status": "found",
+    "text": "Tim Staley, executive director of the Austin Public Library Foundation, spoke in favor of the Hampton Branch project. The Austin City Council voted to place the bond package on the ballot.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+        "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station",
+        "quote": "Tim Staley, executive director of the Austin Public Library Foundation, said it's a much needed project to address the aging facility’s needs as one of the most heavily used branches in the system."
+      },
+      {
+        "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+        "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station",
+        "quote": "In August, the Austin City Council [called for the bond package](https://www.kut.org/austin/2026-08-05/austin-city-council-signs-off-on-295-million-bond-proposal-for-parks-and-libraries) despite concerns from some city leaders about the financial impact on residents, and the millions of dollars in unspent bond dollars from previous packages."
+      }
+    ]
+  },
+  "opponents": {
+    "status": "found",
+    "text": "No organized opposition group is named in the sources. City staff had recommended waiting two more years before asking voters, and Mayor Kirk Watson agreed with that timing.",
+    "citations": [
+      {
+        "url": "https://www.statesman.com/news/politics/elections/local/article/austin-election-city-audit-bonds-results-22499394.php",
+        "title": "Austin voters reject Prop I. See which other bonds passed and failed",
+        "quote": "Neither bond proposal faced much organized opposition."
+      },
+      {
+        "url": "https://www.kut.org/austin/2026-10-15/austin-tx-parks-library-bond-package-2026-295-million",
+        "title": "Austin voters weigh $295 million in library, parks bonds | KUT Radio, Austin's NPR Station",
+        "quote": "City staff previously recommended waiting another two years before putting this decision before voters."
+      }
+    ]
+  },
+  "generated_at": "2026-12-12T18:52:27+00:00"
+}

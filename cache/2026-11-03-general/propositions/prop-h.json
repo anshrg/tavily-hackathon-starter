@@ -1,0 +1,71 @@
+{
+  "id": "prop-h",
+  "election_id": "2026-11-03-general",
+  "title": "Proposition H: City Council appoints and removes City Attorney",
+  "official_text": "Shall the City Charter be amended to provide that the City Council appoints and removes the City Attorney?",
+  "plain_english": {
+    "status": "found",
+    "text": "The City Attorney is the city's top lawyer. Right now, the City Manager hires and fires the City Attorney. The City Manager runs the city's day-to-day work. This proposition would change the City Charter, which is like the city's constitution. The City Council would hire and fire the City Attorney instead.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "This proposal would allow the City Council to appoint or fire the city attorney."
+      },
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations."
+      }
+    ]
+  },
+  "yes_means": {
+    "status": "found",
+    "text": "The City Charter would be changed so the City Council, not the City Manager, hires and fires the City Attorney.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "This proposal would allow the City Council to appoint or fire the city attorney."
+      }
+    ]
+  },
+  "no_means": {
+    "status": "found",
+    "text": "The City Charter would stay the same. The City Manager would keep the power to hire and fire the City Attorney.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-10-19/austin-tx-charter-amendments-prop-i-ballot-election-audit-propositions",
+        "title": "What Austin voters should know about Prop I | KUT Radio, Austin's NPR Station",
+        "quote": "Currently, that power belongs to the city manager, who is responsible for the city’s day-to-day operations."
+      }
+    ]
+  },
+  "fiscal_impact": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "supporters": {
+    "status": "found",
+    "text": "Council Member Vanessa Fuentes proposed the change in 2024. The City Council voted to put it on the ballot.",
+    "citations": [
+      {
+        "url": "https://www.kut.org/politics/2026-11-03/prop-i-austin-tx-election-results-proposition-audit-ballot-texas",
+        "title": "Follow election results for Prop I and other Austin props | KUT Radio, Austin's NPR Station",
+        "quote": "Council Member Vanessa Fuentes proposed the amendment back in 2024, saying it would create more accountability."
+      },
+      {
+        "url": "https://ballotpedia.org/Austin,_Texas,_Proposition_H,_Appointed_City_Attorney_Charter_Amendment_(November_2026)",
+        "title": "Austin, Texas, Proposition H, Appointed City Attorney Charter Amendment (November 2026)",
+        "quote": "This measure was put on the ballot through a vote of the governing body of Austin."
+      }
+    ]
+  },
+  "opponents": {
+    "status": "not_found",
+    "text": null,
+    "citations": []
+  },
+  "generated_at": "2026-12-12T18:54:08+00:00"
+}
