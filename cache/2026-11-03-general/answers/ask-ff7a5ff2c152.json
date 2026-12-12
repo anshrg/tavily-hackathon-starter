@@ -1,43 +1,43 @@
 {
- "answer": "A YES (\"for\") vote means the City Council may sell \\$260,000,000 in bonds for citywide park, recreation, aquatic and open space improvements. It also means taxes may be charged high enough to pay back the bonds and interest. :blue-badge[1] The ballot says THIS IS A TAX INCREASE :blue-badge[2].\n\nNamed projects include work at four city pools: Garrison, Big Stacy, Walnut Creek and Civitan. Some money would also go to buying new parkland :blue-badge[3].\n\nOn cost:\n- Assuming a 6% interest rate, the estimated interest is \\$193,357,500. :blue-badge[4]\n- The estimated maximum annual tax increase on a homestead with an appraised value of \\$100,000 is \\$8.14. That figure assumes a \\$20,000 homestead exemption. :blue-badge[4]\n\nOur records give only this per-\\$100,000 estimate, not a figure for your specific home. For more details, see votetravis.gov.",
+ "answer": "A YES vote lets the city issue \\$260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest. :blue-badge[1] Priority projects include building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan. :blue-badge[2]\n\nOn cost:\n- The ballot wording says \"THIS IS A TAX INCREASE\" :blue-badge[3].\n- The city estimates \\$193,357,500 in interest, assuming a 6% rate, for a total of \\$453,357,500 in principal and interest. :blue-badge[4]\n- The city estimates the maximum annual tax increase on a residence homestead appraised at \\$100,000 would be \\$8.14, assuming a \\$20,000 homestead exemption. :blue-badge[4]\n\nOur records give this estimate only for a \\$100,000 home. They don't show the cost for other home values.",
  "notes": [
   {
    "n": 1,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · A YES vote means",
-   "quote": "A \"for\" vote means the City Council may sell $260,000,000 in bonds for citywide park, recreation, aquatic and open space improvements. It also means taxes may be charged high enough to pay back the bonds and interest.",
+   "label": "Proposition A: Parks and recreation bond · A YES vote means",
+   "quote": "A YES vote lets the city issue $260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest.",
    "urls": [
     "https://services.austintexas.gov/edims/document.cfm?id=480699"
    ]
   },
   {
    "n": 2,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Official ballot wording",
+   "label": "Proposition A: Parks and recreation bond · In plain English",
+   "quote": "Proposition A asks whether the City of Austin may issue $260,000,000 in bonds for citywide park, recreation, aquatic, and open space improvements. The city would levy taxes to repay the bonds. Priority projects include building improvements at the Gus Garcia Recreation Center, Doris Miller Auditorium, and Mayfield Park; infrastructure improvements at Zilker Metro Park and other parks; and improvements at four pools: Garrison, Big Stacy, Walnut Creek, and Civitan.",
+   "urls": [
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Proposition A: Parks and recreation bond · Official ballot wording",
    "quote": "THIS IS A TAX INCREASE; the issuance of bonds in the amount of $260,000,000 for citywide park, recreation, aquatic, and open space improvements, and the levy of taxes sufficient to pay the principal of and interest on the bonds.",
    "urls": [
     "https://votetravis.gov"
    ]
   },
   {
-   "n": 3,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · In plain English",
-   "quote": "Proposition A asks whether the City of Austin may borrow up to $260,000,000 by selling general obligation bonds. The city repays this kind of bond with property taxes. Named projects include work at four city pools: Garrison, Big Stacy, Walnut Creek and Civitan. Some money would also go to buying new parkland, with priority for infill parks in park-deficient areas, plus greenbelts and greenways for increased trail connectivity.",
-   "urls": [
-    "https://services.austintexas.gov/edims/document.cfm?id=480699"
-   ]
-  },
-  {
    "n": 4,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Cost",
-   "quote": "The bonds would borrow $260,000,000. Assuming a 6% interest rate, the estimated interest is $193,357,500. The estimated maximum annual tax increase on a homestead with an appraised value of $100,000 is $8.14. That figure assumes a $20,000 homestead exemption.",
+   "label": "Proposition A: Parks and recreation bond · Cost",
+   "quote": "The city estimates $193,357,500 in interest, assuming a 6% rate, for a total of $453,357,500 in principal and interest. The city estimates the maximum annual tax increase on a residence homestead appraised at $100,000 would be $8.14, assuming a $20,000 homestead exemption.",
    "urls": [
     "https://services.austintexas.gov/edims/document.cfm?id=480699"
    ]
   }
  ],
- "how": "Claude Opus 5.5 · 6 cited records",
+ "how": "Claude Opus 5.5 · 5 cited records",
  "question": "What does a YES vote on Proposition A do, and what would it cost me?",
  "scope": "prop-a",
  "kind": "ask",
- "seconds": 3.909663438796997,
- "generated_at": "2026-12-12T19:47:08+00:00"
+ "seconds": 4.0531699657440186,
+ "generated_at": "2026-12-12T19:49:34+00:00"
 }

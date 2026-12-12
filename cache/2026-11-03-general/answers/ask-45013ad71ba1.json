@@ -1,27 +1,27 @@
 {
- "answer": "Here's what our records show:\n\n- **Supporters:** Council Member Marc Duchen said he secured support for a resolution in exchange for supporting the parks bond. :blue-badge[1]\n- **Opponents:** Council members José Velásquez and Marc Duchen cited concerns that the added tax burden would make Austin less affordable. :blue-badge[2] The source also mentions a third person, Watson, but our records give only partial quotes, so it isn't clear what role Watson played.\n\nDuchen appears under both supporters and opponents in our records, and they don't explain why. Our records don't list any other groups or people on either side. For more, visit votetravis.gov.",
+ "answer": "We searched but found no public source naming supporters or opponents of Proposition A, so our records can't answer that. You can check votetravis.gov for more information.\n\nHere is what a vote means:\n- **YES:** A YES vote lets the city issue \\$260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest. :blue-badge[1]\n- **NO:** A NO vote means the city does not get permission to issue these \\$260 million in bonds for park, recreation, aquatic, and open space improvements. :blue-badge[2]",
  "notes": [
   {
    "n": 1,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Supporters",
-   "quote": "Council Member Marc Duchen said he secured support for a resolution in exchange for supporting the parks bond.",
+   "label": "Proposition A: Parks and recreation bond · A YES vote means",
+   "quote": "A YES vote lets the city issue $260,000,000 in bonds for park, recreation, aquatic, and open space improvements. It also lets the city levy taxes to pay back the bonds with interest.",
    "urls": [
-    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php"
+    "https://services.austintexas.gov/edims/document.cfm?id=480699"
    ]
   },
   {
    "n": 2,
-   "label": "Proposition A: Parks, recreation, aquatics and open space bond · Opponents",
-   "quote": "Council members José Velásquez and Marc Duchen cited concerns that the added tax burden would make Austin less affordable.",
+   "label": "Proposition A: Parks and recreation bond · A NO vote means",
+   "quote": "A NO vote means the city does not get permission to issue these $260 million in bonds for park, recreation, aquatic, and open space improvements.",
    "urls": [
-    "https://statesman.com/news/politics/elections/local/article/austin-bond-election-tax-propositions-a-b-22433638.php"
+    "https://ballotpedia.org/Austin,_Texas,_Proposition_A,_Parks_and_Recreation_Bond_Measure_(November_2026)"
    ]
   }
  ],
- "how": "Claude Opus 5.5 · 6 cited records",
+ "how": "Claude Opus 5.5 · 5 cited records",
  "question": "Who supports and who opposes Proposition A?",
  "scope": "prop-a",
  "kind": "ask",
- "seconds": 4.285579681396484,
- "generated_at": "2026-12-12T19:47:13+00:00"
+ "seconds": 3.349167585372925,
+ "generated_at": "2026-12-12T19:49:38+00:00"
 }
